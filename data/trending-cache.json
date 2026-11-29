@@ -1,13 +1,21 @@
 {
-  "updated": "2026-11-28T21:35:21.169Z",
+  "updated": "2026-11-29T02:52:09.643Z",
   "news": [
     {
-      "title": "Satellite imagery shows how fast Lagos and Alexandria are sinking",
+      "title": "Newspaper headlines: 'This is for the kiddies' and 'Benefits and pensions chaos'",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq074p95z4llo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3110/live/92589920-e988-11f1-9d1c-4dcc8fcde666.jpg",
-      "published": "11/27/2026, 7:03:18 PM",
-      "desc": "Cities including Lagos and Alexandria are sinking faster than previously thought, a new study shows."
+      "url": "https://www.bbc.co.uk/news/articles/ck792l9q07xro",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/71d1/live/110ecd50-eabc-11f1-a094-5fdc692f3e33.jpg",
+      "published": "11/28/2026, 12:38:55 AM",
+      "desc": "The Princess of Wales opening up on her \"cancer battle\" and a cyber incident hitting the pensions department lead Saturday's papers."
+    },
+    {
+      "title": "Charity set up in Captain Sir Tom Moore's name bids to be struck off",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6jeqyqzy1y7o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7337/live/caba0040-a77e-11ef-a968-c7efee733ac0.jpg",
+      "published": "11/27/2026, 9:26:30 PM",
+      "desc": "The charity is now known as the 1189808 Foundation, having dropped the late fundraiser's name."
     },
     {
       "title": "Sunderland teen Beau-Jack Mensforth blackmailed girls to self-harm",
@@ -16,14 +24,6 @@
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ca25/live/3f50b590-ea60-11f1-a094-5fdc692f3e33.jpg",
       "published": "11/27/2026, 5:47:14 PM",
       "desc": "Beau-Jack Mensforth is jailed for preying on nine girls, the youngest aged 12, across the world."
-    },
-    {
-      "title": "'We have no interest in hearing from Huw Edwards', Downing Street says",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c60mdl2y2w3do",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d51b/live/6e67b490-ea66-11f1-a828-d384c0290f6b.jpg",
-      "published": "11/27/2026, 2:33:10 PM",
-      "desc": "There has been a backlash against new interviews with the disgraced former BBC News presenter."
     },
     {
       "title": "Dec Donnelly says I'm a Celebrity tension 'became much bigger deal than it should have'",
@@ -37,12 +37,116 @@
       "title": "DWP 'cyber incident' causes millions to lose access to benefits and pensions services",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c8wy5p6pv2e2o",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b59b/live/074879a0-ea8b-11f1-99b6-a35a62fa4264.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a6ef/live/2c353ff0-ea95-11f1-a094-5fdc692f3e33.jpg",
       "published": "11/27/2026, 8:34:17 AM",
-      "desc": "The Department for Work and Pensions says some of its services have been take offline as a precaution."
+      "desc": "The Department for Work and Pensions says some of its services were taken offline as a precaution."
     }
   ],
   "sports": [
+    {
+      "title": "WWE star Jermaine Haley, known in ring as Bronson Reed, dies at 38 - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/wwe/story/_/id/50617477/wwe-star-jermaine-haley-known-ring-bronson-reed-dies-38",
+      "image": "https://a.espncdn.com/photo/2021/0626/r872628_1296x729_16-9.jpg",
+      "published": "11/28/2026, 2:32:48 AM",
+      "desc": "Jermaine Haley, better known as WWE star Bronson Reed, died Friday. He was 38."
+    },
+    {
+      "title": "Broncos QB Bo Nix 'let the team down' in loss to Steelers - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50617060/qb-bo-nix-says-let-team-broncos-routed-steelers",
+      "image": "https://a.espncdn.com/photo/2026/1128/r1752299_1296x729_16-9.jpg",
+      "published": "11/28/2026, 1:44:54 AM",
+      "desc": "After one of the most difficult starts of his NFL career, Broncos quarterback Bo Nix said \"I let the team down'' in a 27-5 loss to the Steelers on Friday."
+    },
+    {
+      "title": "Chargers QB Justin Herbert Set To Miss Sunday's Game vs. Patriots",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/chargers-qb-justin-herbert-set-miss-sundays-game-vs-patriots",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/11/1294/728/gettyimages-2306449499.jpg?ve=1&tl=1",
+      "published": "11/28/2026, 1:20:40 AM",
+      "desc": "The Los Angeles Chargers' struggles continue as a key player will miss Sunday's game against the New England Patriots."
+    },
+    {
+      "title": "Golden State Warriors rule Steph Curry out for next 3 games - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50616740/golden-state-warriors-rule-steph-curry-next-3-games",
+      "image": "https://a.espncdn.com/photo/2026/1116/r1746718_608x342_16-9.jpg",
+      "published": "11/28/2026, 12:59:25 AM",
+      "desc": "Golden State ruled Steph Curry out for the next three games, extending his absence for a torn oblique suffered earlier this month, saying he is making progress."
+    },
+    {
+      "title": "Seahawks' Sam Darnold to return vs. 49ers after 2-game absence - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50616624/seahawks-sam-darnold-return-vs-49ers-2-game-absence",
+      "image": "https://a.espncdn.com/photo/2026/1016/r1731410_1296x729_16-9.jpg",
+      "published": "11/28/2026, 12:52:32 AM",
+      "desc": "Seahawks QB Sam Darnold, who missed the past two games with a quad injury, will return to start against the Niners in a pivotal NFC West showdown."
+    },
+    {
+      "title": "Brock Purdy Out, Sam Darnold Back As 49ers And Seahawks Head Into Pivotal Matchup",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/injuries-quarterback-impacting-49ers-seahawks-matchup",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/11/1294/728/gettyimages-2305822824.jpg?ve=1&tl=1",
+      "published": "11/27/2026, 11:16:23 PM",
+      "desc": "Quarterback injuries are impacting Sunday's matchup between the San Francisco 49ers and Seattle Seahawks."
+    },
+    {
+      "title": "49ers rule QB Purdy (ankle) out, will start Jones vs. Seahawks - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50615653/49ers-rule-qb-purdy-ankle-start-jones-vs-seahawks",
+      "image": "https://a.espncdn.com/photo/2025/0913/r1545067_1296x729_16-9.jpg",
+      "published": "11/27/2026, 11:03:32 PM",
+      "desc": "49ers quarterback Brock Purdy (ankle) will not play on Sunday against the Seahawks, according to coach Kyle Shanahan, paving the way for Mac Jones to start vs. Seattle."
+    },
+    {
+      "title": "Ohio State-Michigan All-22 Roster: Top Buckeyes And Wolverines Since 2000",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/college-football/ohio-state-michigan-all-22-roster",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/11/1294/728/16x9_1024-1-1.jpg?ve=1&tl=1",
+      "published": "11/27/2026, 10:55:25 PM",
+      "desc": "Here are the best players at each position to play in the Ohio State-Michigan rivalry since 2000."
+    },
+    {
+      "title": "Steelers Overwhelm Broncos In Post-Aaron Rodgers Era: 3 Takeaways From Pittsburgh's Win",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/steelers-overwhelm-broncos-post-aaron-rodgers-era-3-takeaways-from-pittsburgh-win",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/11/1294/728/6591fe2c-nfl-16x9-1.jpg?ve=1&tl=1",
+      "published": "11/27/2026, 10:55:16 PM",
+      "desc": "The Steelers defense stole the show and got the team its first win without Aaron Rodgers. Here are Ben Arthur's takeaways."
+    },
+    {
+      "title": "Nottm Forest 3-2 Chelsea: How the players rated",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/football/articles/cmwy85xxjgxvo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/1da8/live/2c6e0460-eaaf-11f1-bf81-6f3b4557bf15.jpg",
+      "published": "11/27/2026, 10:37:13 PM",
+      "desc": "Morgan Gibbs-White scored twice as Nottingham Forest beat Chelsea 3-2 at the City Ground for the first time since 1997."
+    },
+    {
+      "title": "Nations Championship: Five-try Ireland beat Australia in autumn finale",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/rugby-union/articles/cw987l0ej11mo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/fad8/live/3e7ca7a0-eaab-11f1-9d2d-dd9286f639a6.jpg",
+      "published": "11/27/2026, 10:37:11 PM",
+      "desc": "Ireland secure a fifth-place finish in the inaugural Nations Championship thanks to a 38-14 victory over Australia in London."
+    },
+    {
+      "title": "Ohio State vs. Michigan: Ranking Every Heisman Trophy Finalist Since 2000",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/college-football/michigan-ohio-state-heisman-finalists",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/11/1294/728/4defd379-nfl-16x9-1.jpg?ve=1&tl=1",
+      "published": "11/27/2026, 10:15:53 PM",
+      "desc": "Here are Ohio State and Michigan's top Heisman Trophy finalists on offense and defense since 2000."
+    },
+    {
+      "title": "Bengals WR Higgins dealing with 'sore' hamstring, says Taylor - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50614804/bengals-wr-higgins-dealing-sore-hamstring-says-taylor",
+      "image": "https://a.espncdn.com/photo/2026/1005/r1726529_1296x729_16-9.jpg",
+      "published": "11/27/2026, 9:58:55 PM",
+      "desc": "Bengals receiver Tee Higgins is dealing with a \"sore\" hamstring, according to coach Zac Taylor, and is listed as questionable for Sunday's game vs. the Saints."
+    },
     {
       "title": "Southampton v Middlesbrough LIVE: Text commentary & radio analysis",
       "source": "BBC Sport",
@@ -76,126 +180,54 @@
       "desc": "The University of Southern California’s marching band will not perform during this weekend’s rivalry game against UCLA thanks to a prank."
     },
     {
-      "title": "Iowa Keeps CFP Hopes Alive, Trounces Nebraska Behind QB Hank Brown",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/college-football/iowa-nebraska-game-recap-college-football-playoff-rankings-hank-brown",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/11/1294/728/hank.jpg?ve=1&tl=1",
-      "published": "11/27/2026, 8:48:55 PM",
-      "desc": "Iowa quarterback Hank Brown ran for three touchdowns and threw for another, and the No. 13 Hawkeyes defeated Nebraska, 31-7."
-    },
-    {
-      "title": "Flyers sit Matvei Michkov, due to 'internal team matter' - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nhl/story/_/id/50613799/flyers-sit-matvei-michkov-due-internal-team-matter",
-      "image": "https://a.espncdn.com/photo/2024/1230/r1433376_1296x729_16-9.jpg",
-      "published": "11/27/2026, 8:38:19 PM",
-      "desc": "Flyers top scorer Matvei Michkov was out of Philadelphia's lineup Friday afternoon \"due to an internal team matter,\" the team announced."
-    },
-    {
-      "title": "Lakers' Reaves available after missing 5 games with heel bruise - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50613364/lakers-reaves-available-missing-5-games-heel-bruise",
-      "image": "https://a.espncdn.com/photo/2026/1111/r1744439_1296x729_16-9.jpg",
-      "published": "11/27/2026, 7:41:53 PM",
-      "desc": "Lakers guard Austin Reaves is available to play in Friday night's NBA Cup matchup against the Spurs after missing the past five games with a heel bruise."
-    },
-    {
       "title": "Pirates trade C Henry Davis to Diamondbacks, sources say - ESPN",
       "source": "ESPN",
       "url": "https://www.espn.com/mlb/story/_/id/50613350/pirates-trade-c-henry-davis-diamondbacks-sources-say",
       "image": "https://a.espncdn.com/photo/2026/1127/r1752154_1296x729_16-9.jpg",
       "published": "11/27/2026, 7:38:27 PM",
       "desc": "The Pirates are sending former No. 1 overall pick Henry Davis to Arizona in exchange for utility player Tim Tawa, sources told ESPN's Jeff Passan"
-    },
-    {
-      "title": "Cardinals QB Carson Beck Out Against Commanders, Josh Johnson To Start Again",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/nfl/arizona-cardinals-carson-beck-back-injury-washington-commanders",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/11/1294/728/johnsonh1.jpg?ve=1&tl=1",
-      "published": "11/27/2026, 7:35:50 PM",
-      "desc": "Arizona Cardinals rookie quarterback Carson Beck will miss a second straight game on Sunday with a back injury."
-    },
-    {
-      "title": "England v New Zealand: Nations Championship game chance for All Blacks to arrest decline",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/rugby-union/articles/cmkgkl7de60go",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/a029/live/a52b97c0-ea8a-11f1-a739-457c2295eaba.jpg",
-      "published": "11/27/2026, 7:22:26 PM",
-      "desc": "Statistically, this generation of All Blacks is the weakest in decades. How has a sporting shorthand for success slipped so far?"
-    },
-    {
-      "title": "Ireland vs Australia LIVE: Nations Championship 2026 - build-up, team news, match stats, live text & radio commentary",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/rugby-union/live/cqx2evz5k1v5t",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/17c9/live/07d0d080-e67a-11f1-a5bc-ddaec99ca2c4.jpg",
-      "published": "11/27/2026, 7:22:25 PM",
-      "desc": "Follow build-up, team news, match stats, live text & radio commentary as Ireland take on Australia in the fifth place play-off at the Allianz Stadium, Twickenham, London."
-    },
-    {
-      "title": "Nottingham Forest vs Chelsea LIVE: Premier League score, lineups, commentary & updates",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/football/live/cme3d91zygp8t",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ac01/live/b440dab0-ea92-11f1-8d0e-57e68ad3d9a9.jpg",
-      "published": "11/27/2026, 7:22:24 PM",
-      "desc": "Follow live text commentary as Nottingham Forest host Chelsea in the Premier League."
-    },
-    {
-      "title": "2026 College Football Odds: Will Head Coach Kyle Whittingham Leave Michigan?",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/college-football/fired-coach-odds-kyle-whittingham-leave-michigan",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/11/1294/728/gettyimages-2294976999-scaled.jpg?ve=1&tl=1",
-      "published": "11/27/2026, 7:10:50 PM",
-      "desc": "As Michigan prepares to face Ohio State in another historic edition of The Game, could Kyle Whittingham be fired after one season? See the latest odds."
-    },
-    {
-      "title": "Demario Davis Explains Why Aaron Glenn Is Right Coach For Jets",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/nfl/demario-davis-aaron-glenn-quote-jets-head-coaches",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/11/1294/728/glenn2.jpg?ve=1&tl=1",
-      "published": "11/27/2026, 5:53:33 PM",
-      "desc": "New York Jets linebacker Demario Davis gave a strong public backing for head coach Aaron Glenn."
-    },
-    {
-      "title": "Jerry Jones Believes In Brian Schottenheimer Even After Latest Cowboys' Loss",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/nfl/dallas-cowboys-philadelphia-eagles-thanksgiving-loss-jerry-jones",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/11/1294/728/jonesh1.jpg?ve=1&tl=1",
-      "published": "11/27/2026, 5:39:05 PM",
-      "desc": "Jerry Jones says he still believes Brian Schottenheimer is the right coach for the Dallas Cowboys, even after losing to the Eagles on Thanksgiving."
-    },
-    {
-      "title": "2026 College Football Hot Seat Odds: Which Coaches Could Be Out?",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/college-football/cfb-coaches-hot-seat-odds-fired",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/11/1294/728/16x9_1024.png?ve=1&tl=1",
-      "published": "11/27/2026, 5:35:57 PM",
-      "desc": "Which college football coaches are on the hottest seats heading into rivalry weekend? See the latest odds from Kalshi."
-    },
-    {
-      "title": "Sources - Bears expected to place TE Colston Loveland (knee) on IR - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/50612564/sources-bears-expected-place-te-colston-loveland-knee-ir",
-      "image": "https://a.espncdn.com/photo/2026/1126/r1751737_1296x729_16-9.jpg",
-      "published": "11/27/2026, 5:23:08 PM",
-      "desc": "The Bears are expected to place TE Colston Loveland on IR with a left knee injury but they believe he could return later this season, sources told ESPN."
-    },
-    {
-      "title": "Michigan Reportedly Starting QB Bryce Underwood Against Ohio State",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/college-football/michigan-wolverines-ohio-state-buckeyes-tommy-carr-the-game",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/11/1294/728/underwoodh1.jpg?ve=1&tl=1",
-      "published": "11/27/2026, 5:17:25 PM",
-      "desc": "Michigan has reportedly made a decision on which of Bryce Underwood or Tommy Carr will start The Game against Ohio State."
     }
   ],
   "tech": [
     {
-      "title": "I found the best Black Friday PS5 deals LIVE: console stock updates, $54 DualSense controllers and games from $9 - Tom's Guide",
+      "title": "Black Friday PS5 deals you can still snag — save on DualSense controllers and games - Tom's Guide",
       "source": "Tom's Guide",
-      "url": "https://www.tomsguide.com/live/news/ps5-black-friday-deals-november-27-2026",
-      "image": "https://cdn.mos.cms.futurecdn.net/Pbn8TY868G6zDeCew6Egvm-2560-80.png",
-      "published": "11/27/2026, 10:33:59 PM",
+      "url": "https://www.tomsguide.com/gaming/playstation/black-friday-ps5-deals-you-can-still-snag-save-on-dualsense-controllers-and-games",
+      "image": "https://cdn.mos.cms.futurecdn.net/NsRny455K2jZC4S7Qk6eeG-2000-80.jpg",
+      "published": "11/28/2026, 2:26:22 AM",
       "desc": "The best PS5 Black Friday deals for every budget"
+    },
+    {
+      "title": "Switch 2 Black Friday deals LIVE! Get $50 off console bundles, top Nintendo games from $9 and 50% off accessories with these last-minute deals - Tom's Guide",
+      "source": "Tom's Guide",
+      "url": "https://www.tomsguide.com/live/news/best-nintendo-switch-2-black-friday-deals-live-november-27-2026",
+      "image": "https://cdn.mos.cms.futurecdn.net/qsWSPwsc5khnWKKmN4rWNk-2000-80.jpg",
+      "published": "11/28/2026, 12:43:29 AM",
+      "desc": "I'm hand-picking today's best Nintendo Switch Black Friday deals"
+    },
+    {
+      "title": "The 25 best gaming deals we’ve found so far for Black Friday - The Verge",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1042951/best-black-friday-gaming-deals-ps5-nintendo-2026-sale",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/World-of-Warcraft-Shaman-keyart.png?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "published": "11/27/2026, 9:50:00 PM",
+      "desc": "Our team has been dredging the best gaming deals this Black Friday, including consoles, games, controllers, and headsets for a variety of platforms."
+    },
+    {
+      "title": "The Best Black Friday iPhone Deals Still Available - MacRumors",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/11/27/best-black-friday-iphone-deals-2026/",
+      "image": "https://images.macrumors.com/t/HDfgg4R4AbLvHIqCF9mShTcXJU4=/2500x/article-new/2026/11/iphone-duo-red.jpeg",
+      "published": "11/27/2026, 9:42:34 PM",
+      "desc": "Cellular carriers have always offered big savings on the newest iPhone models during the holidays, and Black Friday 2026 is no different, with major..."
+    },
+    {
+      "title": "‘GTA VI’ release has swept PlayStation 5 off the shelves worldwide - The Washington Post",
+      "source": "The Washington Post",
+      "url": "https://www.washingtonpost.com/world/2026/11/27/gta-vi-release-has-swept-playstation-5-off-shelves-worldwide/",
+      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/3S2DJHNAEVBH6HEXKRGWMFDTZ4_size-normalized.jpg&w=1440",
+      "published": "11/27/2026, 7:50:41 PM",
+      "desc": "The highly anticipated game landed in an already strained market, where console manufacturers have been hit hard by a global memory chip shortage."
     },
     {
       "title": "I’ve tested most Dyson products. These are the best Dyson Black Friday deals to grab - CNN",
@@ -206,52 +238,20 @@
       "desc": "From hair tools to cordless vacuums, many Dyson products are on sale this Black Friday. I found the deals that are worth the investment."
     },
     {
-      "title": "We Got GTA 6 Online Before GTA 6 Online - TechPowerUp",
-      "source": "Techpowerup.com",
-      "url": "https://www.techpowerup.com/355274/we-got-gta-6-online-before-gta-6-online",
-      "image": "https://www.techpowerup.com/img/Tdj2TNBRAxGIILJc.jpg",
-      "published": "11/27/2026, 6:38:27 PM",
-      "desc": "Progress on GTA 6 PC ports is being made at an astonishing pace, mainly thanks to AI models doing most of the grunt work. However, it can't be denied that, even though most of the GTA 6 PC ports currently are \"vibe-coded,\" they are doing something unprecedent…"
+      "title": "Yooka-Laylee studio explains upcoming Definitive Edition's absence on Xbox to 'frustrated' fans - Eurogamer.net",
+      "source": "Eurogamer.net",
+      "url": "https://www.eurogamer.net/yooka-laylee-skipping-xbox-costs",
+      "image": "https://assetsio.gnwcdn.com/yooka-replayee.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "published": "11/27/2026, 7:08:10 PM",
+      "desc": "Yooka-Laylee and the Impossible Lair: Definitive Edition is skipping Xbox Series X/S, and the studio blames it on development costs associated with the port."
     },
     {
-      "title": "Site News: Nintendo Life's Black Friday Sale - Nintendo Life",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/11/site-news-nintendo-lifes-black-friday-sale",
-      "image": "https://images.nintendolife.com/eecbc5fa0f938/1280x720.jpg",
-      "published": "11/27/2026, 6:00:00 PM",
-      "desc": "Support us with 10% off"
-    },
-    {
-      "title": "The 50+ Best Apple Black Friday Deals on AirPods, iPads, MacBooks, and More - MacRumors",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/11/26/50-best-apple-black-friday-deals/",
-      "image": "https://images.macrumors.com/t/ZjbOHnpshwjQ7BMixVRPB48cLXA=/2500x/article-new/2026/11/Black-Friday-Deals-26-1.jpg",
-      "published": "11/27/2026, 5:31:17 PM",
-      "desc": "Black Friday is in full swing, and now is the best time of the year to shop online for great deals. This year we're tracking big discounts on..."
-    },
-    {
-      "title": "‘GTA 6’ Is Already One Of The Best-Selling Games Ever, Report Says - Forbes",
-      "source": "Forbes",
-      "url": "https://www.forbes.com/sites/paultassi/2026/11/27/gta-6-is-already-one-of-the-best-selling-games-ever-says-report/",
-      "image": "",
-      "published": "11/27/2026, 5:06:04 PM",
-      "desc": ""
-    },
-    {
-      "title": "Like clockwork, the Pixel 11 is a way better buy after a few months [Video] - 9to5Google",
-      "source": "9to5google.com",
-      "url": "http://9to5google.com/2026/11/27/like-clockwork-the-pixel-11-is-a-way-better-buy-after-a-few-months-video/",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/09/Pixel-11-design-6.jpg?quality=82&strip=all&resize=1200,628",
-      "published": "11/27/2026, 4:45:00 PM",
-      "desc": "As we all know, with price drops and some months on from launch, the Pixel 11 is an even better buy than it has been. Here's why."
-    },
-    {
-      "title": "We’ve Found 10 Excellent Game Deals for $20 or Less in Black Friday Sales - IGN",
-      "source": "IGN",
-      "url": "https://www.ign.com/articles/excellent-game-deals-for-20-dollars-or-less-in-black-friday-sales",
-      "image": "https://assets-prd.ignimgs.com/2026/11/27/10-games-under-20-bf-1795790276639.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "published": "11/27/2026, 3:44:29 PM",
-      "desc": "Black Friday sales are full of video game deals this year, but we've narrowed down 10 of the best that will only cost you $20 or less to pick up right now, including Elden Ring, Resident Evil 4, and more."
+      "title": "Anker’s 100W universal travel charger is down to $60, its lowest price yet - The Verge",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1041006/anker-100w-universal-travel-charger-black-friday-deal-sale",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/anker-nano-100w-universal-travel-adapter.png?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "published": "11/27/2026, 6:30:00 PM",
+      "desc": "This discounted travel charger from Anker will keep all of your devices topped up on your next vacation with USB-A and USB-C ports to deliver up to 100W."
     }
   ],
   "education": [
@@ -368,6 +368,15 @@
     },
     {
       "rank": 6,
+      "title": "Mama, Can You Hear Me",
+      "artist": "Everen Hale",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/8a/9d/038a9d44-d0b5-acc2-2479-b87d2c89c7ec/artwork.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/e5/08/bee508a2-b585-cb93-0b7e-7df55fd67671/mzaf_17032394708488189611.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/mama-can-you-hear-me/6804471042?i=6804471044&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Everen%20Hale%20Mama%2C%20Can%20You%20Hear%20Me"
+    },
+    {
+      "rank": 7,
       "title": "Pure",
       "artist": "SIENNA SPIRO",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/e5/61/f4e561f5-3e73-68c7-7ca4-295ac5a063ed/26UMGIM51351.rgb.jpg/300x300bb.jpg",
@@ -376,22 +385,13 @@
       "searchUrl": "https://www.youtube.com/results?search_query=SIENNA%20SPIRO%20Pure"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "Choosin' Texas",
       "artist": "Ella Langley",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/300x300bb.jpg",
       "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/49/4c/38494cb4-f9e0-1db4-0b84-8c478cb55390/mzaf_4251933786704889664.plus.aac.p.m4a",
       "appleUrl": "https://music.apple.com/gb/album/choosin-texas/1844932149?i=1844932150&uo=4",
       "searchUrl": "https://www.youtube.com/results?search_query=Ella%20Langley%20Choosin'%20Texas"
-    },
-    {
-      "rank": 8,
-      "title": "Mama, Can You Hear Me",
-      "artist": "Everen Hale",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/8a/9d/038a9d44-d0b5-acc2-2479-b87d2c89c7ec/artwork.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/e5/08/bee508a2-b585-cb93-0b7e-7df55fd67671/mzaf_17032394708488189611.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/mama-can-you-hear-me/6804471042?i=6804471044&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Everen%20Hale%20Mama%2C%20Can%20You%20Hear%20Me"
     },
     {
       "rank": 9,
@@ -413,24 +413,6 @@
     },
     {
       "rank": 11,
-      "title": "Rise Slow",
-      "artist": "Kimo Sounds",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/27/8a/23278a46-aa21-30f3-9e68-213772c53ea7/825181567094.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/8e/48/578e4876-2078-c1fd-d059-545e35825e95/mzaf_12624640908717768465.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/rise-slow/6789752111?i=6789752112&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Kimo%20Sounds%20Rise%20Slow"
-    },
-    {
-      "rank": 12,
-      "title": "My Body Isn't Ready",
-      "artist": "sombr",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2f/1d/f6/2f1df6d3-09e2-e0a2-2e2b-fd5bb05be1ab/054391214515.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/fc/02/8dfc0240-e88d-aad3-6250-be1a0647a626/mzaf_8060606026433109264.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/my-body-isnt-ready/6781074078?i=6781074080&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=sombr%20My%20Body%20Isn't%20Ready"
-    },
-    {
-      "rank": 13,
       "title": "Great Expectation",
       "artist": "SIENNA SPIRO",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/1e/1b/c61e1b6d-e9dd-40ca-916a-223e1dc5a269/26UMGIM51349.rgb.jpg/300x300bb.jpg",
@@ -439,36 +421,45 @@
       "searchUrl": "https://www.youtube.com/results?search_query=SIENNA%20SPIRO%20Great%20Expectation"
     },
     {
+      "rank": 12,
+      "title": "Rise Slow",
+      "artist": "Kimo Sounds",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/27/8a/23278a46-aa21-30f3-9e68-213772c53ea7/825181567094.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/8e/48/578e4876-2078-c1fd-d059-545e35825e95/mzaf_12624640908717768465.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/rise-slow/6789752111?i=6789752112&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Kimo%20Sounds%20Rise%20Slow"
+    },
+    {
+      "rank": 13,
+      "title": "Boston",
+      "artist": "STELLA LEFTY",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/de/5e/7cde5e7a-612d-9714-d34c-1eb234c85ebb/810129961546.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/0f/c5/440fc55c-cd76-7620-e6f8-b261df255ac0/mzaf_16427196732428704455.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/boston/1884403092?i=1884403093&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=STELLA%20LEFTY%20Boston"
+    },
+    {
       "rank": 14,
+      "title": "My Body Isn't Ready",
+      "artist": "sombr",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2f/1d/f6/2f1df6d3-09e2-e0a2-2e2b-fd5bb05be1ab/054391214515.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/fc/02/8dfc0240-e88d-aad3-6250-be1a0647a626/mzaf_8060606026433109264.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/my-body-isnt-ready/6781074078?i=6781074080&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=sombr%20My%20Body%20Isn't%20Ready"
+    },
+    {
+      "rank": 15,
       "title": "The Sun Will Never Settle",
       "artist": "Kingfishr",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/71/a7/0b71a77c-c647-8c58-ed0a-21beadc44a4d/075679579034.jpg/300x300bb.jpg",
       "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/fe/d0/5efed024-dde2-d546-3296-2fbc6805de80/mzaf_1822292230437382423.plus.aac.p.m4a",
       "appleUrl": "https://music.apple.com/gb/album/the-sun-will-never-settle/6768830561?i=6768830564&uo=4",
       "searchUrl": "https://www.youtube.com/results?search_query=Kingfishr%20The%20Sun%20Will%20Never%20Settle"
-    },
-    {
-      "rank": 15,
-      "title": "Driving Home For Christmas",
-      "artist": "James Arthur",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6b/8d/f4/6b8df4e1-f263-3b12-eef9-3a5bee8906a7/196874938621.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7c/64/66/7c646687-6b8d-ebe2-8770-aca34101a1c4/mzaf_6077547531308199627.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/driving-home-for-christmas/6828062292?i=6828062465&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=James%20Arthur%20Driving%20Home%20For%20Christmas"
     }
   ],
   "movies": [
     {
       "rank": 1,
-      "title": "Street Fighter",
-      "year": "2026",
-      "cert": "12A",
-      "poster": "https://image.tmdb.org/t/p/w342/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
-      "url": "https://www.themoviedb.org/movie/1153576"
-    },
-    {
-      "rank": 2,
       "title": "The Hunger Games: Sunrise on the Reaping",
       "year": "2026",
       "cert": "12A",
@@ -477,22 +468,31 @@
       "url": "https://www.themoviedb.org/movie/1300968"
     },
     {
-      "rank": 3,
-      "title": "Hexed",
+      "rank": 2,
+      "title": "Street Fighter",
       "year": "2026",
-      "cert": "PG",
-      "poster": "https://image.tmdb.org/t/p/w342/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
-      "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
-      "url": "https://www.themoviedb.org/movie/1538497"
+      "cert": "12A",
+      "poster": "https://image.tmdb.org/t/p/w342/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+      "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
+      "url": "https://www.themoviedb.org/movie/1153576"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "Spider-Man: Brand New Day",
       "year": "2026",
       "cert": "12A",
       "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
       "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "url": "https://www.themoviedb.org/movie/969681"
+    },
+    {
+      "rank": 4,
+      "title": "Hexed",
+      "year": "2026",
+      "cert": "PG",
+      "poster": "https://image.tmdb.org/t/p/w342/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+      "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+      "url": "https://www.themoviedb.org/movie/1538497"
     },
     {
       "rank": 5,
@@ -514,21 +514,21 @@
     },
     {
       "rank": 7,
-      "title": "Focker In-Law",
-      "year": "2026",
-      "cert": "12A",
-      "poster": "https://image.tmdb.org/t/p/w342/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
-      "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
-      "url": "https://www.themoviedb.org/movie/1400336"
-    },
-    {
-      "rank": 8,
       "title": "Clashing Through the Snow",
       "year": "2026",
       "cert": "12",
       "poster": "https://image.tmdb.org/t/p/w342/95K1Y96ELBDL3M8kyTVb5wocCtX.jpg",
       "overview": "Rival publishing editors Ryan Mitchell and Hannah Hendricks are stranded by a holiday snowstorm and forced to share a rental car to New York, where a career-saving deal awaits them both. As roadside mishaps and small-town detours pile up, the holiday spirit begins to melt their fierce rivalry into something unexpected.",
       "url": "https://www.themoviedb.org/movie/1611767"
+    },
+    {
+      "rank": 8,
+      "title": "Focker In-Law",
+      "year": "2026",
+      "cert": "12A",
+      "poster": "https://image.tmdb.org/t/p/w342/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
+      "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
+      "url": "https://www.themoviedb.org/movie/1400336"
     }
   ],
   "tv": [
@@ -549,6 +549,15 @@
       "poster": "https://image.tmdb.org/t/p/w342/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
       "overview": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
       "url": "https://www.themoviedb.org/tv/213375"
+    },
+    {
+      "rank": 3,
+      "title": "South Park",
+      "year": "1997",
+      "cert": "U",
+      "poster": "https://image.tmdb.org/t/p/w342/k7n2EVge7G77eMr3brztRGG1fFU.jpg",
+      "overview": "Follow the misadventures of four irreverent grade-schoolers in the quiet, dysfunctional town of South Park, Colorado.",
+      "url": "https://www.themoviedb.org/tv/2190"
     }
   ]
 }
