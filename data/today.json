@@ -1,29 +1,29 @@
 {
-  "generated": "2026-11-28T14:23:50.405Z",
-  "day": 331,
+  "generated": "2026-11-29T14:26:35.908Z",
+  "day": 332,
   "movie": {
-    "title": "The Incredibles",
+    "title": "The Hunchback of Notre Dame",
     "safe": true,
     "cert": "U",
     "source": "tmdb-uk",
-    "year": "2004",
-    "plot": "Bob Parr has given up his superhero days to log in time as an insurance adjuster and raise his three children with his formerly heroic wife in suburbia. But when he receives a mysterious assignment, it's time to get back into costume.",
-    "poster": "https://image.tmdb.org/t/p/w500/2LqaLgk4Z226KkgPJuiOQ58wvrm.jpg",
+    "year": "1996",
+    "plot": "Isolated bell-ringer Quasimodo wishes to leave Notre Dame tower against the wishes of Judge Claude Frollo, his stern guardian and Paris' strait-laced Minister of Justice. His first venture to the outside world finds him Esmeralda, a kind-hearted and fearless Romani woman who openly stands up to Frollo's tyranny.",
+    "poster": "https://image.tmdb.org/t/p/w500/dmMBtXuFzZzLYgeQXkOkg98w2Ak.jpg",
     "genre": "",
     "season": null
   },
   "song": {
-    "key": "Post Malone-Circles",
+    "key": "Fastball-The Way",
     "safe": true,
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7b/1b/1b/7b1b1b0b-7ce2-b223-f9e0-8e36abe51877/19UMGIM78325.rgb.jpg/600x600bb.jpg",
-    "year": "2019",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/d8/93/8e/d8938e34-0eab-6ee8-1dde-b7a9fa4f5101/00720616213020.rgb.jpg/600x600bb.jpg",
+    "year": "1998",
     "v": 4
   },
   "album": {
-    "key": "Joni Mitchell-Blue",
+    "key": "Cocteau Twins-Heaven or Las Vegas",
     "safe": true,
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/00/a2/43/00a24363-cf69-bfd2-a26a-a042d57ab141/075992719926.jpg/600x600bb.jpg",
-    "year": "1971",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/76/cd/61/76cd61e7-0714-dce5-c48e-0f05f8fcb84b/652637001280.png/600x600bb.jpg",
+    "year": "1990",
     "v": 4
   }
 }
