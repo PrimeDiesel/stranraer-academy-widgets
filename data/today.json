@@ -1,29 +1,29 @@
 {
-  "generated": "2026-11-29T14:26:35.908Z",
-  "day": 332,
+  "generated": "2026-11-30T17:13:16.525Z",
+  "day": 333,
   "movie": {
-    "title": "The Hunchback of Notre Dame",
+    "title": "Robin Hood",
     "safe": true,
-    "cert": "U",
-    "source": "tmdb-uk",
-    "year": "1996",
-    "plot": "Isolated bell-ringer Quasimodo wishes to leave Notre Dame tower against the wishes of Judge Claude Frollo, his stern guardian and Paris' strait-laced Minister of Justice. His first venture to the outside world finds him Esmeralda, a kind-hearted and fearless Romani woman who openly stands up to Frollo's tyranny.",
-    "poster": "https://image.tmdb.org/t/p/w500/dmMBtXuFzZzLYgeQXkOkg98w2Ak.jpg",
-    "genre": "",
+    "cert": "PG-13",
+    "source": "omdb-us",
+    "year": "2010",
+    "plot": "In twelfth-century England, Robin Longstride and his band of marauders confront corruption in a local village and lead an uprising against the crown that will forever alter the balance of world power.",
+    "poster": "https://image.tmdb.org/t/p/w500/nEqRBLHEFAwAo38DM3TKx56kHZR.jpg",
+    "genre": "Action, Adventure, Drama",
     "season": null
   },
   "song": {
-    "key": "Fastball-The Way",
+    "key": "Bruno Mars-Uptown Funk",
     "safe": true,
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/d8/93/8e/d8938e34-0eab-6ee8-1dde-b7a9fa4f5101/00720616213020.rgb.jpg/600x600bb.jpg",
-    "year": "1998",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7e/30/c5/7e30c572-aa47-5f7b-c6fd-42d50cd2c56d/886444959797.jpg/600x600bb.jpg",
+    "year": "2014",
     "v": 4
   },
   "album": {
-    "key": "Cocteau Twins-Heaven or Las Vegas",
+    "key": "Zero 7-Simple Things",
     "safe": true,
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/76/cd/61/76cd61e7-0714-dce5-c48e-0f05f8fcb84b/652637001280.png/600x600bb.jpg",
-    "year": "1990",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c0/09/c8/c009c808-ffc7-77b6-1355-92fc6c120af9/885012034942.png/600x600bb.jpg",
+    "year": "2018",
     "v": 4
   }
 }
