@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-11-30T11:23:05.366Z",
-  "nextUpdate": "2026-12-01T11:23:05.366Z",
+  "lastUpdated": "2026-12-01T18:59:43.113Z",
+  "nextUpdate": "2026-12-02T18:59:43.113Z",
   "stats": {
     "total": 23,
     "byCategory": {
@@ -13,18 +13,9 @@
     "withDeadlines": 17,
     "rolling": 6,
     "urgent": 1,
-    "closingSoon": 1
+    "closingSoon": 0
   },
   "competitions": [
-    {
-      "title": "First Lego League",
-      "organisation": "FIRST",
-      "category": "stem",
-      "ageRange": "9-16",
-      "description": "Build and program a Lego robot to complete missions. Teamwork and problem-solving combined!",
-      "link": "https://www.firstlegoleague.org/",
-      "deadline": "2026-12-01"
-    },
     {
       "title": "Wildlife Photographer of the Year",
       "organisation": "Natural History Museum",
@@ -168,6 +159,15 @@
       "description": "International challenge introducing computational thinking through fun puzzles. No coding experience needed!",
       "link": "https://www.bebras.uk/",
       "deadline": "2027-11-20"
+    },
+    {
+      "title": "First Lego League",
+      "organisation": "FIRST",
+      "category": "stem",
+      "ageRange": "9-16",
+      "description": "Build and program a Lego robot to complete missions. Teamwork and problem-solving combined!",
+      "link": "https://www.firstlegoleague.org/",
+      "deadline": "2027-12-01"
     },
     {
       "title": "CREST Awards",
