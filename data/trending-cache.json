@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-06T01:30:59.888Z",
+  "updated": "2026-12-06T09:59:11.592Z",
   "news": [
+    {
+      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4297/live/e9293c20-f011-11f1-b798-c3540079c0bd.png",
+      "published": "12/5/2026, 8:54:40 AM",
+      "desc": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945."
+    },
+    {
+      "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9107/live/27d32010-f000-11f1-8e99-17a57ee02872.png",
+      "published": "12/5/2026, 6:05:01 AM",
+      "desc": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found."
+    },
+    {
+      "title": "Anthropic investor calls for global AI regulations or risk extinction",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
+      "published": "12/5/2026, 6:01:17 AM",
+      "desc": "Billionaire investor tells the BBC if governments do not act he expects \"human extinction in the next few years\"."
+    },
+    {
+      "title": "Bad Bunny, Brooklyn Beckham and Binface: 15 pop culture moments that defined 2026",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6gr8814lzxeo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6f3d/live/8cea8c90-e434-11f1-99a1-253766e7ad8b.png",
+      "published": "12/5/2026, 1:00:02 AM",
+      "desc": "Taylor Swift, Wayne Rooney and Count Binface were among the other viral highlights from the last 12 months."
+    },
     {
       "title": "The pilot was rescued by a drone boat, US media report.",
       "source": "BBC News",
@@ -8,25 +40,113 @@
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
       "published": "12/4/2026, 11:44:49 PM",
       "desc": "Trump said the pilot \"is in great shape\" but that \"nobody knows exactly what happened to the plane\"."
-    },
-    {
-      "title": "Abercynon mum claims £12m Lotto prize after six-month wait",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckdd1g1l4zg4o",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1ff2/live/dbb26f80-f020-11f1-b5c0-67be8ccceb6a.jpg",
-      "published": "12/4/2026, 8:19:27 PM",
-      "desc": "Kath Main's winning ticket was accidentally thrown away before a six-month investigation confirmed her claim"
-    },
-    {
-      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9fbb/live/dfdfac00-f000-11f1-8e99-17a57ee02872.jpg",
-      "published": "12/4/2026, 5:30:48 PM",
-      "desc": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors."
     }
   ],
   "sports": [
+    {
+      "title": "Australian Open: Rory McIlroy loses ground on leader Joaquin Niemann",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/golf/articles/cwdd1nyj0vv5o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/6ab7/live/f63f8080-f076-11f1-bc5d-dded2efb965f.jpg",
+      "published": "12/5/2026, 9:37:11 AM",
+      "desc": "Rory McIlroy says he is unlikely to win the Australian Open after losing more ground to Joaquin Niemann."
+    },
+    {
+      "title": "Australia v New Zealand: Cameron Bancroft in contention for first Test in Perth",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/f7c1/live/26ed68a0-f07c-11f1-a31c-5500d230bb6a.jpg",
+      "published": "12/5/2026, 8:37:09 AM",
+      "desc": "Australia coach Andrew McDonald says Cameron Bancroft remains under consideration for the New Zealand Test series despite his issues with Pat Cummins over the sandpaper scandal."
+    },
+    {
+      "title": "Utah preserves perfect season, wins Big 12 title over Texas Tech - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50690581/utah-preserves-perfect-season-wins-big-12-title-texas-tech",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1755803_1296x729_16-9.jpg",
+      "published": "12/5/2026, 8:30:11 AM",
+      "desc": "Utah erased a 19-point deficit to stun Texas Tech 34-33, preserving its undefeated season and keeping its hopes of earning the No. 1 seed in the CFP alive."
+    },
+    {
+      "title": "Ella Toone: Man Utd midfielder's swift comeback for England shows character",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/a112/live/f53387d0-efff-11f1-8e99-17a57ee02872.jpg",
+      "published": "12/5/2026, 8:22:08 AM",
+      "desc": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving."
+    },
+    {
+      "title": "Victor Wembanyama calls Spurs' starting five NBA's best after Cup win - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50690481/victor-wembanyama-calls-spurs-starting-five-nba-best-nba-cup-win",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1755799_1296x729_16-9.jpg",
+      "published": "12/5/2026, 7:47:39 AM",
+      "desc": "Victor Wembanyama believes the Spurs have \"the best lineup in the NBA\" after he scored 40 points in Friday night's 129-122 win in the NBA Cup quarterfinals."
+    },
+    {
+      "title": "Tony Pulis column: 'Why man-management is harder without full control of your club'",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/football/articles/cqly4m78er66o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/4493/live/2ec0d4a0-eefa-11f1-99b6-a35a62fa4264.jpg",
+      "published": "12/5/2026, 7:37:15 AM",
+      "desc": "BBC Sport columnist Tony Pulis explains why psychology and man-management is still a big part of being a manager, but is more difficult in the modern game."
+    },
+    {
+      "title": "Texas Tech confident top-8 CFP seed awaits after loss to Utah - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50690422/texas-tech-confident-top-8-cfp-seed-awaits-loss-utah",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1755797_1296x729_16-9.jpg",
+      "published": "12/5/2026, 7:25:21 AM",
+      "desc": "Texas Tech coach Joey McGuire believes the Red Raiders should have a shot at a CFP home game after a heartbreaking 34-33 loss to Utah on Friday night."
+    },
+    {
+      "title": "UK Championship 2026: Judd Trump beats Ronnie O'Sullivan to reach semi-finals",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/snooker/articles/cwm2mymnzn7no",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/0c27/live/732a6220-f00b-11f1-99b6-a35a62fa4264.jpg",
+      "published": "12/5/2026, 7:22:10 AM",
+      "desc": "Judd Trump holds off Ronnie O'Sullivan to win 6-4 and move into the semi-finals of the UK Championship at York Barbican."
+    },
+    {
+      "title": "Divock Origi: From Liverpool to Harvard - life after football",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/6482/live/a354dec0-ef26-11f1-9997-39ed46de714d.jpg",
+      "published": "12/5/2026, 7:22:08 AM",
+      "desc": "Divock Origi has swapped football for Harvard. BBC Sport sits down with the former Liverpool forward."
+    },
+    {
+      "title": "Conference Championship Weekend: 3 Takeaways From Utah's Comeback Win Over Texas Tech",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/college-football/conference-championship-games-big-12-acc-sec-big-ten",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/cfb-16x9-1.jpg?ve=1&tl=1",
+      "published": "12/5/2026, 7:00:40 AM",
+      "desc": "The Big 12 title game between Texas Tech and Utah kicked off conference championship weekend with a bang. FOX Sports' Ben Portnoy offers up his takeaways from Friday night's action."
+    },
+    {
+      "title": "9 ejected, 6 draw bans as benches clear in Manhattan-Fairfield brawl - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50690083/9-ejected-6-draw-bans-benches-clear-manhattan-fairfield-brawl",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1205/f84e0f1b-c842-4d77-b70b-5de6f3bc6e36/f84e0f1b-c842-4d77-b70b-5de6f3bc6e36.jpg",
+      "published": "12/5/2026, 5:56:03 AM",
+      "desc": "Friday night's game between Manhattan and Fairfield saw nine players ejected and six receive one-game suspensions after a massive brawl broke out in the second half."
+    },
+    {
+      "title": "Boise State secures Pac-12 championship, likely CFP berth - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50689784/boise-state-secures-pac-12-championship-likely-cfp-berth",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1755785_1296x729_16-9.jpg",
+      "published": "12/5/2026, 5:03:53 AM",
+      "desc": "On its home field Friday night in Idaho, Boise State defeated San Diego State 28-17 in the Pac-12 championship game to improve to 11-2 with a victory that likely wraps up a berth in the 12-team College Football Playoff."
+    },
+    {
+      "title": "Florida guard Murray confirms she was 'physically attacked' - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/womens-college-basketball/story/_/id/50688522/florida-guard-murray-confirms-was-physically-attacked",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1755745_1296x729_16-9.jpg",
+      "published": "12/5/2026, 1:55:28 AM",
+      "desc": "In the hope of addressing \"speculation\" about the incident, Florida Gators guard Moriah Murray, in a statement posted to social media on Friday, said that she was \"physically attacked\" during an incident involving teammates this week in Gainesville."
+    },
     {
       "title": "Oregon Is Reportedly Bringing Back Chip Kelly To Do What He Does Best",
       "source": "Fox Sports",
@@ -34,14 +154,6 @@
       "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/gettyimages-2303185571-1.jpg?ve=1&tl=1",
       "published": "12/5/2026, 1:12:10 AM",
       "desc": "Oregon filled its offensive coordinator vacancy with a name familiar to the program"
-    },
-    {
-      "title": "Ospreys 7-45 Leinster: Welsh side humbled at home by URC defending champions",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/rugby-union/articles/cq3dgm38ld83o",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/4af3/live/ebf78ea0-f022-11f1-baaf-215dc37ff506.jpg",
-      "published": "12/5/2026, 12:22:09 AM",
-      "desc": "Ospreys are again humbled at their new St Helen's home as United Rugby Championship holders Leinster eased to a seven-try victory."
     },
     {
       "title": "Sources - Chip Kelly set to be Oregon offensive coordinator - ESPN",
@@ -74,105 +186,17 @@
       "image": "https://a.espncdn.com/photo/2026/1201/r1753823_1024x576_16-9.jpg",
       "published": "12/4/2026, 11:49:31 PM",
       "desc": "Jim Mora sued Colorado State system chancellor Tony Frank and the system's board of governors on Friday, alleging the school manufactured reasons to fire him to avoid paying a roughly $8 million buyout."
-    },
-    {
-      "title": "Football gossip: Donnarumma, Araujo, Varela, Abraham, Zirkzee, Lankshear, Le Bris, Keane, Lewandowski, Yassine",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3ca0/live/dbff5c60-f033-11f1-99b6-a35a62fa4264.png",
-      "published": "12/4/2026, 11:07:18 PM",
-      "desc": "Manchester City look to retain Gianluigi Donnarumma amid European interest, Liverpool weigh up whether to sign Ronald Araujo permanently and Napoli eye Aston Villa's Tammy Abraham."
-    },
-    {
-      "title": "Brock Purdy, Cam Skattebo Injury Updates Ahead Of 49ers, Giants Matchup",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/nfl/brock-purdy-cleared-to-play-for-the-49ers-rb-cam-skattebo-is-out-for-the-giants",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/gettyimages-2305737128.jpg?ve=1&tl=1",
-      "published": "12/4/2026, 10:54:12 PM",
-      "desc": "Status for San Francisco 49ers quarterback Brock Purdy and New York Giants running back Cameron Skattebo ahead of Sunday's matchup."
-    },
-    {
-      "title": "Tiger improves slightly but still in last place in the Bahamas - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/golf/story/_/id/50687277/tiger-improves-slightly-last-place-bahamas",
-      "image": "https://a.espncdn.com/photo/2026/1204/r1755687_1296x729_16-9.jpg",
-      "published": "12/4/2026, 10:49:16 PM",
-      "desc": "Tiger Woods shot a 3-over 75 at the Hero World Challenge on Friday, two strokes better than Thursday's round, but he still finds himself in last place in the Bahamas."
-    },
-    {
-      "title": "Vladyslav Sirenko: Ukrainian boxer says he was bitten by Charles Martin",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/boxing/articles/c54gnwgrjmxvo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d849/live/cff7e3c0-f02d-11f1-baaf-215dc37ff506.jpg",
-      "published": "12/4/2026, 10:22:15 PM",
-      "desc": "Vladyslav Sirenko claims he was bitten by former heavyweight champion Charles Martin during their fight in Riyadh, while Ireland's Aaron McKenna defends his middleweight title."
-    },
-    {
-      "title": "Derby County takeover: Turki Alalshikh prepares to revive interest in takeover of Championship club",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/football/articles/c6kgv15pvlddo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3144/live/4f65b840-94d4-11f1-8a9a-13c674e4e5fe.jpg",
-      "published": "12/4/2026, 10:22:10 PM",
-      "desc": "Saudi Arabia government official Turki Alalshikh prepares to revive his interest in completing a takeover of Championship side Derby County."
-    },
-    {
-      "title": "Will NFL Reformat Playoffs? Is An 18-Game Schedule On The Horizon? Execs Weigh In",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/nfl/nfl-reformat-playoffs-18-game-schedule",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/artboard-1jeff-6.jpg?ve=1&tl=1",
-      "published": "12/4/2026, 9:56:08 PM",
-      "desc": "Will the NFL change its playoff format? We asked around the league, and here's what we learned."
-    },
-    {
-      "title": "'The Game Has Changed': QB Matthew Stafford Limiting Rams, 'Creative' Sean McVay",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/nfl/colin-cowherd-los-angeles-rams-chiefs-loss-sean-mcvay",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/staffordh1.jpg?ve=1&tl=1",
-      "published": "12/4/2026, 9:13:02 PM",
-      "desc": "Colin Cowherd made the case for why Matthew Stafford is holding back Sean McVay and the Los Angeles Rams on \"The Herd.\""
-    },
-    {
-      "title": "Hero World Challenge: Tiger Woods still off the pace in Bahamas despite improved second round",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/golf/articles/c6m2lxdgjjx2o",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/07dc/live/348814c0-f01c-11f1-b5c0-67be8ccceb6a.jpg",
-      "published": "12/4/2026, 9:07:13 PM",
-      "desc": "Tiger Woods cards five bogeys and two birdies in a marginally improved second round at the Hero World Challenge in the Bahamas."
-    },
-    {
-      "title": "Ohio State opts against bowl game after missing out on CFP - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/story/_/id/50686570/ohio-state-opts-bowl-game-missing-cfp",
-      "image": "https://a.espncdn.com/photo/2026/1204/r1755616_1296x729_16-9.jpg",
-      "published": "12/4/2026, 8:59:35 PM",
-      "desc": "Ohio State, citing \"the health and safety of our team\" being at risk, opted not to play in a bowl game after missing out on the College Football Playoff."
-    },
-    {
-      "title": "EFL Championship LIVE: Sheffield United v West Ham United - build-up, team news, score, text commentary, match stats & head-to-head",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/football/live/c9dr1zyz2r42t",
-      "image": "https://static.files.bbci.co.uk/core/website/assets/static/sport/images/metadata/poster-1024x576.146fae5646.png",
-      "published": "12/4/2026, 7:37:24 PM",
-      "desc": "Follow live text commentary, score updates and match stats as Sheffield United take on West Ham United in the Championship."
-    },
-    {
-      "title": "Sources - QB Drew Lock to have elbow surgery, out for season - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/50686168/sources-qb-drew-lock-elbow-surgery-season",
-      "image": "https://a.espncdn.com/photo/2026/1113/r1745471_1296x729_16-9.jpg",
-      "published": "12/4/2026, 7:36:30 PM",
-      "desc": "Drew Lock is scheduled to undergo a season-ending elbow tendon repair next week, sources told ESPN and NFL Network, giving the quarterback a recovery time frame to throw before next season's OTAs."
-    },
-    {
-      "title": "Cardinals' Slovis to make 1st career start with Beck ruled out - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/50685826/cardinals-slovis-make-1st-career-start-beck-ruled-out",
-      "image": "https://a.espncdn.com/photo/2026/1204/r1755549_1296x729_16-9.jpg",
-      "published": "12/4/2026, 6:19:51 PM",
-      "desc": "Cardinals coach Mike LaFleur said Friday that rookie quarterback Carson Beck will not play Sunday against the Eagles and that third-year quarterback Kedon Slovis will make his first career start."
     }
   ],
   "tech": [
+    {
+      "title": "Round Up: The First Impressions Of Xenoblade Chronicles 3 - Switch 2 Edition Are In - Nintendo Life",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/round-up-the-first-impressions-of-xenoblade-chronicles-3-switch-2-edition-are-in",
+      "image": "https://images.nintendolife.com/39e81fca7318b/1280x720.jpg",
+      "published": "12/5/2026, 2:30:00 AM",
+      "desc": "Here's what the critics had to say"
+    },
     {
       "title": "Exclusive | A James Bond-Themed Mansion Sets Delray Beach Price Record at Nearly $60 Million - WSJ",
       "source": "The Wall Street Journal",
@@ -180,6 +204,30 @@
       "image": "",
       "published": "12/5/2026, 1:30:57 AM",
       "desc": ""
+    },
+    {
+      "title": "Sound the hunting horns—Monster Hunter Wilds is approaching! - Nintendo",
+      "source": "Nintendo.com",
+      "url": "https://www.nintendo.com/us/whatsnew/sound-the-hunting-horns-monster-hunter-wilds-is-approaching/",
+      "image": "https://assets.nintendo.com/image/upload/v1643742733/ncom/global/social-share.jpg",
+      "published": "12/5/2026, 1:04:32 AM",
+      "desc": "Ready your hunting party and dive into the story and features of the Monster Hunter Wilds game, available now for Nintendo Switch 2."
+    },
+    {
+      "title": "Leak after leak, the Galaxy S27 Pro sounds less and less interesting - PhoneArena",
+      "source": "PhoneArena",
+      "url": "https://www.phonearena.com/news/leak-after-leak-the-galaxy-s27-pro-sounds-less-and-less-interesting_id185373",
+      "image": "",
+      "published": "12/5/2026, 12:54:19 AM",
+      "desc": ""
+    },
+    {
+      "title": "Ubisoft Won't Offer Rayman Origins: Enhanced Edition Separately - Nintendo Life",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/ubisoft-wont-offer-rayman-origins-enhanced-edition-separately",
+      "image": "https://images.nintendolife.com/4ce5d6910a27d/1280x720.jpg",
+      "published": "12/5/2026, 12:45:00 AM",
+      "desc": "\"For now we wanted to make it only available to Retold\""
     },
     {
       "title": "The unspoken social rules of LA life revealed – including the ultimate faux pas that judgy locals won’t forgive - New York Post",
@@ -198,44 +246,12 @@
       "desc": "'A portion of the events have writing that is significantly below our quality standards'"
     },
     {
-      "title": "Yo is back to remind us of a time when the internet was fun - TechCrunch",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/yo-logo-phone.jpg?resize=1200,800",
-      "published": "12/4/2026, 10:22:13 PM",
-      "desc": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more."
-    },
-    {
-      "title": "Google Health 5.14 update rolling out with search function, ‘Today’ updates - 9to5Google",
+      "title": "Android 18 preps upgrades for Pixel lock screen shortcuts, notification badges, not live yet [Gallery] - 9to5Google",
       "source": "9to5google.com",
-      "url": "http://9to5google.com/2026/12/04/google-health-5-14-update-search-today/",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/fitbit-edge-google-health-app.jpg?quality=82&strip=all&resize=1200,628",
-      "published": "12/4/2026, 9:40:00 PM",
-      "desc": "Rolling out now, the latest Google Health update, v5.14, is bringing some overdue updates to the “Today” dashboard as well..."
-    },
-    {
-      "title": "‘Human Barbie’ reveals all after undergoing $35K designer vagina procedure — and her wild plans for future surgeries - New York Post",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/04/lifestyle/socal-human-barbie-reveals-all-after-designer-vagina-procedure/",
-      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/COMP_1b8234.jpg?quality=75&strip=all&w=1200",
-      "published": "12/4/2026, 9:25:00 PM",
-      "desc": "Marcela Iglesias, the self-proclaimed “Queen of Hollywood,” made headlines back in June when she revealed her grand plans to undergo a groundbreaking designer vagina procedure."
-    },
-    {
-      "title": "Android 18 Beta 1 makes a surprise early debut for Pixel phones, and here's what's new - Android Authority",
-      "source": "Android Authority",
-      "url": "https://www.androidauthority.com/android-18-beta-1-3743142/",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2024/02/Android-statue-at-MWC-2024.jpg",
-      "published": "12/4/2026, 8:43:00 PM",
-      "desc": "Want to get started testing next year's big Android release? Today's your chance, with the release of Android 18 Beta 1."
-    },
-    {
-      "title": "Former Sen Ben Sasse shares candid update after brutal pancreatic cancer radiation - Fox News",
-      "source": "Fox News",
-      "url": "https://www.foxnews.com/health/former-sen-ben-sasse-shares-candid-update-brutal-pancreatic-cancer-radiation",
-      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/ben-sasse.jpg",
-      "published": "12/4/2026, 8:35:52 PM",
-      "desc": "Ben Sasse says more tumors are dead after five days of targeted SBRT radiation at MD Anderson, joking that he now \"glows in the dark\" as fatigue takes its toll."
+      "url": "http://9to5google.com/2026/12/04/android-18-pixel-lock-screen-shortcut-notification-badge-prep/",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/android-18-notification-badge-1.jpg?quality=82&strip=all&resize=1200,628",
+      "published": "12/4/2026, 10:55:00 PM",
+      "desc": "Google’s first Android 18 Beta is here for Pixel phones and, while there’s very little new by default, there are..."
     }
   ],
   "education": [
@@ -334,24 +350,6 @@
     },
     {
       "rank": 4,
-      "title": "Love is Blind (feat. Jung Kook)",
-      "artist": "CODE KUNST",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/7d/f8/5b7df8d8-091e-748c-f992-5994f9650738/FrontCoverImage_1.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/20/34/bf203453-07b0-3599-c453-45800cc6b8db/mzaf_12826685518643516091.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/love-is-blind-feat-jung-kook/6841269747?i=6841269754&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=CODE%20KUNST%20Love%20is%20Blind%20(feat.%20Jung%20Kook)"
-    },
-    {
-      "rank": 5,
-      "title": "The Sun Will Never Settle",
-      "artist": "Kingfishr",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/71/a7/0b71a77c-c647-8c58-ed0a-21beadc44a4d/075679579034.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/fe/d0/5efed024-dde2-d546-3296-2fbc6805de80/mzaf_1822292230437382423.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/the-sun-will-never-settle/6768830561?i=6768830564&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Kingfishr%20The%20Sun%20Will%20Never%20Settle"
-    },
-    {
-      "rank": 6,
       "title": "Touched by the BBC",
       "artist": "Crewkerne Gazette",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/77/00/397700c9-7feb-60e0-79fd-03e169251e3d/artwork.jpg/300x300bb.jpg",
@@ -360,52 +358,16 @@
       "searchUrl": "https://www.youtube.com/results?search_query=Crewkerne%20Gazette%20Touched%20by%20the%20BBC"
     },
     {
-      "rank": 7,
-      "title": "Choosin' Texas",
-      "artist": "Ella Langley",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/49/4c/38494cb4-f9e0-1db4-0b84-8c478cb55390/mzaf_4251933786704889664.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/choosin-texas/1844932149?i=1844932150&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Ella%20Langley%20Choosin'%20Texas"
+      "rank": 5,
+      "title": "Love is Blind (feat. Jung Kook)",
+      "artist": "CODE KUNST",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/7d/f8/5b7df8d8-091e-748c-f992-5994f9650738/FrontCoverImage_1.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/20/34/bf203453-07b0-3599-c453-45800cc6b8db/mzaf_12826685518643516091.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/love-is-blind-feat-jung-kook/6841269747?i=6841269754&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=CODE%20KUNST%20Love%20is%20Blind%20(feat.%20Jung%20Kook)"
     },
     {
-      "rank": 8,
-      "title": "Let's Raise a Glass",
-      "artist": "The Hawkstone Farmers Choir",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/03/f3/fd/03f3fdcc-c963-f07b-3fd0-f104f50e5f0a/711641279419.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/3c/22/a33c22e3-e591-0f2d-a3cf-10278a90db4e/mzaf_6295786402044165394.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/lets-raise-a-glass/6835438444?i=6835438575&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=The%20Hawkstone%20Farmers%20Choir%20Let's%20Raise%20a%20Glass"
-    },
-    {
-      "rank": 9,
-      "title": "Run Away with Me",
-      "artist": "Carly Rae Jepsen",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e5/ab/59/e5ab592a-b677-d1ad-f3f2-85325b16cd38/15UMGIM32333.rgb.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/88/ad/dd88ad4e-3b29-aef6-d834-74b2a0389d8b/mzaf_18322530602363784080.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/run-away-with-me/1442396574?i=1442396577&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Carly%20Rae%20Jepsen%20Run%20Away%20with%20Me"
-    },
-    {
-      "rank": 10,
-      "title": "The End Of The World (From “Avengers: Doomsday”)",
-      "artist": "SIENNA SPIRO",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/72/03/d1/7203d10d-8688-fa29-2b5b-7eab7b028f47/26UM1IM47481.rgb.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/28/cc/bb28ccf3-af30-9fe2-1f54-07bc990995a2/mzaf_4985907718763684182.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/the-end-of-the-world-from-avengers-doomsday/6838484083?i=6838484084&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=SIENNA%20SPIRO%20The%20End%20Of%20The%20World%20(From%20%E2%80%9CAvengers%3A%20Doomsday%E2%80%9D)"
-    },
-    {
-      "rank": 11,
-      "title": "All I Want for Christmas Is You",
-      "artist": "Mariah Carey",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/93/49/df93491d-65a6-bb2d-eb03-9ad3b3d62438/mzaf_10792594730801509593.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/all-i-want-for-christmas-is-you/585972750?i=585972803&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Mariah%20Carey%20All%20I%20Want%20for%20Christmas%20Is%20You"
-    },
-    {
-      "rank": 12,
+      "rank": 6,
       "title": "Fairytale of New York (feat. Kirsty MacColl)",
       "artist": "The Pogues",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/8d/a1/148da1d9-e819-325e-f3ff-598e8c6448ac/s06.hbzohdue.jpg/300x300bb.jpg",
@@ -414,45 +376,90 @@
       "searchUrl": "https://www.youtube.com/results?search_query=The%20Pogues%20Fairytale%20of%20New%20York%20(feat.%20Kirsty%20MacColl)"
     },
     {
+      "rank": 7,
+      "title": "The Sun Will Never Settle",
+      "artist": "Kingfishr",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/71/a7/0b71a77c-c647-8c58-ed0a-21beadc44a4d/075679579034.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/fe/d0/5efed024-dde2-d546-3296-2fbc6805de80/mzaf_1822292230437382423.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/the-sun-will-never-settle/6768830561?i=6768830564&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Kingfishr%20The%20Sun%20Will%20Never%20Settle"
+    },
+    {
+      "rank": 8,
+      "title": "The End Of The World (From “Avengers: Doomsday”)",
+      "artist": "SIENNA SPIRO",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/72/03/d1/7203d10d-8688-fa29-2b5b-7eab7b028f47/26UM1IM47481.rgb.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/28/cc/bb28ccf3-af30-9fe2-1f54-07bc990995a2/mzaf_4985907718763684182.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/the-end-of-the-world-from-avengers-doomsday/6838484083?i=6838484084&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=SIENNA%20SPIRO%20The%20End%20Of%20The%20World%20(From%20%E2%80%9CAvengers%3A%20Doomsday%E2%80%9D)"
+    },
+    {
+      "rank": 9,
+      "title": "Choosin' Texas",
+      "artist": "Ella Langley",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/49/4c/38494cb4-f9e0-1db4-0b84-8c478cb55390/mzaf_4251933786704889664.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/choosin-texas/1844932149?i=1844932150&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Ella%20Langley%20Choosin'%20Texas"
+    },
+    {
+      "rank": 10,
+      "title": "Run Away with Me",
+      "artist": "Carly Rae Jepsen",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e5/ab/59/e5ab592a-b677-d1ad-f3f2-85325b16cd38/15UMGIM32333.rgb.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/88/ad/dd88ad4e-3b29-aef6-d834-74b2a0389d8b/mzaf_18322530602363784080.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/run-away-with-me/1442396574?i=1442396577&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Carly%20Rae%20Jepsen%20Run%20Away%20with%20Me"
+    },
+    {
+      "rank": 11,
+      "title": "Let's Raise a Glass",
+      "artist": "The Hawkstone Farmers Choir",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/03/f3/fd/03f3fdcc-c963-f07b-3fd0-f104f50e5f0a/711641279419.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/3c/22/a33c22e3-e591-0f2d-a3cf-10278a90db4e/mzaf_6295786402044165394.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/lets-raise-a-glass/6835438444?i=6835438575&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=The%20Hawkstone%20Farmers%20Choir%20Let's%20Raise%20a%20Glass"
+    },
+    {
+      "rank": 12,
+      "title": "All I Want for Christmas Is You",
+      "artist": "Mariah Carey",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/93/49/df93491d-65a6-bb2d-eb03-9ad3b3d62438/mzaf_10792594730801509593.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/all-i-want-for-christmas-is-you/585972750?i=585972803&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Mariah%20Carey%20All%20I%20Want%20for%20Christmas%20Is%20You"
+    },
+    {
       "rank": 13,
-      "title": "Calico Christmas",
-      "artist": "Lana Del Rey",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/91/47/20/91472036-e6b2-eca3-d14d-3b7e9144e4e8/26UM1IM53521.rgb.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/03/c7/e203c797-ff78-0f99-269a-8c1742ca61ad/mzaf_1572154739435103230.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/calico-christmas/6841800553?i=6841800557&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Lana%20Del%20Rey%20Calico%20Christmas"
-    },
-    {
-      "rank": 14,
-      "title": "Merry Christmas Everyone",
-      "artist": "Shakin' Stevens",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/1a/fc/7f/mzi.znxgldzx.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ac/39/71/ac397116-db0a-fdaf-00d5-23f0648c05c1/mzaf_10937831480077566253.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/merry-christmas-everyone/347010666?i=347010852&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Shakin'%20Stevens%20Merry%20Christmas%20Everyone"
-    },
-    {
-      "rank": 15,
       "title": "Boston",
       "artist": "STELLA LEFTY",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/de/5e/7cde5e7a-612d-9714-d34c-1eb234c85ebb/810129961546.jpg/300x300bb.jpg",
       "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/0f/c5/440fc55c-cd76-7620-e6f8-b261df255ac0/mzaf_16427196732428704455.plus.aac.p.m4a",
       "appleUrl": "https://music.apple.com/gb/album/boston/1884403092?i=1884403093&uo=4",
       "searchUrl": "https://www.youtube.com/results?search_query=STELLA%20LEFTY%20Boston"
+    },
+    {
+      "rank": 14,
+      "title": "Merry Christmas",
+      "artist": "Ed Sheeran & Elton John",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f4/22/23/f42223bc-9636-239d-83ba-95313f0c3f8a/190296347870.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/6a/a3/b46aa311-549e-2a44-775f-a28690525a69/mzaf_12409963967713336352.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/merry-christmas/1597450880?i=1597450885&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Ed%20Sheeran%20%26%20Elton%20John%20Merry%20Christmas"
+    },
+    {
+      "rank": 15,
+      "title": "War",
+      "artist": "Hypnotic Brass Ensemble",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/11/2a/d6/112ad626-37bb-8505-fd1f-c6bb6ee58c3e/mzi.astgcjol.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/e9/20/afe9203e-5568-53a2-27c8-dd40558ae2c1/mzaf_3427851474662572903.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/war/313742178?i=313742198&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Hypnotic%20Brass%20Ensemble%20War"
     }
   ],
   "movies": [
     {
       "rank": 1,
-      "title": "Dune: Part Three",
-      "year": "2026",
-      "cert": "12A",
-      "poster": "https://image.tmdb.org/t/p/w342/gknAq4pAuToh1Aq5CJfVkGQkExT.jpg",
-      "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-      "url": "https://www.themoviedb.org/movie/1170608"
-    },
-    {
-      "rank": 2,
       "title": "The Man with the Bag",
       "year": "2026",
       "cert": "PG",
@@ -461,16 +468,16 @@
       "url": "https://www.themoviedb.org/movie/1137888"
     },
     {
-      "rank": 3,
-      "title": "The Hunger Games: Sunrise on the Reaping",
+      "rank": 2,
+      "title": "Dune: Part Three",
       "year": "2026",
       "cert": "12A",
-      "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-      "url": "https://www.themoviedb.org/movie/1300968"
+      "poster": "https://image.tmdb.org/t/p/w342/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+      "url": "https://www.themoviedb.org/movie/1170608"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "Spider-Man: Brand New Day",
       "year": "2026",
       "cert": "12A",
@@ -479,7 +486,7 @@
       "url": "https://www.themoviedb.org/movie/969681"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "Street Fighter",
       "year": "2026",
       "cert": "12A",
@@ -488,22 +495,31 @@
       "url": "https://www.themoviedb.org/movie/1153576"
     },
     {
+      "rank": 5,
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "year": "2026",
+      "cert": "12A",
+      "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "url": "https://www.themoviedb.org/movie/1300968"
+    },
+    {
       "rank": 6,
+      "title": "In a Holidaze",
+      "year": "2026",
+      "cert": "12",
+      "poster": "https://image.tmdb.org/t/p/w342/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
+      "overview": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
+      "url": "https://www.themoviedb.org/movie/1588626"
+    },
+    {
+      "rank": 7,
       "title": "Hexed",
       "year": "2026",
       "cert": "PG",
       "poster": "https://image.tmdb.org/t/p/w342/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
       "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
       "url": "https://www.themoviedb.org/movie/1538497"
-    },
-    {
-      "rank": 7,
-      "title": "Way of the Warrior Kid",
-      "year": "2026",
-      "cert": "12",
-      "poster": "https://image.tmdb.org/t/p/w342/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
-      "overview": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to be a Warrior Kid as he enters high school.",
-      "url": "https://www.themoviedb.org/movie/1280115"
     }
   ],
   "tv": [
@@ -524,15 +540,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
       "overview": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
       "url": "https://www.themoviedb.org/tv/103540"
-    },
-    {
-      "rank": 3,
-      "title": "VisionQuest",
-      "year": "2026",
-      "cert": "12",
-      "poster": "https://image.tmdb.org/t/p/w342/9GYdl2JK4a8y3WfL3CA4sBPQuTq.jpg",
-      "overview": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
-      "url": "https://www.themoviedb.org/tv/213375"
     }
   ]
 }
