@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-16T22:55:41.867Z",
+  "updated": "2026-12-17T03:03:30.486Z",
   "news": [
+    {
+      "title": "Tesco plans grocery deliveries by drone",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/90c7/live/dc3c7570-f883-11f1-9aef-8f395e25563d.jpg",
+      "published": "12/16/2026, 12:16:03 AM",
+      "desc": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries."
+    },
+    {
+      "title": "Newspaper headlines: 'Feathers fly at G20' and 'Plan to save the BBC'",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmpdwg96043xo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e296/live/73a19960-f8dc-11f1-a11e-7d1d67700488.jpg",
+      "published": "12/15/2026, 11:26:41 PM",
+      "desc": "G20 tensions and BBC funding plans are the top stories in Wednesday's papers."
+    },
     {
       "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
       "source": "BBC News",
@@ -8,22 +24,6 @@
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e22f/live/9d26c050-f7e5-11f1-a11e-7d1d67700488.jpg",
       "published": "12/15/2026, 10:00:03 PM",
       "desc": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies."
-    },
-    {
-      "title": "Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckregyn8eg7wo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/dfaf/live/f357fdd0-f8c2-11f1-a579-c307dab33d90.jpg",
-      "published": "12/15/2026, 7:11:15 PM",
-      "desc": "King Charles says too many people will feel isolated and lonely at Christmas."
-    },
-    {
-      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/04be/live/8c351a30-f8b7-11f1-a11e-7d1d67700488.jpg",
-      "published": "12/15/2026, 6:02:43 PM",
-      "desc": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way."
     },
     {
       "title": "Kiran Kaur, mother of Henry Nowak's killer, to be deported on 9 January",
@@ -43,6 +43,70 @@
     }
   ],
   "sports": [
+    {
+      "title": "DOJ--Jones sold injury info from Lue without his knowledge - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50794684/dojjones-sold-injury-info-lue-knowledge",
+      "image": "https://a.espncdn.com/photo/2026/1216/r1760564_1024x576_16-9.jpg",
+      "published": "12/16/2026, 2:43:59 AM",
+      "desc": "Former NBA assistant coach Damon Jones obtained injury information from Clippers head coach Ty Lue and sold it, without Lue's knowledge, to gamblers, according to a court document."
+    },
+    {
+      "title": "House passes Protect College Sports Act in bid to 'restore stability' - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-sports/story/_/id/50794272/house-passes-protect-college-sports-act-bid-restore-stability",
+      "image": "https://a.espncdn.com/photo/2024/1008/r1398075_1296x729_16-9.jpg",
+      "published": "12/16/2026, 2:09:00 AM",
+      "desc": "An amended version of the Protect College Sports Act passed by a House vote of 218-205 and now heads back to the Senate, which must approve the bill before it can be signed into law."
+    },
+    {
+      "title": "Justin Herbert Was A Bad Fit With Mike McDaniel; Is Chargers QB Back To His Star Self?",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/week-14-qb-notebook-justin-herbert-chargers-mike-mcdaniel-arch-manning-jayden-daniels",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/16x9-34.jpg?ve=1&tl=1",
+      "published": "12/16/2026, 1:03:19 AM",
+      "desc": "Justin Herbert showed he can still play like a star in Week 14, and there's a clear QB1 in the 2027 NFL Draft."
+    },
+    {
+      "title": "The Jaguars' All-In Approach Has Paid Dividends, Even With Unheralded Moves",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/jaguars-trade-deadline-49ers-boye-mafe-bengals",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/16x9-33.jpg?ve=1&tl=1",
+      "published": "12/16/2026, 12:18:50 AM",
+      "desc": "The Jaguars looked every bit the part of a team that's gone all-in in Week 14."
+    },
+    {
+      "title": "Pat Cummins: Australia captain to miss second Test against New Zealand through injury",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/cricket/articles/c6kg7lkv77mpo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/4f53/live/4f83b370-f8e0-11f1-8195-9b194497d3ab.jpg",
+      "published": "12/16/2026, 12:07:08 AM",
+      "desc": "Australia captain Pat Cummins is ruled out of the second Test against New Zealand with a shoulder injury."
+    },
+    {
+      "title": "World Darts Championship results: Archie Self, 17, wins as Jonny Clayton knocked out",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/fc9a/live/5bb40740-f8da-11f1-8709-8773894d26e4.jpg",
+      "published": "12/15/2026, 11:52:08 PM",
+      "desc": "Teenage sensation Archie Self becomes the second-youngest player to win in the main draw of the PDC World Championship with a sparkling display against Spain's Cristo Reyes."
+    },
+    {
+      "title": "Rayan Cherki: Man City's France attacking midfielder serves reminder of talent",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3add/live/243f5cc0-f8d9-11f1-8709-8773894d26e4.jpg",
+      "published": "12/15/2026, 11:37:07 PM",
+      "desc": "Rayan Cherki has warmed the bench instead of gracing the pitch recently, but the mercurial Frenchman showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals."
+    },
+    {
+      "title": "Herd Hierarchy: Bengals Surge Into Top 10, Steelers Bounce Out; Who Is No. 1?",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/herd-hierarchy-bengals-crash-top-10-steelers-tumble-out-who-no-1",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/m6tk9dalwfq-hd.jpg?ve=1&tl=1",
+      "published": "12/15/2026, 11:25:49 PM",
+      "desc": "Here are Cowherd’s Week 15 Herd Hierarchy rankings."
+    },
     {
       "title": "2027 Concacaf Gold Cup: Teams, Venues, How To Watch, What To Know",
       "source": "Fox Sports",
@@ -66,14 +130,6 @@
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e22f/live/9d26c050-f7e5-11f1-a11e-7d1d67700488.jpg",
       "published": "12/15/2026, 10:22:09 PM",
       "desc": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies."
-    },
-    {
-      "title": "Texans claim former Patriots DL Christian Barmore off waivers - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/50792168/texans-claim-former-patriots-dl-christian-barmore-waivers",
-      "image": "https://a.espncdn.com/photo/2023/0203/r1126196_1296x729_16-9.jpg",
-      "published": "12/15/2026, 9:30:59 PM",
-      "desc": "Defensive lineman Christian Barmore, who was released by the Patriots on Monday, has been claimed off waivers by the Texans."
     },
     {
       "title": "Women's CBB NET Rankings Top 10, Bubble Teams: Michigan Makes It Back To No. 1",
@@ -108,14 +164,6 @@
       "desc": "Patriots RB TreVeyon Henderson was designated to return from IR, which means WR A.J. Brown's potential return will have to wait until the playoffs if the team makes it that far."
     },
     {
-      "title": "Taking It Literally: Western Michigan Coach Brian Kelly Rolls Up In Ford Bronco",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/college-football/brian-kelly-ford-bronco-video-western-michigan-football-history",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/brian.jpg?ve=1&tl=1",
-      "published": "12/15/2026, 8:20:16 PM",
-      "desc": "Brian Kelly showed up to his Western Michigan introductory press conference in a 2026 Ford Bronco."
-    },
-    {
       "title": "Sources - NBA reviewing Damian Lillard over possible new blood clot - ESPN",
       "source": "ESPN",
       "url": "https://www.espn.com/nba/story/_/id/50791460/sources-nba-reviewing-damian-lillard-possible-new-blood-clot",
@@ -132,126 +180,78 @@
       "desc": "The status of Texas Tech quarterback Thomas Castellanos is suddenly in question after a court ruling in Kentucky on overturned a prior order that had allowed more than a dozen college athletes to be eligible."
     },
     {
-      "title": "Shiver suit -- U-M indifference led to abuse by ex-coach Moore - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/story/_/id/50791274/shivers-suit-u-m-indifference-led-abuse-ex-coach-moore",
-      "image": "https://a.espncdn.com/photo/2023/1111/r1251611_1296x729_16-9.jpg",
-      "published": "12/15/2026, 7:42:05 PM",
-      "desc": "Paige Shiver has filed a federal lawsuit vs. Michigan claiming the school knowingly enabled years of sexual harassment and abuse by ex-football coach Sherrone Moore."
-    },
-    {
       "title": "Court ruling puts status of Texas Tech QB Castellanos in question - ESPN",
       "source": "ESPN",
       "url": "https://www.espn.com/college-football/story/_/id/50791213/court-ruling-puts-status-texas-tech-qb-castellanos-question",
       "image": "https://a.espncdn.com/photo/2026/1206/r1756391_1296x729_16-9.jpg",
       "published": "12/15/2026, 7:31:44 PM",
       "desc": "The status of Texas Tech quarterback Thomas Castellanos for Saturday's CFP opener at Miami is suddenly in question after a court ruling in Kentucky on Tuesday overturned a prior order that had allowed more than a dozen college athletes to be eligible."
-    },
-    {
-      "title": "Brisbane 2032 Olympics: Hockey and equestrian miss out on automatic inclusion",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/olympics/articles/cqgm30wx9gzno",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/1d33/live/b5d804a0-f8b8-11f1-906a-7134ca70d12f.jpg",
-      "published": "12/15/2026, 7:22:09 PM",
-      "desc": "Hockey, golf and all three equestrian events miss out on automatic inclusion for the 2032 Brisbane Olympics."
-    },
-    {
-      "title": "Carabao Cup Quarter-final LIVE: Manchester City vs Bradford City - score, lineups, commentary & updates",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/football/live/cr2kly8xeg2vt",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2f62/live/7222f300-f8b8-11f1-906a-7134ca70d12f.jpg",
-      "published": "12/15/2026, 7:07:23 PM",
-      "desc": "Follow live text commentary and listen on 5 Live as Manchester City host Bradford City in the Carabao Cup quarter-finals."
-    },
-    {
-      "title": "LSU Basketball Vacates ULM Win After SEC Player Eligibility Agreement",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/mens-college-basketball/lsu-basketball-rj-luis-sec-eligiblity",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/will-wade.jpg?ve=1&tl=1",
-      "published": "12/15/2026, 6:52:53 PM",
-      "desc": "LSU has vacated it's win over ULM after the SEC's player eligibility agreement."
-    },
-    {
-      "title": "Deion Sanders 'brought to tears' watching Shedeur Sanders win - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/50790930/deion-sanders-brought-tears-watching-shedeur-sanders-win",
-      "image": "https://a.espncdn.com/photo/2026/0730/r1695700_1296x729_16-9.jpg",
-      "published": "12/15/2026, 6:48:10 PM",
-      "desc": "Deion Sanders said on \"The Pivot Podcast\" that he was \"brought to tears\" watching his son Shedeur Sanders' latest winning performance with the Browns."
-    },
-    {
-      "title": "Joe Root 'incredibly grateful' for influence of grandfather Don",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/cricket/articles/cmd71qg7yj8vo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/a5cd/live/298627f0-f8ab-11f1-94a5-a7bbb50a8a75.jpg",
-      "published": "12/15/2026, 6:07:08 PM",
-      "desc": "England captain Joe Root says he is “incredibly grateful” for the influence his grandfather Don had on his career, following his death earlier this week."
     }
   ],
   "tech": [
     {
-      "title": "Apple releases iOS 27.4 beta 1 for iPhone developers - 9to5Mac",
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/15/apple-releases-ios-27-4-beta-1-for-iphone/",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27.4-b1.jpg?quality=82&strip=all&resize=1200,628",
-      "published": "12/15/2026, 6:06:00 PM",
-      "desc": "Apple has released iOS 27.4 beta 1 for iPhone. If last year is any indication, developers could be waiting until January for the second beta."
+      "title": "AI Startup Claims Hundreds of Scientific Papers Used 'Random' Number Generators to Produce Data—Including One From a Nobel Prize Winner - Gizmodo",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/ai-startup-claims-hundreds-of-scientific-papers-used-random-number-generators-to-produce-data-including-one-from-a-nobel-prize-winner-2000853018",
+      "image": "https://gizmodo.com/app/uploads/2026/01/FMTpills-1200x675.jpg",
+      "published": "12/15/2026, 10:45:12 PM",
+      "desc": "An interesting message from an interesting messager."
     },
     {
-      "title": "Google announces Lyria 4 music AI with more \"creative control\" - Ars Technica",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg",
-      "published": "12/15/2026, 6:00:31 PM",
-      "desc": "The DeepMind team believes Lyria 4 can be an element of your creative expression."
+      "title": "NYC subway turnstile accidents skyrocket 350% as riders faceplant into new gates - New York Post",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/15/us-news/nyc-subway-turnstile-accidents-skyrocket-350-as-riders-faceplant-into-new-gates/",
+      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42592880.jpg?quality=75&strip=all&w=1200",
+      "published": "12/15/2026, 10:05:00 PM",
+      "desc": "Rider accidents at subway turnstiles more than quadrupled over the past year — as the two most dangerous stations include annoying new gates that straphangers routinely smash into face-first, accor…"
     },
     {
-      "title": "How TV Manufacturers Are Detecting TV Reviewers - Hackaday",
-      "source": "Hackaday",
-      "url": "https://hackaday.com/2026/12/15/how-tv-manufacturers-are-detecting-tv-reviewers/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/12/lg_g6_fake_test_rtings_youtube.jpg",
-      "published": "12/15/2026, 6:00:00 PM",
-      "desc": "It’s no surprise that manufacturers love to have their product shine in a review, but to go a step beyond merely sending so-called ‘golden samples’ and actively cheating on the te…"
-    },
-    {
-      "title": "Apple Home gets upgraded in two ways with iOS 27.3 - 9to5Mac",
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/15/apple-home-gets-upgraded-in-two-ways-with-ios-27-3/",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/home-ios-27-app-icon.jpg?quality=82&strip=all&resize=1200,628",
-      "published": "12/15/2026, 5:59:00 PM",
-      "desc": "iOS 27.3 launched this week with many new features, including two changes that make Apple Home even better. Here's what's new."
-    },
-    {
-      "title": "The No. 1 Best Fruits to Help Lower Your Risk of Heart Disease, Dementia and Cancer - TODAY.com",
-      "source": "TODAY",
-      "url": "https://www.today.com/health/diet-fitness/best-fruits-reduce-heart-disease-risk-cancer-dementia-high-cholesterol-rcna614575",
-      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_social_share_1200x630_center,f_auto,q_auto:best/rockcms/2026-09/heart-healthy-fruits-mh-09292026-308c9b.jpg",
-      "published": "12/15/2026, 5:39:36 PM",
-      "desc": "Fruit has health benefits due to fiber, prebiotics, flavonoids and omega-3 fatty acids. These fruits can lower the risk of heart disease, dementia and cancer."
-    },
-    {
-      "title": "Nintendo’s Switch 2 Pro Controller is receiving a rare discount right now - The Verge",
+      "title": "Gemini’s computer use is now free on Mac - The Verge",
       "source": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1050034/nintendo-switch-2-pro-controller-deal-woot-holiday-sale-2026",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/257769_Switch_2_AKrales_0363_95dd31.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "published": "12/15/2026, 5:36:09 PM",
-      "desc": "While it resembles the original Switch Pro Controller, the updated model features extra buttons and a 3.5mm audio jack; it can also wake the Switch 2 from sleep."
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&strip=all&crop=0,3.4199101935869,100,93.160179612826",
+      "published": "12/15/2026, 9:45:14 PM",
+      "desc": "Google is making its computer use feature in the Gemini macOS app free and adding support for connecting more of Apple’s apps to the Gemini app."
     },
     {
-      "title": "Gemini for Mac gets Messages, Mail, & other Apple integrations as computer use goes free - 9to5Google",
-      "source": "9to5google.com",
-      "url": "http://9to5google.com/2026/12/15/gemini-mac-messages-mail/",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/04/Gemini-app-Mac-cover.jpg?quality=82&strip=all&resize=1200,628",
-      "published": "12/15/2026, 5:36:00 PM",
-      "desc": "Following yesterday’s Gemini agent announcement, Google is rolling out big updates for the Gemini app on Mac and Windows."
+      "title": "The 11 Best Strategy And Tactics Games Of 2026 - Kotaku",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVdWNSeWtObWs1bkdUMG5qVTdsWTJldzVjMS10SmJNU19OT2RySFN4YUtuNXJ6V0o2R0Z1MVhXLWQtejQySDd2cEVrRVd2Rm5lZU9oU0RIQnBpWEN0dXQ1WjQycWVjZlAtazNfZ0tIOFpneE5MemdaYjNKYUJNQQ?oc=5",
+      "image": "",
+      "published": "12/15/2026, 9:00:41 PM",
+      "desc": ""
     },
     {
-      "title": "GTA VI now has a working PlayStation 2 emulator on PS5 - VideoCardz.com",
-      "source": "Videocardz.com",
-      "url": "https://videocardz.com/newz/gta-vi-now-has-a-working-playstation-2-emulator-on-ps5",
-      "image": "https://cdn.videocardz.com/1/2026/12/PS6SX2-HERO.webp",
-      "published": "12/15/2026, 5:31:07 PM",
-      "desc": "Modder Sword demonstrates GTA: Vice City Stories running inside GTA VI using a PS2 emulator, complete with controller support and memory card saves."
+      "title": "OpenAI goes big on voice-controlled AI with Skydive app - Yahoo Finance",
+      "source": "Yahoo Entertainment",
+      "url": "https://finance.yahoo.com/technology/article/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html",
+      "image": "https://s.yimg.com/lo/mysterio/api/d113a27adf1db5eee08063c638968c314553b5d347d86bee64e22bf782de4e31/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fscreenshot-2026-12-15-at-23609-pm_9960.png",
+      "published": "12/15/2026, 7:50:18 PM",
+      "desc": "OpenAI's Skydive lets you speak to your computer."
+    },
+    {
+      "title": "Xbox Will Begin Spin-Off Process In 2027, Analyst Predicts - GameSpot",
+      "source": "GameSpot",
+      "url": "https://www.gamespot.com/articles/xbox-will-begin-spin-off-process-in-2027-analyst-predicts/",
+      "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Xboxreset-1.png",
+      "published": "12/15/2026, 7:49:55 PM",
+      "desc": "It just makes sense, one expert says."
+    },
+    {
+      "title": "iOS 27.4 expands Siri AI voice customization to more users - 9to5Mac",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/15/ios-27-4-expands-siri-ai-voice-customization-to-more-users/",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/siri-27-dark.jpg?quality=82&strip=all&resize=1200,628",
+      "published": "12/15/2026, 7:15:00 PM",
+      "desc": "iOS 27.4 beta 1 has arrived, and it includes an expansion of Siri AI's voice customization features to more users. Here's what's new."
+    },
+    {
+      "title": "Today’s Top Deals: $479 Switch 2 Sports Resort Bundle, SteelSeries Headset, and COD: Modern Warfare 4 - IGN",
+      "source": "IGN",
+      "url": "https://www.ign.com/articles/best-deals-for-december-15-2026",
+      "image": "https://assets-prd.ignimgs.com/2026/12/15/untitled-design-23-1797350197499.png?width=1280&format=jpg&auto=webp&quality=80",
+      "published": "12/15/2026, 5:45:00 PM",
+      "desc": "Save on a Nintendo eShop Gift Card, a portable monitor, Switch 2 camera, and more, too."
     }
   ],
   "education": [
@@ -386,12 +386,12 @@
     },
     {
       "rank": 8,
-      "title": "All I Want for Christmas Is You",
-      "artist": "Mariah Carey",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/93/49/df93491d-65a6-bb2d-eb03-9ad3b3d62438/mzaf_10792594730801509593.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/all-i-want-for-christmas-is-you/585972750?i=585972803&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Mariah%20Carey%20All%20I%20Want%20for%20Christmas%20Is%20You"
+      "title": "Another Year",
+      "artist": "James Blunt",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/37/5e/b1/375eb118-1625-93c3-4191-2829e7daa3b5/1200220258451.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/62/46/76624602-6e51-a481-9bd3-c068f1c28949/mzaf_4952453089018943595.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/another-year/6830352299?i=6830352301&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=James%20Blunt%20Another%20Year"
     },
     {
       "rank": 9,
@@ -404,15 +404,33 @@
     },
     {
       "rank": 10,
-      "title": "Step Into Christmas",
-      "artist": "Elton John",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/08/e8/a9/08e8a97d-1e86-6973-4f69-2093ce8523f8/06UMGIM51740.rgb.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/66/70/2c66703f-fd19-7759-29f2-8be3cdb1f6ac/mzaf_12191555021627897085.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/step-into-christmas/1440912739?i=1440912990&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Elton%20John%20Step%20Into%20Christmas"
+      "title": "Feliz Navidad",
+      "artist": "José Feliciano",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/74/25/f8/7425f8f8-342b-9ea8-f351-fa04be92989a/828768491126.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/16/ce/a316ce0c-f4f7-c9f6-8624-c3f22c070f86/mzaf_5948854912126594269.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/feliz-navidad/190859546?i=190859558&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Jos%C3%A9%20Feliciano%20Feliz%20Navidad"
     },
     {
       "rank": 11,
+      "title": "All I Want for Christmas Is You",
+      "artist": "Mariah Carey",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/93/49/df93491d-65a6-bb2d-eb03-9ad3b3d62438/mzaf_10792594730801509593.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/all-i-want-for-christmas-is-you/585972750?i=585972803&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Mariah%20Carey%20All%20I%20Want%20for%20Christmas%20Is%20You"
+    },
+    {
+      "rank": 12,
+      "title": "Last Christmas (Single Version)",
+      "artist": "Wham!",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/59/f2/0a59f205-382d-f0a0-32ac-e7a61ad840d0/mzaf_7929677222644259686.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/last-christmas-single-version/202117886?i=202117984&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Wham!%20Last%20Christmas%20(Single%20Version)"
+    },
+    {
+      "rank": 13,
       "title": "Driving Home for Christmas",
       "artist": "Chris Rea",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ca/6d/f4/ca6df4b3-133c-5771-2fde-25cfd9a3efd5/190295711870.jpg/300x300bb.jpg",
@@ -421,31 +439,13 @@
       "searchUrl": "https://www.youtube.com/results?search_query=Chris%20Rea%20Driving%20Home%20for%20Christmas"
     },
     {
-      "rank": 12,
-      "title": "Another Year",
-      "artist": "James Blunt",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/37/5e/b1/375eb118-1625-93c3-4191-2829e7daa3b5/1200220258451.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/62/46/76624602-6e51-a481-9bd3-c068f1c28949/mzaf_4952453089018943595.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/another-year/6830352299?i=6830352301&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=James%20Blunt%20Another%20Year"
-    },
-    {
-      "rank": 13,
-      "title": "Merry Christmas Everyone",
-      "artist": "Shakin' Stevens",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/1a/fc/7f/mzi.znxgldzx.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ac/39/71/ac397116-db0a-fdaf-00d5-23f0648c05c1/mzaf_10937831480077566253.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/merry-christmas-everyone/347010666?i=347010852&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Shakin'%20Stevens%20Merry%20Christmas%20Everyone"
-    },
-    {
       "rank": 14,
-      "title": "Feliz Navidad",
-      "artist": "José Feliciano",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/74/25/f8/7425f8f8-342b-9ea8-f351-fa04be92989a/828768491126.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/16/ce/a316ce0c-f4f7-c9f6-8624-c3f22c070f86/mzaf_5948854912126594269.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/feliz-navidad/190859546?i=190859558&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Jos%C3%A9%20Feliciano%20Feliz%20Navidad"
+      "title": "Step Into Christmas",
+      "artist": "Elton John",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/08/e8/a9/08e8a97d-1e86-6973-4f69-2093ce8523f8/06UMGIM51740.rgb.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/66/70/2c66703f-fd19-7759-29f2-8be3cdb1f6ac/mzaf_12191555021627897085.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/step-into-christmas/1440912739?i=1440912990&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Elton%20John%20Step%20Into%20Christmas"
     },
     {
       "rank": 15,
@@ -511,6 +511,15 @@
       "poster": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
       "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "url": "https://www.themoviedb.org/movie/791523"
+    },
+    {
+      "rank": 7,
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "year": "2026",
+      "cert": "12A",
+      "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "url": "https://www.themoviedb.org/movie/1300968"
     }
   ],
   "tv": [
@@ -534,6 +543,15 @@
     },
     {
       "rank": 3,
+      "title": "The Simpsons",
+      "year": "1989",
+      "cert": "12",
+      "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
+      "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
+      "url": "https://www.themoviedb.org/tv/456"
+    },
+    {
+      "rank": 4,
       "title": "VisionQuest",
       "year": "2026",
       "cert": "12",
