@@ -1,29 +1,29 @@
 {
-  "generated": "2026-12-18T11:30:10.709Z",
-  "day": 351,
+  "generated": "2026-12-19T10:54:53.089Z",
+  "day": 352,
   "movie": {
-    "title": "Balto",
+    "title": "Megamind",
     "safe": true,
-    "cert": "G",
-    "source": "omdb-us",
-    "year": "1995",
-    "plot": "An outcast Husky risks his life with other sled dogs to prevent a deadly epidemic from ravaging Nome, Alaska.",
-    "poster": "https://image.tmdb.org/t/p/w500/dCVcdb5oxDizqFLz0F7TE60NoC9.jpg",
-    "genre": "Animation, Adventure, Drama",
+    "cert": "PG",
+    "source": "tmdb-uk",
+    "year": "2010",
+    "plot": "After Megamind, a highly intelligent alien supervillain, defeats his long-time nemesis Metro Man, Megamind creates a new hero to fight, but must act to save the city when his \"creation\" becomes an even worse villain than he was.",
+    "poster": "https://image.tmdb.org/t/p/w500/uZ9ytt3sPTx62XTfN56ILSuYWRe.jpg",
+    "genre": "",
     "season": null
   },
   "song": {
-    "key": "R.E.M.-It's the End of the World as We Know It",
+    "key": "Lou Bega-Mambo No. 5",
     "safe": true,
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e8/a9/b3/e8a9b351-578c-12b7-4cc4-791b90fac17b/00602537796731.rgb.jpg/600x600bb.jpg",
-    "year": "1987",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/66/af/ab/66afab6e-c4fb-3f5e-19f0-b79bd4d4ea9d/886446819167.jpg/600x600bb.jpg",
+    "year": "1999",
     "v": 4
   },
   "album": {
-    "key": "Cream-Disraeli Gears",
+    "key": "Def Leppard-Hysteria",
     "safe": true,
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9f/3f/da/9f3fdaab-98af-bec1-633c-212a2705ccf3/00602537802913.rgb.jpg/600x600bb.jpg",
-    "year": "1967",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0f/76/fa/0f76fa8d-8341-c0af-84d8-543b9193c728/17UM1IM41552.rgb.jpg/600x600bb.jpg",
+    "year": "1987",
     "v": 4
   }
 }
