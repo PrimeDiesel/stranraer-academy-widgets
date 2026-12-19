@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-19T01:55:33.764Z",
+  "updated": "2026-12-19T07:32:42.263Z",
   "news": [
+    {
+      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f411/live/d4d5ac80-fa8a-11f1-bcc1-a7cb12f72d56.jpg",
+      "published": "12/18/2026, 3:13:59 AM",
+      "desc": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years."
+    },
     {
       "title": "Newspaper headlines: 'End of the peer show' and 'The King Lords it over PM'",
       "source": "BBC News",
@@ -32,17 +40,81 @@
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg",
       "published": "12/17/2026, 6:12:44 PM",
       "desc": "The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher."
-    },
-    {
-      "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg",
-      "published": "12/17/2026, 3:02:31 PM",
-      "desc": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate."
     }
   ],
   "sports": [
+    {
+      "title": "Niners lose Mike Evans, Deebo Samuel to injuries vs. Chargers - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761489_1296x729_16-9.jpg",
+      "published": "12/18/2026, 6:46:58 AM",
+      "desc": "Niners receivers Mike Evans (Achilles) and Deebo Samuel left with injuries in Thursday night's win over the Chargers as the team closes in on the NFC's No. 1 seed."
+    },
+    {
+      "title": "Joel Embiid declares 'I'm not getting traded' after Sixers' win - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50816045/joel-embiid-declares-not-getting-traded-sixers-win",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761499_1296x729_16-9.jpg",
+      "published": "12/18/2026, 5:52:42 AM",
+      "desc": "Sixers star Joel Embiid shrugged off reports that he might be traded and scored 30 points in Thursday's 111-108 win over the Mavericks."
+    },
+    {
+      "title": "NFL Bad Beats: Chargers' Kick-6 Stuns 49ers Backers, Under Bettors",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/nfl-bad-beats-chargers-kick-6-stuns-49ers-backers-under-bettors",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/lac-1218.jpg?ve=1&tl=1",
+      "published": "12/18/2026, 5:09:25 AM",
+      "desc": "A blocked field goal returned for a touchdown stunned 49ers backers and Under bettors on Thursday night."
+    },
+    {
+      "title": "Arizona's Tommy Lloyd rips Protect College Sports Act amendments - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50815622/arizona-tommy-lloyd-rips-protect-college-sports-act-amendments",
+      "image": "https://a.espncdn.com/photo/2026/0402/r1637742_1296x729_16-9.jpg",
+      "published": "12/18/2026, 4:51:03 AM",
+      "desc": "Arizona basketball coach Tommy Lloyd said he \"vehemently\" opposed the revised PCSA's proposed cap on international student-athletes, calling the provision \"an act of discrimination.\""
+    },
+    {
+      "title": "Pittsburgh beats Wisconsin, advances to 1st NCAA tournament final - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-sports/story/_/id/50815556/pittsburgh-beats-wisconsin-first-ncaa-volleyball-women-tournament-final",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761490_1296x729_16-9.jpg",
+      "published": "12/18/2026, 4:44:04 AM",
+      "desc": "Olivia Babcock had a season-high 29 kills to help Pittsburgh beat Wisconsin 3-1 to advance to the championship match of the NCAA tournament for the first time in program history."
+    },
+    {
+      "title": "NFL Playoff Picture: AFC & NFC Seeds As Week 15 Begins",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/nfl-playoff-picture-afc-nfc-seeds-week-15-begins",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/11/1294/728/playoff-picture-16x9-nfl.jpg?ve=1&tl=1",
+      "published": "12/18/2026, 4:28:55 AM",
+      "desc": "Here's what the NFL playoff picture looks like after Week 15 of the regular season."
+    },
+    {
+      "title": "Texas Tech QB Thomas Castellanos Granted Eligibility Ahead Of College Football Playoff",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/college-football/texas-tech-qb-thomas-castellanos-eligible-college-football-playoff",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/castellanos.jpg?ve=1&tl=1",
+      "published": "12/18/2026, 3:41:27 AM",
+      "desc": "Quarterback Thomas Castellanos was granted eligibility and will play for Texas Tech against Miami in the first round of the College Football Playoff on Saturday."
+    },
+    {
+      "title": "Tom Brady Admires Shedeur Sanders For Taking Advantage Of Sudden Opportunity",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/tom-brady-shedeur-sanders-browns",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/image-20.png?ve=1&tl=1",
+      "published": "12/18/2026, 2:57:39 AM",
+      "desc": "Tom Brady said he's \"proud\" of Shedeur Sanders as he's won two games for the Browns and has them thinking playoffs."
+    },
+    {
+      "title": "Nuggets' David Adelman feels sting of trading away Aaron Gordon - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50814303/nuggets-david-adelman-feels-sting-trading-away-aaron-gordon",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761412_2_1296x729_16-9.jpg",
+      "published": "12/18/2026, 1:55:03 AM",
+      "desc": "Nuggets coach David Adelman was still a little shaken a day after Aaron Gordon, who helped Denver win its first and only NBA title, was traded to the LA Clippers on Wednesday night."
+    },
     {
       "title": "Hearts keep believing to give Wouter Vrancken landmark win in Pafos",
       "source": "BBC Sport",
@@ -50,14 +122,6 @@
       "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3bfa/live/894354b0-fa68-11f1-8b0a-d9efddd337e5.jpg",
       "published": "12/18/2026, 1:07:08 AM",
       "desc": "Wouter Vrancken lavishes praise on his Hearts players for their belief as they secure a Conference League play-off tie in February."
-    },
-    {
-      "title": "Sources -- Miami hiring Oregon State OC Mitch Dahlen - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/story/_/id/50813411/sources-miami-hiring-oregon-state-oc-mitch-dahlen",
-      "image": "https://a.espncdn.com/photo/2024/1027/r1406817_1296x729_16-9.jpg",
-      "published": "12/18/2026, 12:28:52 AM",
-      "desc": "Miami is hiring Oregon State OC Mitch Dahlen to replace Shannon Dawson, a source said."
     },
     {
       "title": "49ers vs. Chargers Live Updates, Score: Can San Francisco Continue Dominance?",
@@ -122,80 +186,32 @@
       "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/25296584-16x9-59.jpg?ve=1&tl=1",
       "published": "12/17/2026, 11:08:28 PM",
       "desc": "Cleveland's QBs coach tells us Shedeur Sanders is \"developing great situational awareness,\" as the second-year QB is winning the Browns over."
-    },
-    {
-      "title": "Will Hill's Parlay Of The Week: Back Unders In CFP's First Round",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/college-football/will-hills-parlay-week-back-college-football-playoff-unders",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/curt-1217.jpg?ve=1&tl=1",
-      "published": "12/17/2026, 10:28:59 PM",
-      "desc": "Will Hill builds a five-leg parlay around the College Football Playoff's first round and a big NFC North showdown on Sunday night."
-    },
-    {
-      "title": "Dak Prescott to 'check' scoreboard as Cowboys need help - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/50812451/dak-prescott-check-scoreboard-cowboys-need-help",
-      "image": "https://a.espncdn.com/photo/2026/1102/r1740042_1296x729_16-9.jpg",
-      "published": "12/17/2026, 10:06:00 PM",
-      "desc": "The Cowboys, at 5-8 and in third place in the NFC East, will need help from the Giants and Commanders if they want to win the division."
-    },
-    {
-      "title": "Texas Tech QB Thomas Castellanos Files Suit Against NCAA, Angles For Eligibility",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/college-football/texas-tech-qb-thomas-castellanos-files-lawsuit-against-ncaa-cfp-eligibility",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/castellanosh1.jpg?ve=1&tl=1",
-      "published": "12/17/2026, 9:45:40 PM",
-      "desc": "Thomas Castellanos had his eligibility removed by a Kentucky court shortly before the first round of the College Football Playoff, but is seeking to have it reinstated in time for Saturday's game."
-    },
-    {
-      "title": "Sources - NBA proposes part of expansion draft structure - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50812002/sources-nba-proposes-part-expansion-draft-structure",
-      "image": "https://a.espncdn.com/photo/2025/0625/r1510913_2_1296x729_16-9.jpg",
-      "published": "12/17/2026, 9:07:52 PM",
-      "desc": "Under a new proposal, NBA teams would be able to offer three second-round draft picks to protect their entire roster from an expansion draft, sources told ESPN."
-    },
-    {
-      "title": "MLB, MLBPA Don't Discuss Key Salary Cap Proposal In Final Bargaining Of 2026",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/mlb/mlb-mlbpa-meeting-news-details-salary-cap-proposal",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/rob.jpg?ve=1&tl=1",
-      "published": "12/17/2026, 9:05:17 PM",
-      "desc": "MLB and the MLBPA didn't discuss the owners’ salary cap proposal during their final scheduled bargaining session of the year."
-    },
-    {
-      "title": "Empty Trophy Cases, High Standards: Jake Dickert Lays Out Michigan Expectations",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/college-football/jake-dickert-michigan-introductory-press-conference-ohio-state",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/dickert.jpg?ve=1&tl=1",
-      "published": "12/17/2026, 8:58:18 PM",
-      "desc": "A new era has commenced in Ann Arbor after Michigan formally introduced former Wake Forest coach Jake Dickert Thursday."
-    },
-    {
-      "title": "Steelers' DK Metcalf explains root of MNF sideline frustration - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/50811905/steelers-dk-metcalf-explains-root-mnf-sideline-frustration",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761328_1296x729_16-9.jpg",
-      "published": "12/17/2026, 8:39:50 PM",
-      "desc": "Steelers wide receiver DK Metcalf on Thursday explained the root of his frustrations Monday night and downplayed the tense moment."
-    },
-    {
-      "title": "Brisbane 2032 Olympics: British riders 'blindsided' by equestrian events missing out on automatic inclusion",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/b206/live/5a1590d0-fa4b-11f1-9e1b-4d8e13ed65dd.jpg",
-      "published": "12/17/2026, 8:22:22 PM",
-      "desc": "British equestrian stars tell BBC Sport they are \"worried\" that the sport's disciplines have missed out on an automatic spot at the Brisbane 2032 Olympics."
     }
   ],
   "tech": [
     {
-      "title": "The Worst People You’ve Heard Of Are Giving Themselves AI Psychosis Live On Twitch - Aftermath",
-      "source": "Aftermath.site",
-      "url": "https://aftermath.site/xqc-asmongold-ai-vibecoding-twitch-kick/",
-      "image": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/xqc.png",
-      "published": "12/18/2026, 12:18:10 AM",
-      "desc": "Vibecoding is the future of video games, according to xQc and Asmongold (until they find a new way to boost their viewership next week)"
+      "title": "Capcom Updates Mega Man: Dual Override Switch 2 Box Art With Game-Key Card Notice - Nintendo Life",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/capcom-updates-mega-man-dual-override-switch-2-box-art-with-game-key-card-notice",
+      "image": "https://images.nintendolife.com/517c7c77a0e29/1280x720.jpg",
+      "published": "12/18/2026, 2:00:00 AM",
+      "desc": "\"Earlier key art was used as a placeholder\""
+    },
+    {
+      "title": "Touhou Project fighting game Touhou Niku Danmaku announced for PC - Gematsu",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/touhou-project-fighting-game-touhou-niku-danmaku-announced-for-pc",
+      "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Touhou-Niku-Danmaku-Ann_12-17-26.jpg",
+      "published": "12/18/2026, 1:43:45 AM",
+      "desc": "Areazero has announced Touhou Niku Danmaku, a fighting game featuring muscled-up versions of Touhou Project characters. It will launch for PC on December 30 for 2,000 yen via physical download card…"
+    },
+    {
+      "title": "iPhone 18e Could Get 6.3-Inch Display and Dynamic Island - MacRumors",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeENhRUJsaVhaQTVzWjNxQld1WmkwREdPaC1UWXBCQ3VfNjFkdVpPT0ZMUmhyU0w5S1BWbVFCT19wRDRLd25kS3h4UjhpckQ0V3llc1ZzdXVKUXNFN2x3MjJnRjltRTdNMUtMaXFkMXRTWDRIclNndHZQRWF1MnJyZXdtaWY?oc=5",
+      "image": "",
+      "published": "12/18/2026, 12:46:00 AM",
+      "desc": ""
     },
     {
       "title": "The Best $20 Or Less Games In The Steam Winter Sale 2026 - Kotaku",
@@ -206,52 +222,36 @@
       "desc": "You don't have to spend much on Steam to play games like Halo, Witcher 3, Mass Effect, Esoteric Ebb, Blue Prince, and GTA"
     },
     {
+      "title": "RGG Studio Head Says It Would Be Fine If Female Fans Were Replaced By Male Fans - Game Informer",
+      "source": "Gameinformer.com",
+      "url": "https://gameinformer.com/2026/12/17/rgg-studio-head-says-it-would-be-fine-if-female-fans-were-replaced-by-male-fans",
+      "image": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/12/17/b807c1e9/Yokoyama.jpg.webp",
+      "published": "12/17/2026, 11:22:00 PM",
+      "desc": "Ahead of the launch of RGG Studio's highly anticipated game Stranger Than Heaven, the head of the Yakuza developer is under fire for his stance on creating for female fans. - Game Informer"
+    },
+    {
+      "title": "New Super Goodwill coming to Bay Area after record-breaking grand opening - SFGATE",
+      "source": "SFGate",
+      "url": "https://www.sfgate.com/local/article/new-goodwill-bay-area-22586723.php",
+      "image": "https://s.hdnux.com/photos/01/65/37/41/30799944/3/rawImage.jpg",
+      "published": "12/17/2026, 11:14:52 PM",
+      "desc": "A new Super Goodwill is coming to the Bay Area — the third so far in the region since the thrift store empire announced plans to undergo a major expansion."
+    },
+    {
+      "title": "Googlebook ‘Better Together’ updates improve Android Notification Sync, Cast My Apps - 9to5Google",
+      "source": "9to5google.com",
+      "url": "http://9to5google.com/2026/12/17/googlebook-better-together-updates/",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/XPS-Googlebook-On-Table-.jpg?quality=82&strip=all&resize=1200,628",
+      "published": "12/17/2026, 10:31:00 PM",
+      "desc": "Following the OS update at the start of December, Google is improving the “Better Together” suite of features on Googlebooks."
+    },
+    {
       "title": "The internet had a lot to say about Jennifer Lawrence’s Mes hair care — so we put it to the test - Page Six",
       "source": "Page Six",
       "url": "https://pagesix.com/style/jennifer-lawrence-mes-beauty-hair-care-line-review/",
       "image": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/serum-copy2.jpg?quality=75&strip=all&w=1200",
       "published": "12/17/2026, 10:25:00 PM",
       "desc": "Is it actually worth it, or just a mes(s)?"
-    },
-    {
-      "title": "Dispatch dev announces Switch 2 and Switch versions going fully uncensored after Nintendo reaches out - Nintendo Everything",
-      "source": "Nintendoeverything.com",
-      "url": "https://nintendoeverything.com/dispatch-dev-announces-switch-2-and-switch-versions-going-fully-uncensored-after-nintendo-reaches-out/",
-      "image": "https://nintendoeverything.com/wp-content/uploads/Dispatch-uncensored-Nintendo.jpg",
-      "published": "12/17/2026, 10:08:46 PM",
-      "desc": "Following previous controversy, Dispatch is getting a fully uncensored release on both Nintendo Switch 2 and Switch. When the game made it to Nintendo’s systems many months ago, a few changes were made. While it was largely similar to other platforms, some ch…"
-    },
-    {
-      "title": "Here’s everything new in Android 18 Beta 2 [Gallery] - 9to5Google",
-      "source": "9to5google.com",
-      "url": "http://9to5google.com/2026/12/17/android-18-beta-2-everything-new/",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2025/10/Pixel-6-family-with-Pixel-10-family-1.jpg?quality=82&strip=all&resize=1200,628",
-      "published": "12/17/2026, 9:54:00 PM",
-      "desc": "Google is rolling out a rather early Android 18 Beta 1 today. The next stable release is Android 17 QPR3, which just got Beta 5..."
-    },
-    {
-      "title": "Sony Says PS5 Is Doing So Well It Doesn't Need To 'Aggressively' Push A 'Generational Transition' Ahead Of PS6 - Kotaku",
-      "source": "Kotaku",
-      "url": "https://kotaku.com/sony-says-ps5-is-doing-so-well-it-doesnt-need-to-aggressively-push-a-generational-transition-ahead-of-ps6-2001010413",
-      "image": "https://kotaku.com/app/uploads/2025/07/db656dc46133ca00be19f7ba071a7322-1200x675.jpg",
-      "published": "12/17/2026, 9:49:12 PM",
-      "desc": "The PlayStation maker seems content to build on its existing install base"
-    },
-    {
-      "title": "Marvel's answer to Baldur's Gate 3 is basically free on Steam right now - Polygon.com",
-      "source": "Polygon",
-      "url": "https://www.polygon.com/marvels-midnight-suns-discount-steam-xbox/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25237368/astarion1.png?w=1600&h=900&fit=crop",
-      "published": "12/17/2026, 9:33:14 PM",
-      "desc": "For people who like good RPGs, saving money, and spending time with their favorite characters, deals don’t get much better than this."
-    },
-    {
-      "title": "Paradox Leadership Threaten Workers Over Mandatory AI Usage In Deranged Town Hall Meeting - Aftermath",
-      "source": "Aftermath.site",
-      "url": "https://aftermath.site/paradox-grand-strategy-ai/",
-      "image": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/Untitled-2.jpg",
-      "published": "12/17/2026, 8:47:33 PM",
-      "desc": "It's always good news when current employees say the vibes are ‘fucking rancid’"
     }
   ],
   "education": [
@@ -359,21 +359,21 @@
     },
     {
       "rank": 5,
-      "title": "Winter",
-      "artist": "Shed Seven",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cc/d9/58/ccd95868-a7f7-127a-b340-2e106c456884/129940.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0e/5f/a3/0e5fa33a-6b2a-da10-54f9-490ddec2c682/mzaf_8472613702846526816.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/winter/6812900436?i=6812900444&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Shed%20Seven%20Winter"
-    },
-    {
-      "rank": 6,
       "title": "XMAS (Choir Version)",
       "artist": "Kylie Minogue",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b1/d5/dd/b1d5dd98-6646-3e59-6f93-9af3ff97035e/1200220635641.jpg/300x300bb.jpg",
       "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/9b/48/549b488e-d11e-8813-4fef-6b0612201394/mzaf_1016366396602986105.plus.aac.p.m4a",
       "appleUrl": "https://music.apple.com/gb/album/xmas-choir-version/6846337672?i=6846337675&uo=4",
       "searchUrl": "https://www.youtube.com/results?search_query=Kylie%20Minogue%20XMAS%20(Choir%20Version)"
+    },
+    {
+      "rank": 6,
+      "title": "Winter",
+      "artist": "Shed Seven",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cc/d9/58/ccd95868-a7f7-127a-b340-2e106c456884/129940.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0e/5f/a3/0e5fa33a-6b2a-da10-54f9-490ddec2c682/mzaf_8472613702846526816.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/winter/6812900436?i=6812900444&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Shed%20Seven%20Winter"
     },
     {
       "rank": 7,
@@ -386,21 +386,21 @@
     },
     {
       "rank": 8,
-      "title": "School (KAYTRANADA Remix)",
-      "artist": "Madonna & KAYTRANADA",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7d/c6/e3/7dc6e33b-dcef-e36b-6665-553a03a52dc6/054391204561.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/23/7c/a8237c22-3502-c39c-8330-06b2e3621828/mzaf_1038743969667283032.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/school-kaytranada-remix/6846162900?i=6846162921&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Madonna%20%26%20KAYTRANADA%20School%20(KAYTRANADA%20Remix)"
-    },
-    {
-      "rank": 9,
       "title": "Stop The Wedding!",
       "artist": "Ashe",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/300x300bb.jpg",
       "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/5b/f7/f25bf72b-3eaa-4f4e-76bd-00d5fd9ea2b9/mzaf_15368875546218592546.plus.aac.p.m4a",
       "appleUrl": "https://music.apple.com/gb/album/stop-the-wedding/6795697684?i=6795697687&uo=4",
       "searchUrl": "https://www.youtube.com/results?search_query=Ashe%20Stop%20The%20Wedding!"
+    },
+    {
+      "rank": 9,
+      "title": "School (KAYTRANADA Remix)",
+      "artist": "Madonna & KAYTRANADA",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7d/c6/e3/7dc6e33b-dcef-e36b-6665-553a03a52dc6/054391204561.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/23/7c/a8237c22-3502-c39c-8330-06b2e3621828/mzaf_1038743969667283032.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/school-kaytranada-remix/6846162900?i=6846162921&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Madonna%20%26%20KAYTRANADA%20School%20(KAYTRANADA%20Remix)"
     },
     {
       "rank": 10,
@@ -413,15 +413,24 @@
     },
     {
       "rank": 11,
-      "title": "Fairytale of New York (feat. Kirsty MacColl)",
-      "artist": "The Pogues",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/8d/a1/148da1d9-e819-325e-f3ff-598e8c6448ac/s06.hbzohdue.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/f7/43/43f7439e-31e0-2272-c9ab-826bdcde4a86/mzaf_2610414247738613500.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/fairytale-of-new-york-feat-kirsty-maccoll/52576005?i=52576042&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=The%20Pogues%20Fairytale%20of%20New%20York%20(feat.%20Kirsty%20MacColl)"
+      "title": "Rise Slow",
+      "artist": "Kimo Sounds",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/27/8a/23278a46-aa21-30f3-9e68-213772c53ea7/825181567094.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/8e/48/578e4876-2078-c1fd-d059-545e35825e95/mzaf_12624640908717768465.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/rise-slow/6789752111?i=6789752112&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Kimo%20Sounds%20Rise%20Slow"
     },
     {
       "rank": 12,
+      "title": "Rat In Mi Kitchen",
+      "artist": "UB40",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f1/f7/36/f1f736f8-46c6-dd3a-dff7-f87c7a0244e8/00077778644651.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/6d/f6/0c6df6b2-edb5-7bd4-91d1-ca70b0f73a56/mzaf_12410487279685891630.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/rat-in-mi-kitchen/724165265?i=724165968&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=UB40%20Rat%20In%20Mi%20Kitchen"
+    },
+    {
+      "rank": 13,
       "title": "Last Christmas (Single Version)",
       "artist": "Wham!",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/300x300bb.jpg",
@@ -430,31 +439,22 @@
       "searchUrl": "https://www.youtube.com/results?search_query=Wham!%20Last%20Christmas%20(Single%20Version)"
     },
     {
-      "rank": 13,
-      "title": "All I Want for Christmas Is You",
-      "artist": "Mariah Carey",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/93/49/df93491d-65a6-bb2d-eb03-9ad3b3d62438/mzaf_10792594730801509593.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/all-i-want-for-christmas-is-you/585972750?i=585972803&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Mariah%20Carey%20All%20I%20Want%20for%20Christmas%20Is%20You"
-    },
-    {
       "rank": 14,
-      "title": "Step Into Christmas",
-      "artist": "Elton John",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/08/e8/a9/08e8a97d-1e86-6973-4f69-2093ce8523f8/06UMGIM51740.rgb.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/66/70/2c66703f-fd19-7759-29f2-8be3cdb1f6ac/mzaf_12191555021627897085.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/step-into-christmas/1440912739?i=1440912990&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Elton%20John%20Step%20Into%20Christmas"
+      "title": "The Sun Will Never Settle",
+      "artist": "Kingfishr",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/71/a7/0b71a77c-c647-8c58-ed0a-21beadc44a4d/075679579034.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/fe/d0/5efed024-dde2-d546-3296-2fbc6805de80/mzaf_1822292230437382423.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/the-sun-will-never-settle/6768830561?i=6768830564&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Kingfishr%20The%20Sun%20Will%20Never%20Settle"
     },
     {
       "rank": 15,
-      "title": "Rat In Mi Kitchen",
-      "artist": "UB40",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f1/f7/36/f1f736f8-46c6-dd3a-dff7-f87c7a0244e8/00077778644651.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/6d/f6/0c6df6b2-edb5-7bd4-91d1-ca70b0f73a56/mzaf_12410487279685891630.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/rat-in-mi-kitchen/724165265?i=724165968&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=UB40%20Rat%20In%20Mi%20Kitchen"
+      "title": "Fairytale of New York (feat. Kirsty MacColl)",
+      "artist": "The Pogues",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/8d/a1/148da1d9-e819-325e-f3ff-598e8c6448ac/s06.hbzohdue.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/f7/43/43f7439e-31e0-2272-c9ab-826bdcde4a86/mzaf_2610414247738613500.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/fairytale-of-new-york-feat-kirsty-maccoll/52576005?i=52576042&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=The%20Pogues%20Fairytale%20of%20New%20York%20(feat.%20Kirsty%20MacColl)"
     }
   ],
   "movies": [
@@ -496,15 +496,6 @@
     },
     {
       "rank": 5,
-      "title": "Ray Gunn",
-      "year": "2026",
-      "cert": "PG",
-      "poster": "https://image.tmdb.org/t/p/w342/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-      "url": "https://www.themoviedb.org/movie/940009"
-    },
-    {
-      "rank": 6,
       "title": "I Play Rocky",
       "year": "2026",
       "cert": "12A",
@@ -513,16 +504,7 @@
       "url": "https://www.themoviedb.org/movie/1286656"
     },
     {
-      "rank": 7,
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "year": "2026",
-      "cert": "12A",
-      "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-      "url": "https://www.themoviedb.org/movie/1300968"
-    },
-    {
-      "rank": 8,
+      "rank": 6,
       "title": "Wildwood",
       "year": "2026",
       "cert": "12A",
@@ -531,16 +513,25 @@
       "url": "https://www.themoviedb.org/movie/791523"
     },
     {
-      "rank": 9,
-      "title": "The Man with the Bag",
+      "rank": 7,
+      "title": "Ray Gunn",
       "year": "2026",
       "cert": "PG",
-      "poster": "https://image.tmdb.org/t/p/w342/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-      "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
-      "url": "https://www.themoviedb.org/movie/1137888"
+      "poster": "https://image.tmdb.org/t/p/w342/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+      "url": "https://www.themoviedb.org/movie/940009"
     },
     {
-      "rank": 10,
+      "rank": 8,
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "year": "2026",
+      "cert": "12A",
+      "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "url": "https://www.themoviedb.org/movie/1300968"
+    },
+    {
+      "rank": 9,
       "title": "Ramayana: Rise of a Legend",
       "year": "2026",
       "cert": "12A",
@@ -552,24 +543,6 @@
   "tv": [
     {
       "rank": 1,
-      "title": "Percy Jackson and the Olympians",
-      "year": "2023",
-      "cert": "12",
-      "poster": "https://image.tmdb.org/t/p/w342/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
-      "overview": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
-      "url": "https://www.themoviedb.org/tv/103540"
-    },
-    {
-      "rank": 2,
-      "title": "VisionQuest",
-      "year": "2026",
-      "cert": "12",
-      "poster": "https://image.tmdb.org/t/p/w342/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
-      "overview": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
-      "url": "https://www.themoviedb.org/tv/213375"
-    },
-    {
-      "rank": 3,
       "title": "Harry Potter",
       "year": "2026",
       "cert": "12",
@@ -578,22 +551,22 @@
       "url": "https://www.themoviedb.org/tv/224377"
     },
     {
-      "rank": 4,
-      "title": "The Chosen",
-      "year": "2019",
+      "rank": 2,
+      "title": "The Simpsons",
+      "year": "1989",
       "cert": "12",
-      "poster": "https://image.tmdb.org/t/p/w342/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
-      "overview": "The life of Christ through the eyes of those who encountered him.",
-      "url": "https://www.themoviedb.org/tv/85077"
+      "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
+      "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
+      "url": "https://www.themoviedb.org/tv/456"
     },
     {
-      "rank": 5,
-      "title": "Marshals",
-      "year": "2026",
+      "rank": 3,
+      "title": "Percy Jackson and the Olympians",
+      "year": "2023",
       "cert": "12",
-      "poster": "https://image.tmdb.org/t/p/w342/zV1MRb6eqx6Uj3NSXquZFfz75pa.jpg",
-      "overview": "With the Yellowstone Ranch behind him, Kayce Dutton joins an elite unit of U.S. Marshals, combining his skills as a cowboy and Navy SEAL to bring range justice to Montana, where he and his teammates must balance family, duty and the high psychological cost that comes with serving as the last line of defense in the region's war on violence.",
-      "url": "https://www.themoviedb.org/tv/290856"
+      "poster": "https://image.tmdb.org/t/p/w342/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
+      "overview": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
+      "url": "https://www.themoviedb.org/tv/103540"
     }
   ]
 }
