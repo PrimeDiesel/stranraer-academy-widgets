@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-18T22:39:16.759Z",
+  "updated": "2026-12-19T01:55:33.764Z",
   "news": [
+    {
+      "title": "Newspaper headlines: 'End of the peer show' and 'The King Lords it over PM'",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vww0y23lwo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1317/live/ba735660-fa73-11f1-83aa-1be806eb3ef7.jpg",
+      "published": "12/18/2026, 12:59:19 AM",
+      "desc": "Most of Friday's papers focus on the King's response to the government's proposal to replace the House of Lords."
+    },
+    {
+      "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5574/live/55cd5c40-f9fd-11f1-8fa1-a54610e984de.jpg",
+      "published": "12/18/2026, 12:34:48 AM",
+      "desc": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator."
+    },
     {
       "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
       "source": "BBC News",
@@ -18,22 +34,6 @@
       "desc": "The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher."
     },
     {
-      "title": "Medics viewed tiger attack victim's body without permission, inquest told",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/64bb/live/ba74d110-fa33-11f1-9ac5-d55a3ed42023.jpg",
-      "published": "12/17/2026, 5:08:01 PM",
-      "desc": "William Chapman, 24, was killed after climbing into a tiger enclosure at Yorkshire Wildlife Park."
-    },
-    {
-      "title": "Lucy Letby: Medical experts submit new report to challenge appeal evidence",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrr3y0zreo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/deba/live/55d32ad0-fa0c-11f1-9bd3-41cc38a77406.jpg",
-      "published": "12/17/2026, 3:52:53 PM",
-      "desc": "The Criminal Cases Review Commission is examining Letby's application for an appeal against her convictions."
-    },
-    {
       "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o",
@@ -44,28 +44,84 @@
   ],
   "sports": [
     {
+      "title": "Hearts keep believing to give Wouter Vrancken landmark win in Pafos",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3bfa/live/894354b0-fa68-11f1-8b0a-d9efddd337e5.jpg",
+      "published": "12/18/2026, 1:07:08 AM",
+      "desc": "Wouter Vrancken lavishes praise on his Hearts players for their belief as they secure a Conference League play-off tie in February."
+    },
+    {
+      "title": "Sources -- Miami hiring Oregon State OC Mitch Dahlen - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50813411/sources-miami-hiring-oregon-state-oc-mitch-dahlen",
+      "image": "https://a.espncdn.com/photo/2024/1027/r1406817_1296x729_16-9.jpg",
+      "published": "12/18/2026, 12:28:52 AM",
+      "desc": "Miami is hiring Oregon State OC Mitch Dahlen to replace Shannon Dawson, a source said."
+    },
+    {
+      "title": "49ers vs. Chargers Live Updates, Score: Can San Francisco Continue Dominance?",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/live-blog/nfl/49ers-vs-chargers-live-updates-score-can-san-francisco-continue-dominance",
+      "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/liveblog-16x9thurs_.jpg",
+      "published": "12/17/2026, 11:56:12 PM",
+      "desc": "Follow along for the top moments from Thursday night's game between the San Francisco 49ers and Los Angeles Chargers."
+    },
+    {
+      "title": "Michigan's Jake Dickert hopes he's last coach to bolt in-season - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50813136/michigan-jake-dickert-hopes-last-coach-bolt-season",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761396_1296x729_16-9.jpg",
+      "published": "12/17/2026, 11:29:32 PM",
+      "desc": "Jake Dickert said he is rooting for a revised college sports bill that puts new limits on coaches' contract buyouts, saying he hopes he's the last college football coach who leaves during the season."
+    },
+    {
       "title": "Real Avila 1-3 Real Madrid: Jose Mourinho's side beat semi-pro hosts to reach Copa del Rey last 16",
       "source": "BBC Sport",
       "url": "http://www.bbc.co.uk/sport/football/live/cqr7gkkr9j8jt",
       "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a62a/live/4bc6ba10-fa62-11f1-8fdb-85c4c29a2888.jpg",
-      "published": "12/17/2026, 10:52:19 PM",
+      "published": "12/17/2026, 11:22:14 PM",
       "desc": "Real Madrid survive early scares to beat semi-professional side Real Avila in the last 32 of the Copa del Rey."
     },
     {
-      "title": "World Darts Championship results: Third seed Gerwyn Price crashes out in round one",
+      "title": "World Cup rights: Netflix wins rights to show 2030 & 2034 tournaments in US",
       "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/a7bc/live/0439ddc0-fa68-11f1-857b-116d6e26972c.jpg",
-      "published": "12/17/2026, 10:52:14 PM",
-      "desc": "Gerwyn Price suffers the biggest shock of the PDC World Championship so far - suffering an opening-round exit after an under-par performance against Australian Raymond Smith."
+      "url": "http://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/6985/live/ca0f5de0-fa6d-11f1-b251-97881f74b4c7.jpg",
+      "published": "12/17/2026, 11:22:11 PM",
+      "desc": "Netflix wins the rights to show the 2030 and 2034 men's World Cups in the United States."
     },
     {
       "title": "Carabao Cup draw: Man City to face Everton, Liverpool play Crystal Palace",
       "source": "BBC Sport",
       "url": "http://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o",
       "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/72ad/live/7f70b710-fa5a-11f1-8842-a7f17367fb32.jpg",
-      "published": "12/17/2026, 10:52:11 PM",
+      "published": "12/17/2026, 11:22:10 PM",
       "desc": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace."
+    },
+    {
+      "title": "World Darts Championship results: Third seed Gerwyn Price crashes out in round one",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/a7bc/live/0439ddc0-fa68-11f1-857b-116d6e26972c.jpg",
+      "published": "12/17/2026, 11:22:07 PM",
+      "desc": "Gerwyn Price suffers the biggest shock of the PDC World Championship so far - suffering an opening-round exit after an under-par performance against Australian Raymond Smith."
+    },
+    {
+      "title": "Jerry Jones’ Patience Could Make Cowboys Job The NFL’s Best Potential Opening",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/colin-cowherd-argues-jerry-jones-patience-makes-cowboys-job-nfls-best-opening",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/ikcerqtk_-u-hd.jpg?ve=1&tl=1",
+      "published": "12/17/2026, 11:10:23 PM",
+      "desc": "Here's why Colin Cowherd believes, if the Cowboys move on from Brian Schottenheimer, that job opening would be the best on the market."
+    },
+    {
+      "title": "Shedeur Sanders Is Enjoying His Growth, And He's Adding To The Browns' Surprise Story",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/shedeur-sanders-browns-quarterback-playoffs",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/25296584-16x9-59.jpg?ve=1&tl=1",
+      "published": "12/17/2026, 11:08:28 PM",
+      "desc": "Cleveland's QBs coach tells us Shedeur Sanders is \"developing great situational awareness,\" as the second-year QB is winning the Browns over."
     },
     {
       "title": "Will Hill's Parlay Of The Week: Back Unders In CFP's First Round",
@@ -124,134 +180,78 @@
       "desc": "Steelers wide receiver DK Metcalf on Thursday explained the root of his frustrations Monday night and downplayed the tense moment."
     },
     {
-      "title": "Bears RB D'Andre Swift to return to lineup vs. Bills - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/50811854/bears-rb-dandre-swift-return-lineup-vs-bills",
-      "image": "https://a.espncdn.com/photo/2026/0913/r1716206_1296x729_16-9.jpg",
-      "published": "12/17/2026, 8:33:58 PM",
-      "desc": "Bears running back D'Andre Swift will be back in the lineup Saturday against the Bills after missing last week's win over the Dolphins."
-    },
-    {
       "title": "Brisbane 2032 Olympics: British riders 'blindsided' by equestrian events missing out on automatic inclusion",
       "source": "BBC Sport",
       "url": "http://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno",
       "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/b206/live/5a1590d0-fa4b-11f1-9e1b-4d8e13ed65dd.jpg",
       "published": "12/17/2026, 8:22:22 PM",
       "desc": "British equestrian stars tell BBC Sport they are \"worried\" that the sport's disciplines have missed out on an automatic spot at the Brisbane 2032 Olympics."
-    },
-    {
-      "title": "UEFA Conference League LIVE: Panathinaikos vs Brighton & Hove Albion - build-up, team news, score, radio commentary, text updates & match stats",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/football/live/cjn50nnrkpvlt",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d362/live/06b28410-fa56-11f1-8842-a7f17367fb32.jpg",
-      "published": "12/17/2026, 8:22:21 PM",
-      "desc": "Listen to BBC radio commentary, follow live text and score updates and track the latest match stats as Brighton & Hove Albion travel to face Panathinaikos in the UEFA Conference League."
-    },
-    {
-      "title": "South Africa v England: Asa Tribe seizes his opportunity in Johannesburg",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/16c2/live/10ef85a0-fa4b-11f1-9e1b-4d8e13ed65dd.jpg",
-      "published": "12/17/2026, 8:22:11 PM",
-      "desc": "In little more than 24 hours, Asa Tribe went from being outside the England squad to scoring a half-century on his Test debut - this is how he seized the day in Johannesburg."
-    },
-    {
-      "title": "Who'll Win 2026 MLS Cup? Vancouver Whitecaps, New England Revolution Eye First Title",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/soccer/mls-cup-vancouver-whitecaps-new-england-revolution",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/5d76046b-artboard-1.jpg?ve=1&tl=1",
-      "published": "12/17/2026, 8:08:48 PM",
-      "desc": "Will Vancouver lift the MLS Cup after falling short last year, or can New England finally add the title to its name?"
-    },
-    {
-      "title": "Raptors' Leonard out two months after undergoing knee procedure - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50811668/raptors-leonard-two-months-undergoing-knee-procedure",
-      "image": "https://a.espncdn.com/photo/2026/1025/r1736163_1023x575_16-9.jpg",
-      "published": "12/17/2026, 8:08:30 PM",
-      "desc": "Raptors star Kawhi Leonard underwent an arthroscopic procedure to address the swelling left knee and will miss at least two months, the team announced on Thursday."
-    },
-    {
-      "title": "2026-27 NFL Week 15 Picks: Best Bets For Every Game — Will's Wagers",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-week-15-picks-best-bets-every-game-wills-wagers",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/16578a0e-artboard-13.jpg?ve=1&tl=1",
-      "published": "12/17/2026, 8:02:29 PM",
-      "desc": "Will Hill delivers his best bet for EVERY NFL Week 15 game. Dive in."
-    },
-    {
-      "title": "Texas Tech QB Thomas Castellanos files civil suit vs. NCAA - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/story/_/id/50811492/texas-tech-qb-thomas-castellanos-files-civil-suit-vs-ncaa",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761299_1296x729_16-9.jpg",
-      "published": "12/17/2026, 7:53:30 PM",
-      "desc": "Texas Tech QB Thomas Castellanos files civil suit vs. NCAA"
     }
   ],
   "tech": [
     {
-      "title": "LG announces \"AI sidekick\" software for its 2027 monitors - Ars Technica",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg",
-      "published": "12/17/2026, 7:18:22 PM",
-      "desc": "With AIbyME, the new monitors can have an area dedicated to a chatbot."
+      "title": "The Worst People You’ve Heard Of Are Giving Themselves AI Psychosis Live On Twitch - Aftermath",
+      "source": "Aftermath.site",
+      "url": "https://aftermath.site/xqc-asmongold-ai-vibecoding-twitch-kick/",
+      "image": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/xqc.png",
+      "published": "12/18/2026, 12:18:10 AM",
+      "desc": "Vibecoding is the future of video games, according to xQc and Asmongold (until they find a new way to boost their viewership next week)"
     },
     {
-      "title": "Deal | Best Steam Deck games under $10 in Steam's Winter Sale - Notebookcheck",
-      "source": "Notebookcheck.net",
-      "url": "https://www.notebookcheck.net/Best-Steam-Deck-games-under-10-in-Steam-s-Winter-Sale.1481920.0.html",
-      "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Best-Steam-Deck-games-under-10-in-Steams-Winter-Sale.jpg",
-      "published": "12/17/2026, 6:25:00 PM",
-      "desc": "The Winter Sale is now live on Steam, bringing discounts on thousands of games. We've selected a handful of Steam Deck-compatible titles that are worth picking up, and they're available for just under $10."
-    },
-    {
-      "title": "The Head Of The Like A Dragon Series Is Totally Cool If All Us Women Left The Fandom, As Long As Men Replaced Us - Kotaku",
+      "title": "The Best $20 Or Less Games In The Steam Winter Sale 2026 - Kotaku",
       "source": "Kotaku",
-      "url": "https://kotaku.com/the-head-of-the-like-a-dragon-series-is-totally-cool-if-all-us-women-left-the-fandom-as-long-as-men-replaced-us-2001010367",
-      "image": "https://kotaku.com/app/uploads/2024/11/hbk29wjanytbaokwre7x-1200x675.jpg",
-      "published": "12/17/2026, 6:07:26 PM",
-      "desc": "That's decidedly not rad"
+      "url": "https://kotaku.com/steams-big-holiday-winter-sale-features-a-ton-of-great-games-under-20-2001010420",
+      "image": "https://kotaku.com/app/uploads/2026/12/steam26-wintsale.jpg",
+      "published": "12/18/2026, 12:00:16 AM",
+      "desc": "You don't have to spend much on Steam to play games like Halo, Witcher 3, Mass Effect, Esoteric Ebb, Blue Prince, and GTA"
     },
     {
-      "title": "'We Don't Need to Push a Generational Transition': PS6 in 2027 Looking Unlikely, as Sony CEO Speaks - Push Square",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/we-dont-need-to-push-a-generational-transition-ps6-in-2027-looking-unlikely-as-sony-ceo-speaks",
-      "image": "https://images.pushsquare.com/d10967d9ce9db/1280x720.jpg",
-      "published": "12/17/2026, 6:00:00 PM",
-      "desc": "\"PS5 is doing very well\""
+      "title": "The internet had a lot to say about Jennifer Lawrence’s Mes hair care — so we put it to the test - Page Six",
+      "source": "Page Six",
+      "url": "https://pagesix.com/style/jennifer-lawrence-mes-beauty-hair-care-line-review/",
+      "image": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/serum-copy2.jpg?quality=75&strip=all&w=1200",
+      "published": "12/17/2026, 10:25:00 PM",
+      "desc": "Is it actually worth it, or just a mes(s)?"
     },
     {
-      "title": "Six Bethesda DLC Packs Arrive for XBOX Game Pass - XBOX Wire",
-      "source": "Xbox.com",
-      "url": "https://news.xbox.com/en-us/2026/12/17/bethesda-dlc-xbox-game-pass/",
-      "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2024/08/Starfield-Shattered-Space-Hero-9e0b7ed5175e67a52190.jpg",
-      "published": "12/17/2026, 5:04:02 PM",
-      "desc": "This holiday season, Game Pass subscribers are getting a little something extra in their stockings. Starting today, a collection of Bethesda DLC is coming This holiday season, Game Pass subscribers are getting a little something extra in their stockings. Star…"
+      "title": "Dispatch dev announces Switch 2 and Switch versions going fully uncensored after Nintendo reaches out - Nintendo Everything",
+      "source": "Nintendoeverything.com",
+      "url": "https://nintendoeverything.com/dispatch-dev-announces-switch-2-and-switch-versions-going-fully-uncensored-after-nintendo-reaches-out/",
+      "image": "https://nintendoeverything.com/wp-content/uploads/Dispatch-uncensored-Nintendo.jpg",
+      "published": "12/17/2026, 10:08:46 PM",
+      "desc": "Following previous controversy, Dispatch is getting a fully uncensored release on both Nintendo Switch 2 and Switch. When the game made it to Nintendo’s systems many months ago, a few changes were made. While it was largely similar to other platforms, some ch…"
     },
     {
-      "title": "Caution: That typeface could be hazardous to your driving - Ars Technica",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246847846-1152x648.jpg",
-      "published": "12/17/2026, 5:03:13 PM",
-      "desc": "One ISO15008 typeface increased errors by 18 percent compared to another."
+      "title": "Here’s everything new in Android 18 Beta 2 [Gallery] - 9to5Google",
+      "source": "9to5google.com",
+      "url": "http://9to5google.com/2026/12/17/android-18-beta-2-everything-new/",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2025/10/Pixel-6-family-with-Pixel-10-family-1.jpg?quality=82&strip=all&resize=1200,628",
+      "published": "12/17/2026, 9:54:00 PM",
+      "desc": "Google is rolling out a rather early Android 18 Beta 1 today. The next stable release is Android 17 QPR3, which just got Beta 5..."
     },
     {
-      "title": "Clutch Aims to Fuse Forza Horizon With Brad Pitt’s F1 Movie – and It’s Doing a Decent Job So Far | IGN Preview - IGN",
-      "source": "IGN",
-      "url": "https://www.ign.com/articles/clutch-is-an-interesting-blend-of-forza-horizon-need-for-speed-and-007-ign-preview",
-      "image": "https://assets-prd.ignimgs.com/2026/12/16/clutch-tga-2-1797454496845.png?width=1280&format=jpg&auto=webp&quality=80",
-      "published": "12/17/2026, 5:00:00 PM",
-      "desc": "Clutch, if you haven’t heard, is the first game from startup studio Maverick Games, started by former Forza Horizon game director Mike Brown. On the surface, it shares a number of similarities with the driving-game juggernaut he helped build at Microsoft: you…"
+      "title": "Sony Says PS5 Is Doing So Well It Doesn't Need To 'Aggressively' Push A 'Generational Transition' Ahead Of PS6 - Kotaku",
+      "source": "Kotaku",
+      "url": "https://kotaku.com/sony-says-ps5-is-doing-so-well-it-doesnt-need-to-aggressively-push-a-generational-transition-ahead-of-ps6-2001010413",
+      "image": "https://kotaku.com/app/uploads/2025/07/db656dc46133ca00be19f7ba071a7322-1200x675.jpg",
+      "published": "12/17/2026, 9:49:12 PM",
+      "desc": "The PlayStation maker seems content to build on its existing install base"
     },
     {
-      "title": "GTA VI is now playable on PC with a 10-year-old GeForce GTX 1060 - VideoCardz.com",
-      "source": "Videocardz.com",
-      "url": "https://videocardz.com/newz/gta-vi-is-now-playable-on-pc-with-a-10-year-old-geforce-gtx-1060",
-      "image": "https://cdn.videocardz.com/1/2026/12/GTA6-GTX-1060-HERO-2-1.webp",
-      "published": "12/17/2026, 4:32:36 PM",
-      "desc": "AMD FSR 3 Frame Generation brought the displayed rate to 42 to 50 FPS. Futrix tested the game over open water at midday with a mix of Low and Medium settings."
+      "title": "Marvel's answer to Baldur's Gate 3 is basically free on Steam right now - Polygon.com",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/marvels-midnight-suns-discount-steam-xbox/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25237368/astarion1.png?w=1600&h=900&fit=crop",
+      "published": "12/17/2026, 9:33:14 PM",
+      "desc": "For people who like good RPGs, saving money, and spending time with their favorite characters, deals don’t get much better than this."
+    },
+    {
+      "title": "Paradox Leadership Threaten Workers Over Mandatory AI Usage In Deranged Town Hall Meeting - Aftermath",
+      "source": "Aftermath.site",
+      "url": "https://aftermath.site/paradox-grand-strategy-ai/",
+      "image": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/Untitled-2.jpg",
+      "published": "12/17/2026, 8:47:33 PM",
+      "desc": "It's always good news when current employees say the vibes are ‘fucking rancid’"
     }
   ],
   "education": [
@@ -341,15 +341,6 @@
     },
     {
       "rank": 3,
-      "title": "Touched by the BBC",
-      "artist": "Crewkerne Gazette",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/77/00/397700c9-7feb-60e0-79fd-03e169251e3d/artwork.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/bd/1f/2fbd1f60-23e4-61c7-8c41-fa5387ec3bbd/mzaf_530513835571479.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/touched-by-the-bbc/6842685661?i=6842685662&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Crewkerne%20Gazette%20Touched%20by%20the%20BBC"
-    },
-    {
-      "rank": 4,
       "title": "Merry Guffmas (feat. Majestic)",
       "artist": "Jamie O'Hara & Jason Cundy",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/21/24/d5/2124d5d2-efa2-3df7-0924-4dee6a665716/711641556077.jpg/300x300bb.jpg",
@@ -358,7 +349,7 @@
       "searchUrl": "https://www.youtube.com/results?search_query=Jamie%20O'Hara%20%26%20Jason%20Cundy%20Merry%20Guffmas%20(feat.%20Majestic)"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "Babydoll",
       "artist": "Jamie Miller",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/15/d2/e615d28f-70b5-e43a-b3c8-460dca39c9e5/26UMGIM97516.rgb.jpg/300x300bb.jpg",
@@ -367,7 +358,7 @@
       "searchUrl": "https://www.youtube.com/results?search_query=Jamie%20Miller%20Babydoll"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "Winter",
       "artist": "Shed Seven",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cc/d9/58/ccd95868-a7f7-127a-b340-2e106c456884/129940.jpg/300x300bb.jpg",
@@ -376,13 +367,22 @@
       "searchUrl": "https://www.youtube.com/results?search_query=Shed%20Seven%20Winter"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "XMAS (Choir Version)",
       "artist": "Kylie Minogue",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b1/d5/dd/b1d5dd98-6646-3e59-6f93-9af3ff97035e/1200220635641.jpg/300x300bb.jpg",
       "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/9b/48/549b488e-d11e-8813-4fef-6b0612201394/mzaf_1016366396602986105.plus.aac.p.m4a",
       "appleUrl": "https://music.apple.com/gb/album/xmas-choir-version/6846337672?i=6846337675&uo=4",
       "searchUrl": "https://www.youtube.com/results?search_query=Kylie%20Minogue%20XMAS%20(Choir%20Version)"
+    },
+    {
+      "rank": 7,
+      "title": "Flower In A Hurricane [From GTAVI: Original Score]",
+      "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/23/54/af235448-23b3-a3bf-0738-87f6c44a4bbc/5056556187486_cover.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/33/f5/0433f5b3-d831-1935-08e2-86e233973e02/mzaf_16615932387163717675.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/flower-in-a-hurricane-from-gtavi-original-score/6819802963?i=6819802968&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Justice%2C%20Tame%20Impala%2C%20SZA%20%26%20King%20Gizzard%20%26%20The%20Lizard%20Wizard%20Flower%20In%20A%20Hurricane%20%5BFrom%20GTAVI%3A%20Original%20Score%5D"
     },
     {
       "rank": 8,
@@ -395,21 +395,21 @@
     },
     {
       "rank": 9,
-      "title": "Flower In A Hurricane [From GTAVI: Original Score]",
-      "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/23/54/af235448-23b3-a3bf-0738-87f6c44a4bbc/5056556187486_cover.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/33/f5/0433f5b3-d831-1935-08e2-86e233973e02/mzaf_16615932387163717675.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/flower-in-a-hurricane-from-gtavi-original-score/6819802963?i=6819802968&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Justice%2C%20Tame%20Impala%2C%20SZA%20%26%20King%20Gizzard%20%26%20The%20Lizard%20Wizard%20Flower%20In%20A%20Hurricane%20%5BFrom%20GTAVI%3A%20Original%20Score%5D"
-    },
-    {
-      "rank": 10,
       "title": "Stop The Wedding!",
       "artist": "Ashe",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/300x300bb.jpg",
       "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/5b/f7/f25bf72b-3eaa-4f4e-76bd-00d5fd9ea2b9/mzaf_15368875546218592546.plus.aac.p.m4a",
       "appleUrl": "https://music.apple.com/gb/album/stop-the-wedding/6795697684?i=6795697687&uo=4",
       "searchUrl": "https://www.youtube.com/results?search_query=Ashe%20Stop%20The%20Wedding!"
+    },
+    {
+      "rank": 10,
+      "title": "We're Still Here (feat. Military Wives Choirs, The Muster Point Veterans & Veterans in Crisis Sunderland)",
+      "artist": "Stu Mendelson",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/43/98/91/43989199-363e-9f95-b5e7-cbf5bdada2ff/artwork.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/ef/dd/b4efdd8b-d650-b94f-1cbd-513cb0c06ce4/mzaf_10408473885940772209.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/were-still-here-feat-military-wives-choirs-the-muster/6816323638?i=6816323640&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Stu%20Mendelson%20We're%20Still%20Here%20(feat.%20Military%20Wives%20Choirs%2C%20The%20Muster%20Point%20Veterans%20%26%20Veterans%20in%20Crisis%20Sunderland)"
     },
     {
       "rank": 11,
@@ -449,12 +449,12 @@
     },
     {
       "rank": 15,
-      "title": "Feliz Navidad",
-      "artist": "José Feliciano",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/74/25/f8/7425f8f8-342b-9ea8-f351-fa04be92989a/828768491126.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/16/ce/a316ce0c-f4f7-c9f6-8624-c3f22c070f86/mzaf_5948854912126594269.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/feliz-navidad/190859546?i=190859558&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Jos%C3%A9%20Feliciano%20Feliz%20Navidad"
+      "title": "Rat In Mi Kitchen",
+      "artist": "UB40",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f1/f7/36/f1f736f8-46c6-dd3a-dff7-f87c7a0244e8/00077778644651.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/6d/f6/0c6df6b2-edb5-7bd4-91d1-ca70b0f73a56/mzaf_12410487279685891630.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/rat-in-mi-kitchen/724165265?i=724165968&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=UB40%20Rat%20In%20Mi%20Kitchen"
     }
   ],
   "movies": [
@@ -472,21 +472,12 @@
       "title": "Dune: Part Three",
       "year": "2026",
       "cert": "12A",
-      "poster": "https://image.tmdb.org/t/p/w342/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "url": "https://www.themoviedb.org/movie/1170608"
     },
     {
       "rank": 3,
-      "title": "Ray Gunn",
-      "year": "2026",
-      "cert": "PG",
-      "poster": "https://image.tmdb.org/t/p/w342/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-      "url": "https://www.themoviedb.org/movie/940009"
-    },
-    {
-      "rank": 4,
       "title": "Spider-Man: Brand New Day",
       "year": "2026",
       "cert": "12A",
@@ -495,16 +486,7 @@
       "url": "https://www.themoviedb.org/movie/969681"
     },
     {
-      "rank": 5,
-      "title": "I Play Rocky",
-      "year": "2026",
-      "cert": "12A",
-      "poster": "https://image.tmdb.org/t/p/w342/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
-      "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
-      "url": "https://www.themoviedb.org/movie/1286656"
-    },
-    {
-      "rank": 6,
+      "rank": 4,
       "title": "Bad Day",
       "year": "2026",
       "cert": "12",
@@ -513,16 +495,25 @@
       "url": "https://www.themoviedb.org/movie/1515392"
     },
     {
-      "rank": 7,
-      "title": "Wildwood",
+      "rank": 5,
+      "title": "Ray Gunn",
       "year": "2026",
-      "cert": "12A",
-      "poster": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
-      "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
-      "url": "https://www.themoviedb.org/movie/791523"
+      "cert": "PG",
+      "poster": "https://image.tmdb.org/t/p/w342/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+      "url": "https://www.themoviedb.org/movie/940009"
     },
     {
-      "rank": 8,
+      "rank": 6,
+      "title": "I Play Rocky",
+      "year": "2026",
+      "cert": "12A",
+      "poster": "https://image.tmdb.org/t/p/w342/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+      "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+      "url": "https://www.themoviedb.org/movie/1286656"
+    },
+    {
+      "rank": 7,
       "title": "The Hunger Games: Sunrise on the Reaping",
       "year": "2026",
       "cert": "12A",
@@ -531,7 +522,25 @@
       "url": "https://www.themoviedb.org/movie/1300968"
     },
     {
+      "rank": 8,
+      "title": "Wildwood",
+      "year": "2026",
+      "cert": "12A",
+      "poster": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+      "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+      "url": "https://www.themoviedb.org/movie/791523"
+    },
+    {
       "rank": 9,
+      "title": "The Man with the Bag",
+      "year": "2026",
+      "cert": "PG",
+      "poster": "https://image.tmdb.org/t/p/w342/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+      "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
+      "url": "https://www.themoviedb.org/movie/1137888"
+    },
+    {
+      "rank": 10,
       "title": "Ramayana: Rise of a Legend",
       "year": "2026",
       "cert": "12A",
@@ -543,24 +552,6 @@
   "tv": [
     {
       "rank": 1,
-      "title": "Harry Potter",
-      "year": "2026",
-      "cert": "12",
-      "poster": "https://image.tmdb.org/t/p/w342/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
-      "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
-      "url": "https://www.themoviedb.org/tv/224377"
-    },
-    {
-      "rank": 2,
-      "title": "The Simpsons",
-      "year": "1989",
-      "cert": "12",
-      "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
-      "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
-      "url": "https://www.themoviedb.org/tv/456"
-    },
-    {
-      "rank": 3,
       "title": "Percy Jackson and the Olympians",
       "year": "2023",
       "cert": "12",
@@ -569,13 +560,40 @@
       "url": "https://www.themoviedb.org/tv/103540"
     },
     {
-      "rank": 4,
+      "rank": 2,
       "title": "VisionQuest",
       "year": "2026",
       "cert": "12",
       "poster": "https://image.tmdb.org/t/p/w342/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
       "overview": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
       "url": "https://www.themoviedb.org/tv/213375"
+    },
+    {
+      "rank": 3,
+      "title": "Harry Potter",
+      "year": "2026",
+      "cert": "12",
+      "poster": "https://image.tmdb.org/t/p/w342/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
+      "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
+      "url": "https://www.themoviedb.org/tv/224377"
+    },
+    {
+      "rank": 4,
+      "title": "The Chosen",
+      "year": "2019",
+      "cert": "12",
+      "poster": "https://image.tmdb.org/t/p/w342/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
+      "overview": "The life of Christ through the eyes of those who encountered him.",
+      "url": "https://www.themoviedb.org/tv/85077"
+    },
+    {
+      "rank": 5,
+      "title": "Marshals",
+      "year": "2026",
+      "cert": "12",
+      "poster": "https://image.tmdb.org/t/p/w342/zV1MRb6eqx6Uj3NSXquZFfz75pa.jpg",
+      "overview": "With the Yellowstone Ranch behind him, Kayce Dutton joins an elite unit of U.S. Marshals, combining his skills as a cowboy and Navy SEAL to bring range justice to Montana, where he and his teammates must balance family, duty and the high psychological cost that comes with serving as the last line of defense in the region's war on violence.",
+      "url": "https://www.themoviedb.org/tv/290856"
     }
   ]
 }
