@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-19T21:54:57.707Z",
+  "updated": "2026-12-20T00:32:32.459Z",
   "news": [
+    {
+      "title": "Luigi Mangione sentenced to 35 years in prison for killing CEO Brian Thompson",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
+      "published": "12/18/2026, 10:41:40 PM",
+      "desc": "The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing."
+    },
     {
       "title": "Government publishes data on foreign national convictions after legal challenge",
       "source": "BBC News",
@@ -32,17 +40,89 @@
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b93b/live/1ddea2e0-fac4-11f1-b462-6bbda1ac84cb.jpg",
       "published": "12/18/2026, 12:28:24 PM",
       "desc": "Polly Weitzman featured in a 1971 clip that has gone viral after the answers she and Vivienne Cole gave on gender equality."
-    },
-    {
-      "title": "Lutnick grilling, Epstein rebuke serve as preview of Trump's headaches to come in Congress: Analysis",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg",
-      "published": "12/17/2026, 6:12:44 PM",
-      "desc": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher."
     }
   ],
   "sports": [
+    {
+      "title": "Ferrari fire head of track engineering Matteo Togninalli",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/afa4/live/2fac7620-facc-11f1-8681-e74b0f3b9c42.jpg",
+      "published": "12/19/2026, 12:07:07 AM",
+      "desc": "Ferrari fire Matteo Togninalli from his position as head of track engineering."
+    },
+    {
+      "title": "Keelon Russell, Alabama beat Cincinnati in Gasparilla Bowl - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50821728/keelon-russell-alabama-beat-cincinnati-gasparilla-bowl",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761754_1296x729_16-9.jpg",
+      "published": "12/18/2026, 11:56:54 PM",
+      "desc": "Keelon Russell passed for 263 yards and four touchdowns, Trae'shawn Brown ran for 112 yards and No. 13 Alabama beat Cincinnati 37-27 in the Gasparilla Bowl."
+    },
+    {
+      "title": "College Football Playoff First Round Top Moments, Results: BYU-Indiana",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/live-blog/college-football/college-football-playoff-first-round-top-moments-results-byu-indiana",
+      "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/16x9-7.jpg",
+      "published": "12/18/2026, 11:54:38 PM",
+      "desc": "Follow along for highlights and results from the first round of the College Football Playoff."
+    },
+    {
+      "title": "The Prem: Newcastle 17-77 Bath: Finn Russell scores 32 points in demolition job",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/0689/live/d96bd630-fb29-11f1-8cff-032d5705a4e0.jpg",
+      "published": "12/18/2026, 10:52:08 PM",
+      "desc": "Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls."
+    },
+    {
+      "title": "Arizona State wide receiver Reed Harris to enter NFL draft - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50821305/arizona-state-wide-receiver-reed-harris-enter-nfl-draft",
+      "image": "https://a.espncdn.com/photo/2026/0913/r1715968_1296x729_16-9.jpg",
+      "published": "12/18/2026, 10:40:29 PM",
+      "desc": "Arizona State's Reed Harris, rated as the 18th best NFL prospect by ESPN's Mel Kiper, will enter the draft after leading the Big 12 with 1,332 receiving yards."
+    },
+    {
+      "title": "World Darts Championship results: Michael van Gerwen progresses and Henry Coates beats Peter Wright",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/9e4c/live/ecbfaa00-fb2d-11f1-83aa-1be806eb3ef7.jpg",
+      "published": "12/18/2026, 10:37:22 PM",
+      "desc": "Three-time winner Michael van Gerwen progresses at the PDC World Championship after 20-year-old Henry Coates knocks out two-time champion Peter Wright."
+    },
+    {
+      "title": "Bayern Munich 2-0 Werder Bremen: Luis Diaz among goalscorers as Bayern end 2026 with victory",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/football/live/c6vg2y8v72vyt",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3f3f/live/91867770-fb20-11f1-bded-df1e127ae3b6.jpg",
+      "published": "12/18/2026, 10:37:21 PM",
+      "desc": "Bayern Munich move one point behind Bundesliga leaders Borussia Dortmund after ending 2026 with a home victory over Werder Bremen."
+    },
+    {
+      "title": "Colin Cowherd: Bears-Bills Matchup Brings 'Marino-Elway Vibe'",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/colin-cowherd-caleb-williams-josh-allen-bears-bills-matchup-marino-elway-vibe",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/bda475b3-josh-allen-1.jpg?ve=1&tl=1",
+      "published": "12/18/2026, 10:22:29 PM",
+      "desc": "The Bears and Bills have plenty in common, but Colin Cowherd thinks only one of them has their playoff hopes riding on their Week 15 showdown."
+    },
+    {
+      "title": "Roberto Martínez's USMNT Debut? That Would Be Against Ráfa Marquez And Mexico",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/soccer/usmnt-mexico-nations-league-roberto-martinez-rafael-marquez",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/mexicomartinez.jpg?ve=1&tl=1",
+      "published": "12/18/2026, 9:49:08 PM",
+      "desc": "Roberto Martínez's debut as USMNT coach will be against a familar foe."
+    },
+    {
+      "title": "Who Is Roberto Martínez? USA Hires Former Belgium, Portugal Coach Through 2030",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/soccer/who-roberto-martinez-usa-hires-former-belgium-portugal-coach-through-2030",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/martinezwhois.jpg?ve=1&tl=1",
+      "published": "12/18/2026, 9:48:58 PM",
+      "desc": "Here is everything to know about the United States men's national team's new head coach Roberto Martínez."
+    },
     {
       "title": "Indiana's Lack Of Home CFP Game An 'Obvious Sports Injustice'",
       "source": "Fox Sports",
@@ -106,86 +186,6 @@
       "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d55b/live/7e04e110-fb15-11f1-ba4c-1bc97b323afe.jpg",
       "published": "12/18/2026, 8:07:10 PM",
       "desc": "While England's performance on day one of the first Test against South Africa was typically Bazball, day two hinted at the Joe Root-Stephen Fleming era, says Stephan Shemilt."
-    },
-    {
-      "title": "Ravens to place Trey Hendrickson (elbow) on IR - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/50820296/ravens-place-trey-hendrickson-elbow-ir",
-      "image": "https://a.espncdn.com/photo/2026/1211/r1758752_1296x729_16-9.jpg",
-      "published": "12/18/2026, 8:03:00 PM",
-      "desc": "The Ravens are putting edge rusher Trey Hendrickson on IR with an elbow injury, ending a disappointing first season in Baltimore."
-    },
-    {
-      "title": "Sources -- Pacers' Haliburton (hamstring) to miss extended time - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50820283/sources-pacers-haliburton-hamstring-miss-extended",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1760994_1296x729_16-9.jpg",
-      "published": "12/18/2026, 7:59:57 PM",
-      "desc": "Pacers star Tyrese Haliburton will miss extended time due to an aggravated strain of his left hamstring, sources told ESPN's Shams Charania."
-    },
-    {
-      "title": "West Bromwich Albion vs Sheffield United: Championship stats & head-to-head",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/football/live/cm3vg4dzl163t",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/da76/live/7d034500-f8a3-11f1-bf9a-b5a2f62eb40e.jpg",
-      "published": "12/18/2026, 7:37:19 PM",
-      "desc": "Follow live text commentary, score updates and match stats from West Bromwich Albion v Sheffield United in the Championship."
-    },
-    {
-      "title": "Why A Big Ten Olympic Coach Supports The Protect College Sports Act",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/college-sports/indiana-coach-protect-college-sports-act",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/nfl-16x9-8-1.jpg?ve=1&tl=1",
-      "published": "12/18/2026, 7:32:32 PM",
-      "desc": "FOX Sports' Ben Portnoy caught up with legendary Indiana swim coach Ray Looze to talk about the Protect College Sports Act, the Olympic movement and more this week."
-    },
-    {
-      "title": "Prominent College Coaches Speak Out Against PCSA's International Roster Limit",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/mens-college-basketball/uconn-geno-auriemma-illinois-brad-underwood-arizona-florida",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/underwoodh1.jpg?ve=1&tl=1",
-      "published": "12/18/2026, 7:22:27 PM",
-      "desc": "International athletes have long found opportunities in U.S. college sports, but a new bill in Congress could change that, and coaches across various sports are not happy with it."
-    },
-    {
-      "title": "Ravens Coach Jesse Minter Makes Trey Hendrickson Injury News",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/nfl/trey-hendrickson-injury-news-ir-ravens-coach-jesse-minter",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/trey.jpg?ve=1&tl=1",
-      "published": "12/18/2026, 7:17:02 PM",
-      "desc": "Baltimore Ravens edge rusher Trey Hendrickson is going on injured reserve with an elbow issue."
-    },
-    {
-      "title": "NCAA files emergency request to keep Castellanos from playing - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761299_1296x729_16-9.jpg",
-      "published": "12/18/2026, 7:10:04 PM",
-      "desc": "The NCAA is asking a Texas appeals court for an emergency order to prevent Texas Tech quarterback Thomas Castellanos from playing in this weekend's College Football Playoff."
-    },
-    {
-      "title": "Could Netflix US World Cup deal change sports rights landscape?",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/850c/live/0ad2b970-fb00-11f1-ab45-c5c33df3b5a5.jpg",
-      "published": "12/18/2026, 6:52:12 PM",
-      "desc": "BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States."
-    },
-    {
-      "title": "Missouri Judge Grants Temporary Restraining Order For Tigers' Mark Mitchell",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/college-basketball/missouri-judge-mark-mitchell-temporary-restraining-order",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/mark2.jpg?ve=1&tl=1",
-      "published": "12/18/2026, 6:05:41 PM",
-      "desc": "Missouri forward Mark Mitchell has regained his eligibility just days after a Kentucky court dissolved a temporary injunction allowing him to play."
-    },
-    {
-      "title": "Trey Nyoni: Midfielder on his rise at Liverpool and why this is just the start",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/football/articles/cm70221j90ypo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/7adc/live/c7ff8190-fa29-11f1-89f2-4ff09550d950.jpg",
-      "published": "12/18/2026, 5:52:09 PM",
-      "desc": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola."
     }
   ],
   "tech": [
@@ -206,12 +206,36 @@
       "desc": "A tough 24 hours"
     },
     {
-      "title": "iOS 27.4 reveals new features coming to iPhone Duo, Siri AI, more - 9to5Mac",
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/18/ios-27-4-reveals-new-features-coming-to-iphone-duo-siri-ai-more/",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/ios-27-4-icon-dark-fi.jpg?quality=82&strip=all&resize=1200,628",
-      "published": "12/18/2026, 6:23:00 PM",
-      "desc": "iOS 27.4 is here in beta with a handful of new features, but leaker pdfu has uncovered several other changes coming per code findings."
+      "title": "The Crunchyroll Year End Sale Gives You Ad-Free Access to Hundreds of Animes Starting at $4/Month - IGN",
+      "source": "IGN",
+      "url": "https://www.ign.com/articles/crunchyroll-year-end-sale-2026",
+      "image": "https://assets-prd.ignimgs.com/2026/12/17/sololeveling-1797547014512.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "published": "12/18/2026, 6:36:37 PM",
+      "desc": "Just in time for the Winter 2027 simulcasts."
+    },
+    {
+      "title": "GTA 6′ s Unofficial PC Ports Already Have Mods Adding Home Ownership, Star Wars Vehicles, And More - Kotaku",
+      "source": "Kotaku",
+      "url": "https://kotaku.com/gta-6s-unofficial-pc-ports-already-have-mods-adding-home-ownership-star-wars-vehicles-and-more-2001010775",
+      "image": "https://kotaku.com/app/uploads/2026/12/GTa-6-modding.jpg",
+      "published": "12/18/2026, 6:30:03 PM",
+      "desc": "Keep in mind that all of these mods are built on top of a version of GTA 6 that was vibe-coded from a leaked Xbox build"
+    },
+    {
+      "title": "poncle announces four-player party game Vampire Party for PC, now available - Gematsu",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/poncle-announces-four-player-party-game-vampire-party-for-pc-now-available",
+      "image": "",
+      "published": "12/18/2026, 6:12:00 PM",
+      "desc": ""
+    },
+    {
+      "title": "Samsung brings HDR10+ GAMING to GeForce NOW in first half of 2027 - VideoCardz.com",
+      "source": "Videocardz.com",
+      "url": "https://videocardz.com/newz/samsung-brings-hdr10-gaming-to-geforce-now-in-first-half-of-2027",
+      "image": "https://cdn.videocardz.com/1/2026/12/SAMSUNG-HDR10-PLUS-GEFORCE-NOW.webp",
+      "published": "12/18/2026, 6:00:27 PM",
+      "desc": "Supported games will adjust HDR output to match the capabilities of compatible displays. Ambient light sensors will also help tune brightness and contrast."
     },
     {
       "title": "The Best Video Games of 2026 - Bloomberg",
@@ -222,36 +246,12 @@
       "desc": "From GTA VI to Big Walk, here are our favorite games of the year"
     },
     {
-      "title": "GTA 6 Online Year-End Bet Sits at 1% as 77% of Market Volume Lands in 24 Hours - shattered.io",
-      "source": "Shattered.io",
-      "url": "https://shattered.io/gta-6-online-market-1-percent-manifold-77-percent-volume-dec-18/",
-      "image": "https://shattered.io/static/og-image.png",
-      "published": "12/18/2026, 5:03:03 PM",
-      "desc": "A Manifold market on a GTA 6 Online launch by December 31 sits at just 1% as of December 18, 2026, after 77% of its lifetime volume traded in 24 hours."
-    },
-    {
-      "title": "10 New Things Your iPhone Can Do in iOS 27.3 - MacRumors",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/18/new-things-iphone-can-do-ios-27-3/",
-      "image": "https://images.macrumors.com/t/vzBvx3zm51NGtx2braW21BQtTZQ=/2500x/article-new/2026/12/Everything-New-Your-iPhone-Can-Do-on-iOS-27.3-Feature.jpg",
-      "published": "12/18/2026, 5:02:00 PM",
-      "desc": "Apple released iOS 27.3 on December 14, 2026, introducing a redesigned Health app, new ways to use Siri AI, and a Safari setting that aims to make..."
-    },
-    {
-      "title": "HomeView is a fantastic HomePod replacement, except for one thing - 9to5Mac",
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/18/homeview-is-a-fantastic-homepod-replacement-except-for-one-thing/",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/homeview-hand-touch.jpg?quality=82&strip=all&resize=1200,628",
-      "published": "12/18/2026, 4:35:00 PM",
-      "desc": "I've had three HomeViews for the last month, and overall I've found them excellent replacements for my HomePods—except in one key area."
-    },
-    {
-      "title": "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen - 9to5Google",
-      "source": "9to5google.com",
-      "url": "http://9to5google.com/2026/12/18/gemini-helium/",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Helium-cover2.jpg?quality=82&strip=all&resize=1200,628",
-      "published": "12/18/2026, 4:00:00 PM",
-      "desc": "After launching Hydrogen a little over a month ago, Google today announced Gemini Helium as its faster and more efficient replacement."
+      "title": "Epic Games Pulls Palworld From Its Store and Cancels Fortnite Collab Because 'We Messed Something Up' - IGN",
+      "source": "IGN",
+      "url": "https://www.ign.com/articles/epic-games-pulls-palworld-from-its-store-and-cancels-fortnite-collab-because-we-messed-something-up",
+      "image": "https://assets-prd.ignimgs.com/2023/06/08/palwordreleasedateannouncementtrailer-ign-blogroll-1686257398374.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "published": "12/18/2026, 5:57:38 PM",
+      "desc": "Epic Games has pulled Palworld from its store and canceled a Fortnite collaboration after it \"messed something up.\""
     }
   ],
   "education": [
@@ -404,21 +404,21 @@
     },
     {
       "rank": 10,
-      "title": "Feliz Navidad",
-      "artist": "José Feliciano",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/74/25/f8/7425f8f8-342b-9ea8-f351-fa04be92989a/828768491126.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/16/ce/a316ce0c-f4f7-c9f6-8624-c3f22c070f86/mzaf_5948854912126594269.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/feliz-navidad/190859546?i=190859558&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Jos%C3%A9%20Feliciano%20Feliz%20Navidad"
-    },
-    {
-      "rank": 11,
       "title": "All I Want for Christmas Is You",
       "artist": "Mariah Carey",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/300x300bb.jpg",
       "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/93/49/df93491d-65a6-bb2d-eb03-9ad3b3d62438/mzaf_10792594730801509593.plus.aac.p.m4a",
       "appleUrl": "https://music.apple.com/gb/album/all-i-want-for-christmas-is-you/585972750?i=585972803&uo=4",
       "searchUrl": "https://www.youtube.com/results?search_query=Mariah%20Carey%20All%20I%20Want%20for%20Christmas%20Is%20You"
+    },
+    {
+      "rank": 11,
+      "title": "Feliz Navidad",
+      "artist": "José Feliciano",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/74/25/f8/7425f8f8-342b-9ea8-f351-fa04be92989a/828768491126.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/16/ce/a316ce0c-f4f7-c9f6-8624-c3f22c070f86/mzaf_5948854912126594269.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/feliz-navidad/190859546?i=190859558&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Jos%C3%A9%20Feliciano%20Feliz%20Navidad"
     },
     {
       "rank": 12,
@@ -431,15 +431,6 @@
     },
     {
       "rank": 13,
-      "title": "School (KAYTRANADA Remix)",
-      "artist": "Madonna & KAYTRANADA",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7d/c6/e3/7dc6e33b-dcef-e36b-6665-553a03a52dc6/054391204561.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/23/7c/a8237c22-3502-c39c-8330-06b2e3621828/mzaf_1038743969667283032.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/school-kaytranada-remix/6846162900?i=6846162921&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Madonna%20%26%20KAYTRANADA%20School%20(KAYTRANADA%20Remix)"
-    },
-    {
-      "rank": 14,
       "title": "Fairytale of New York (feat. Kirsty MacColl)",
       "artist": "The Pogues",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/8d/a1/148da1d9-e819-325e-f3ff-598e8c6448ac/s06.hbzohdue.jpg/300x300bb.jpg",
@@ -448,13 +439,22 @@
       "searchUrl": "https://www.youtube.com/results?search_query=The%20Pogues%20Fairytale%20of%20New%20York%20(feat.%20Kirsty%20MacColl)"
     },
     {
+      "rank": 14,
+      "title": "Last Christmas (Single Version)",
+      "artist": "Wham!",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/59/f2/0a59f205-382d-f0a0-32ac-e7a61ad840d0/mzaf_7929677222644259686.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/last-christmas-single-version/202117886?i=202117984&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Wham!%20Last%20Christmas%20(Single%20Version)"
+    },
+    {
       "rank": 15,
-      "title": "Winter",
-      "artist": "Shed Seven",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cc/d9/58/ccd95868-a7f7-127a-b340-2e106c456884/129940.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0e/5f/a3/0e5fa33a-6b2a-da10-54f9-490ddec2c682/mzaf_8472613702846526816.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/winter/6812900436?i=6812900444&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Shed%20Seven%20Winter"
+      "title": "The Sun Will Never Settle",
+      "artist": "Kingfishr",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/71/a7/0b71a77c-c647-8c58-ed0a-21beadc44a4d/075679579034.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/fe/d0/5efed024-dde2-d546-3296-2fbc6805de80/mzaf_1822292230437382423.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/the-sun-will-never-settle/6768830561?i=6768830564&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Kingfishr%20The%20Sun%20Will%20Never%20Settle"
     }
   ],
   "movies": [
@@ -478,24 +478,6 @@
     },
     {
       "rank": 3,
-      "title": "Ray Gunn",
-      "year": "2026",
-      "cert": "PG",
-      "poster": "https://image.tmdb.org/t/p/w342/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-      "url": "https://www.themoviedb.org/movie/940009"
-    },
-    {
-      "rank": 4,
-      "title": "Spider-Man: Brand New Day",
-      "year": "2026",
-      "cert": "12A",
-      "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-      "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
-      "url": "https://www.themoviedb.org/movie/969681"
-    },
-    {
-      "rank": 5,
       "title": "I Play Rocky",
       "year": "2026",
       "cert": "12A",
@@ -504,7 +486,7 @@
       "url": "https://www.themoviedb.org/movie/1286656"
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "Bad Day",
       "year": "2026",
       "cert": "12",
@@ -513,7 +495,34 @@
       "url": "https://www.themoviedb.org/movie/1515392"
     },
     {
+      "rank": 5,
+      "title": "Ray Gunn",
+      "year": "2026",
+      "cert": "PG",
+      "poster": "https://image.tmdb.org/t/p/w342/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+      "url": "https://www.themoviedb.org/movie/940009"
+    },
+    {
+      "rank": 6,
+      "title": "Spider-Man: Brand New Day",
+      "year": "2026",
+      "cert": "12A",
+      "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+      "url": "https://www.themoviedb.org/movie/969681"
+    },
+    {
       "rank": 7,
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "year": "2026",
+      "cert": "12A",
+      "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "url": "https://www.themoviedb.org/movie/1300968"
+    },
+    {
+      "rank": 8,
       "title": "Wildwood",
       "year": "2026",
       "cert": "12A",
@@ -522,22 +531,13 @@
       "url": "https://www.themoviedb.org/movie/791523"
     },
     {
-      "rank": 8,
-      "title": "Ramayana: Rise of a Legend",
-      "year": "2026",
-      "cert": "12A",
-      "poster": "https://image.tmdb.org/t/p/w342/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
-      "overview": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
-      "url": "https://www.themoviedb.org/movie/656908"
-    },
-    {
       "rank": 9,
-      "title": "The Hunger Games: Sunrise on the Reaping",
+      "title": "The Cat in the Hat",
       "year": "2026",
-      "cert": "12A",
-      "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-      "url": "https://www.themoviedb.org/movie/1300968"
+      "cert": "PG",
+      "poster": "https://image.tmdb.org/t/p/w342/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
+      "url": "https://www.themoviedb.org/movie/1117898"
     }
   ],
   "tv": [
@@ -552,21 +552,30 @@
     },
     {
       "rank": 2,
-      "title": "The Simpsons",
-      "year": "1989",
-      "cert": "12",
-      "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
-      "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
-      "url": "https://www.themoviedb.org/tv/456"
-    },
-    {
-      "rank": 3,
       "title": "VisionQuest",
       "year": "2026",
       "cert": "12",
       "poster": "https://image.tmdb.org/t/p/w342/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
       "overview": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
       "url": "https://www.themoviedb.org/tv/213375"
+    },
+    {
+      "rank": 3,
+      "title": "Ranma1/2",
+      "year": "2024",
+      "cert": "12",
+      "poster": "https://image.tmdb.org/t/p/w342/cDThx8yRYbdPOSgHbjihS4q7GYc.jpg",
+      "overview": "Akane Tendo meets her new fiancé, Ranma Saotome, a martial arts prodigy with a twist: he magically transforms into a girl upon touching cold water.",
+      "url": "https://www.themoviedb.org/tv/259140"
+    },
+    {
+      "rank": 4,
+      "title": "The Simpsons",
+      "year": "1989",
+      "cert": "12",
+      "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
+      "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
+      "url": "https://www.themoviedb.org/tv/456"
     }
   ]
 }
