@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-20T05:56:18.829Z",
+  "updated": "2026-12-20T11:45:03.914Z",
   "news": [
+    {
+      "title": "Dune: Part Three premiere in China cancelled",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
+      "published": "12/19/2026, 8:04:25 AM",
+      "desc": "Cinemas in several Chinese cities have also pulled advance screenings."
+    },
     {
       "title": "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
       "source": "BBC News",
@@ -8,6 +16,14 @@
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/018d/live/a172abe0-fb48-11f1-857b-116d6e26972c.jpg",
       "published": "12/19/2026, 4:28:08 AM",
       "desc": "The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him."
+    },
+    {
+      "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a5dc/live/8234cd50-fb50-11f1-a65a-110f865d5ef2.jpg",
+      "published": "12/19/2026, 3:32:23 AM",
+      "desc": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case."
     },
     {
       "title": "Cambridge chancellor denies misconduct towards students after university investigation",
@@ -18,177 +34,24 @@
       "desc": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies."
     },
     {
-      "title": "Newspaper headlines:",
+      "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy9y7edjlvo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b14e/live/e8a8c460-fb3c-11f1-83aa-1be806eb3ef7.jpg",
-      "published": "12/19/2026, 1:28:59 AM",
-      "desc": "The government's House of Lords plan and the Royals feature prominently in Saturday's papers."
-    },
-    {
-      "title": "Grooming gangs made victims 'dig their own graves', inquiry told",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crgj3j26q4x4o",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/8fcc/live/32b3aaf0-fb35-11f1-876a-434c2f79affa.jpg",
-      "published": "12/18/2026, 10:46:45 PM",
-      "desc": "Jayne Senior, who helped expose child sexual exploitation in Rotherham, gives evidence to a national inquiry."
-    },
-    {
-      "title": "Luigi Mangione sentenced to 35 years in prison for killing CEO Brian Thompson",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
-      "published": "12/18/2026, 10:41:40 PM",
-      "desc": "The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing."
+      "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/848a/live/a4a402f0-f1b6-11f1-b2d7-bbd195328efc.jpg",
+      "published": "12/19/2026, 1:58:10 AM",
+      "desc": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots."
     }
   ],
-  "sports": [
-    {
-      "title": "Whitecaps Make Statement With Historic Win: 3 Takeaways From MLS Cup Final",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/soccer/whitecaps-make-statement-historic-win-3-takeaways-from-mls-cup-final",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/whitecaps-16x9-fr.jpg?ve=1&tl=1",
-      "published": "12/19/2026, 5:25:53 AM",
-      "desc": "The Vancouver Whitecaps captured the ultimate prize for the first time on Friday, beating the New England Revolution, 1-0 in the 31st MLS Cup final."
-    },
-    {
-      "title": "BYU trolls Curt Cignetti after beating Indiana in CFP - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/story/_/id/50824255/byu-cougars-troll-curt-cignetti",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1761859_1296x729_16-9.jpg",
-      "published": "12/19/2026, 4:59:00 AM",
-      "desc": "The Cougars' social media team turned one of Cignetti's most iconic quotes against him after a huge College Football Playoff victory."
-    },
-    {
-      "title": "BYU muzzles Indiana, secures berth in CFP quarterfinals - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/story/_/id/50824248/byu-muzzles-indiana-secures-berth-cfp-quarterfinals",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1761853_1296x729_16-9.jpg",
-      "published": "12/19/2026, 4:32:28 AM",
-      "desc": "BYU scored four touchdowns in the first half, then played keep-away in the second half, and the Cougars outlasted Indiana 31-21 on Friday night in the opening game of the College Football Playoff, ending the Hoosiers' tenure as national champions."
-    },
-    {
-      "title": "Vancouver Whitecaps beat New England to win 1st MLS Cup title - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/soccer/story/_/id/50823158/mls-cup-2026-vancouver-whitecaps-new-england-revolution",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1761851_1296x729_16-9.jpg",
-      "published": "12/19/2026, 4:24:00 AM",
-      "desc": "The Vancouver Whitecaps won their first MLS Cup title after defeating the New England Revolution 1-0 in Friday night's final."
-    },
-    {
-      "title": "Sources - Wake Forest to hire Fresno State's Matt Entz as coach - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/story/_/id/50823484/wake-forest-hire-fresno-state-matt-entz-next-coach",
-      "image": "https://a.espncdn.com/photo/2023/1210/r1264801_1296x729_16-9.jpg",
-      "published": "12/19/2026, 3:24:28 AM",
-      "desc": "Matt Entz, who won two FCS titles at North Dakota State and led Fresno State to back-to-back bowl wins, is set to become Wake Forest's next head coach, sources told ESPN."
-    },
-    {
-      "title": "MLB, in memo, says Pride Night uniforms no longer allowed - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/mlb/story/_/id/50823253/mlb-no-longer-allow-pride-night-uniforms-cites-needless-counterproductive-controversy",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1761835_1296x729_16-9.jpg",
-      "published": "12/19/2026, 2:51:35 AM",
-      "desc": "Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Dodgers and Giants had been able to do since 2023."
-    },
-    {
-      "title": "Why Alexi Lalas Feels 'A Little Nonplussed' Over USA's Roberto Martínez Hiring",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/soccer/roberto-martinez-usmnt-coach-hire-alexi-lalas",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/alexiroberto3.jpg?ve=1&tl=1",
-      "published": "12/19/2026, 2:30:21 AM",
-      "desc": "Roberto Martínez, like Mauricio Pochettino, will be judged by his performance at the 2030 World Cup."
-    },
-    {
-      "title": "Thunder's Ajay Mitchell carried off court with apparent leg injury - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50822800/thunder-ajay-mitchell-carried-court-apparent-leg-injury",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1761820_1296x729_16-9.jpg",
-      "published": "12/19/2026, 2:03:34 AM",
-      "desc": "Already thin entering Friday's game against Charlotte, the Thunder lost guard Ajay Mitchell to an apparent left leg injury late in the second quarter."
-    },
-    {
-      "title": "Skyy Clark, eligibility restored, scores 22 in LSU win - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50822066/lsu-tigers-basketball-skyy-clark-cleared-play-judge-grants-temporary-injunction",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1761870_1296x729_16-9.jpg",
-      "published": "12/19/2026, 12:56:20 AM",
-      "desc": "LSU guard Skyy Clark was cleared to play Friday night against High Point after receiving a temporary injunction from a Louisiana judge days after an appeals court ruling declared him ineligible."
-    },
-    {
-      "title": "Right Man, Right Time. Roberto Martínez Is USA's Best Choice For Manager.",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/soccer/roberto-martinez-right-man-right-time-u-s-soccer",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/martinez-mug-16x9-1.png?ve=1&tl=1",
-      "published": "12/19/2026, 12:23:09 AM",
-      "desc": "Pep Guardiola wasn't going to take the job right now. So realistically, what did you expect?"
-    },
-    {
-      "title": "Ferrari fire head of track engineering Matteo Togninalli",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/afa4/live/2fac7620-facc-11f1-8681-e74b0f3b9c42.jpg",
-      "published": "12/19/2026, 12:07:07 AM",
-      "desc": "Ferrari fire Matteo Togninalli from his position as head of track engineering."
-    },
-    {
-      "title": "Keelon Russell, Alabama beat Cincinnati in Gasparilla Bowl - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/story/_/id/50821728/keelon-russell-alabama-beat-cincinnati-gasparilla-bowl",
-      "image": "https://a.espncdn.com/photo/2026/1218/r1761754_1296x729_16-9.jpg",
-      "published": "12/18/2026, 11:56:54 PM",
-      "desc": "Keelon Russell passed for 263 yards and four touchdowns, Trae'shawn Brown ran for 112 yards and No. 13 Alabama beat Cincinnati 37-27 in the Gasparilla Bowl."
-    },
-    {
-      "title": "College Football Playoff First Round Top Moments, Results: BYU-Indiana",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/live-blog/college-football/college-football-playoff-first-round-top-moments-results-byu-indiana",
-      "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/16x9-7.jpg",
-      "published": "12/18/2026, 11:54:38 PM",
-      "desc": "Follow along for highlights and results from the first round of the College Football Playoff."
-    },
-    {
-      "title": "The Prem: Newcastle 17-77 Bath: Finn Russell scores 32 points in demolition job",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/0689/live/d96bd630-fb29-11f1-8cff-032d5705a4e0.jpg",
-      "published": "12/18/2026, 10:52:08 PM",
-      "desc": "Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls."
-    },
-    {
-      "title": "World Darts Championship results: Michael van Gerwen progresses and Henry Coates beats Peter Wright",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/9e4c/live/ecbfaa00-fb2d-11f1-83aa-1be806eb3ef7.jpg",
-      "published": "12/18/2026, 10:37:22 PM",
-      "desc": "Three-time winner Michael van Gerwen progresses at the PDC World Championship after 20-year-old Henry Coates knocks out two-time champion Peter Wright."
-    },
-    {
-      "title": "Bayern Munich 2-0 Werder Bremen: Luis Diaz among goalscorers as Bayern end 2026 with victory",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/football/live/c6vg2y8v72vyt",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3f3f/live/91867770-fb20-11f1-bded-df1e127ae3b6.jpg",
-      "published": "12/18/2026, 10:37:21 PM",
-      "desc": "Bayern Munich move one point behind Bundesliga leaders Borussia Dortmund after ending 2026 with a home victory over Werder Bremen."
-    },
-    {
-      "title": "Football gossip: Chiesa, Gabriel, Fernandes, Ait-Nouri, Stones",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/a956/live/3b9f8320-fb24-11f1-b476-73bd23d0bc34.png",
-      "published": "12/18/2026, 9:22:14 PM",
-      "desc": "Federico Chiesa wants Serie A return, Real Madrid hope to complete JJ Gabriel signing, and Bruno Fernandes is wanted by European trio."
-    },
-    {
-      "title": "Frosinone vs Lazio: Italian Serie A stats & head-to-head",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/football/live/ckx28z35nzg3t",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5e08/live/008791f0-4235-11f0-835b-310c7b938e84.jpg",
-      "published": "12/18/2026, 8:07:23 PM",
-      "desc": "Follow live text commentary, score updates and match stats from Frosinone vs Lazio in the Italian Serie A"
-    }
-  ],
+  "sports": [],
   "tech": [
+    {
+      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI - CNBC",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108556547-1795190092364-gettyimages-2305402107-GTA_VI_RELEASE.jpeg?v=1795190131&w=1920&h=1080",
+      "published": "12/19/2026, 9:46:52 AM",
+      "desc": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform."
+    },
     {
       "title": "Type: Null and Silvally arrive in Pokémon GO during Pokémon GO Tour: Alola! - Pokémon GO",
       "source": "Pokemongo.com",
@@ -198,12 +61,12 @@
       "desc": ""
     },
     {
-      "title": "ChatGPT’s Skydive voice control is now on Windows - The Verge",
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems - The Verge",
       "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
-      "published": "12/18/2026, 11:04:08 PM",
-      "desc": "OpenAI’s Skydive voice control mode for computers is out on Windows after initially launching on macOS. Some ChatGPT plans are also getting access to Skydive for a limited time."
+      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/asus-googlebook-android-17.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200",
+      "published": "12/18/2026, 11:47:42 PM",
+      "desc": "Apps Lab fixes a couple of the biggest issues with the Googlebooks, including allowing you to run the full desktop version of Chrome."
     },
     {
       "title": "GTA 6′ s Rubber-Banding Problem Has Ruined Racing For Me - Kotaku",
@@ -214,14 +77,6 @@
       "desc": "Rockstar auto-know better, but GTA 6’s races suck"
     },
     {
-      "title": "iPhone Air 2, 18 and 18e dummy units detail their design changes - GSMArena.com news - GSMArena.com",
-      "source": "GSMArena.com",
-      "url": "https://www.gsmarena.com/iphone_air_2_18_and_18e_dummy_units_detail_their_design_changes-news-75984.php",
-      "image": "https://fdn.gsmarena.com/imgroot/news/26/12/iphone-air-2-18-18e-case-molds/-952x498w6/gsmarena_000.jpg",
-      "published": "12/18/2026, 10:51:02 PM",
-      "desc": "This is what the next crop of iPhone will look like. Apple is expected to kick off 2027 with three new iPhone models. We’re expecting the iPhone Air 2..."
-    },
-    {
       "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension - TechCrunch",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
@@ -230,20 +85,20 @@
       "desc": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
     },
     {
+      "title": "OpenAI’s Latest Model Sees the World Around You, Screams - Gizmodo",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/openais-latest-model-sees-the-world-around-you-screams-2000854420",
+      "image": "https://gizmodo.com/app/uploads/2026/12/DigitalScream2-1200x675.jpg",
+      "published": "12/18/2026, 10:10:54 PM",
+      "desc": "The company is still trying to figure out the reason behind the “statistically significant” uptick in “violative gore responses.”"
+    },
+    {
       "title": "BMW drops another gas car as its Neue Klasse EVs roll out - Electrek",
       "source": "Electrek",
       "url": "http://electrek.co/2026/12/18/bmw-drops-another-gas-car-neue-klasse-evs-roll-out/",
       "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/BMW-230i-discontinued.jpeg?quality=82&strip=all&resize=1200,628",
       "published": "12/18/2026, 9:41:00 PM",
       "desc": "BMW is making more changes to its lineup as it prepares for a new generation of vehicles, with another gas-powered..."
-    },
-    {
-      "title": "Gather your crew for Wishiwashi’s debut during the Gone Fishing event! - Pokémon GO",
-      "source": "Pokemongo.com",
-      "url": "https://pokemongo.com/news/gone-fishing-2027",
-      "image": "https://lh3.googleusercontent.com/NWr8Iy0Oru3Vh0DSN--snAKL3_rCS5OV15g81-kQk-W2OJeFroCvyXLW78-HHgcmSVj0wavnVqtofEw-6rQoxfyPjY43IZLg32m6g8_1PA",
-      "published": "12/18/2026, 9:13:48 PM",
-      "desc": ""
     }
   ],
   "education": [
@@ -387,12 +242,12 @@
     },
     {
       "rank": 9,
-      "title": "School (KAYTRANADA Remix)",
-      "artist": "Madonna & KAYTRANADA",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7d/c6/e3/7dc6e33b-dcef-e36b-6665-553a03a52dc6/054391204561.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/23/7c/a8237c22-3502-c39c-8330-06b2e3621828/mzaf_1038743969667283032.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/school-kaytranada-remix/6846162900?i=6846162921&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Madonna%20%26%20KAYTRANADA%20School%20(KAYTRANADA%20Remix)"
+      "title": "The Sun Will Never Settle",
+      "artist": "Kingfishr",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/71/a7/0b71a77c-c647-8c58-ed0a-21beadc44a4d/075679579034.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/fe/d0/5efed024-dde2-d546-3296-2fbc6805de80/mzaf_1822292230437382423.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/the-sun-will-never-settle/6768830561?i=6768830564&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Kingfishr%20The%20Sun%20Will%20Never%20Settle"
     },
     {
       "rank": 10,
@@ -405,24 +260,15 @@
     },
     {
       "rank": 11,
-      "title": "Rat In Mi Kitchen",
-      "artist": "UB40",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f1/f7/36/f1f736f8-46c6-dd3a-dff7-f87c7a0244e8/00077778644651.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/6d/f6/0c6df6b2-edb5-7bd4-91d1-ca70b0f73a56/mzaf_12410487279685891630.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/rat-in-mi-kitchen/724165265?i=724165968&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=UB40%20Rat%20In%20Mi%20Kitchen"
+      "title": "School (KAYTRANADA Remix)",
+      "artist": "Madonna & KAYTRANADA",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7d/c6/e3/7dc6e33b-dcef-e36b-6665-553a03a52dc6/054391204561.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/23/7c/a8237c22-3502-c39c-8330-06b2e3621828/mzaf_1038743969667283032.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/school-kaytranada-remix/6846162900?i=6846162921&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Madonna%20%26%20KAYTRANADA%20School%20(KAYTRANADA%20Remix)"
     },
     {
       "rank": 12,
-      "title": "The Sun Will Never Settle",
-      "artist": "Kingfishr",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/71/a7/0b71a77c-c647-8c58-ed0a-21beadc44a4d/075679579034.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/fe/d0/5efed024-dde2-d546-3296-2fbc6805de80/mzaf_1822292230437382423.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/the-sun-will-never-settle/6768830561?i=6768830564&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Kingfishr%20The%20Sun%20Will%20Never%20Settle"
-    },
-    {
-      "rank": 13,
       "title": "XMAS (Choir Version)",
       "artist": "Kylie Minogue",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b1/d5/dd/b1d5dd98-6646-3e59-6f93-9af3ff97035e/1200220635641.jpg/300x300bb.jpg",
@@ -431,22 +277,31 @@
       "searchUrl": "https://www.youtube.com/results?search_query=Kylie%20Minogue%20XMAS%20(Choir%20Version)"
     },
     {
+      "rank": 13,
+      "title": "Rise Slow",
+      "artist": "Kimo Sounds",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/27/8a/23278a46-aa21-30f3-9e68-213772c53ea7/825181567094.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/8e/48/578e4876-2078-c1fd-d059-545e35825e95/mzaf_12624640908717768465.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/rise-slow/6789752111?i=6789752112&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Kimo%20Sounds%20Rise%20Slow"
+    },
+    {
       "rank": 14,
-      "title": "All I Want for Christmas Is You",
-      "artist": "Mariah Carey",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/93/49/df93491d-65a6-bb2d-eb03-9ad3b3d62438/mzaf_10792594730801509593.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/all-i-want-for-christmas-is-you/585972750?i=585972803&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Mariah%20Carey%20All%20I%20Want%20for%20Christmas%20Is%20You"
+      "title": "Rat In Mi Kitchen",
+      "artist": "UB40",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f1/f7/36/f1f736f8-46c6-dd3a-dff7-f87c7a0244e8/00077778644651.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/6d/f6/0c6df6b2-edb5-7bd4-91d1-ca70b0f73a56/mzaf_12410487279685891630.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/rat-in-mi-kitchen/724165265?i=724165968&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=UB40%20Rat%20In%20Mi%20Kitchen"
     },
     {
       "rank": 15,
-      "title": "Feliz Navidad",
-      "artist": "José Feliciano",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/74/25/f8/7425f8f8-342b-9ea8-f351-fa04be92989a/828768491126.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/16/ce/a316ce0c-f4f7-c9f6-8624-c3f22c070f86/mzaf_5948854912126594269.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/feliz-navidad/190859546?i=190859558&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Jos%C3%A9%20Feliciano%20Feliz%20Navidad"
+      "title": "Last Christmas (Single Version)",
+      "artist": "Wham!",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/59/f2/0a59f205-382d-f0a0-32ac-e7a61ad840d0/mzaf_7929677222644259686.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/last-christmas-single-version/202117886?i=202117984&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Wham!%20Last%20Christmas%20(Single%20Version)"
     }
   ],
   "movies": [
@@ -497,6 +352,15 @@
     },
     {
       "rank": 6,
+      "title": "The Cat in the Hat",
+      "year": "2026",
+      "cert": "PG",
+      "poster": "https://image.tmdb.org/t/p/w342/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
+      "url": "https://www.themoviedb.org/movie/1117898"
+    },
+    {
+      "rank": 7,
       "title": "Bad Day",
       "year": "2026",
       "cert": "12",
@@ -505,7 +369,7 @@
       "url": "https://www.themoviedb.org/movie/1515392"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "Ramayana: Rise of a Legend",
       "year": "2026",
       "cert": "12A",
@@ -514,7 +378,7 @@
       "url": "https://www.themoviedb.org/movie/656908"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "Wildwood",
       "year": "2026",
       "cert": "12A",
@@ -523,13 +387,22 @@
       "url": "https://www.themoviedb.org/movie/791523"
     },
     {
-      "rank": 9,
-      "title": "The Cat in the Hat",
+      "rank": 10,
+      "title": "Ebenezer",
       "year": "2026",
-      "cert": "PG",
-      "poster": "https://image.tmdb.org/t/p/w342/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
-      "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
-      "url": "https://www.themoviedb.org/movie/1117898"
+      "cert": "12A",
+      "poster": "https://image.tmdb.org/t/p/w342/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+      "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
+      "url": "https://www.themoviedb.org/movie/1567605"
+    },
+    {
+      "rank": 11,
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "year": "2026",
+      "cert": "12A",
+      "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "url": "https://www.themoviedb.org/movie/1300968"
     }
   ],
   "tv": [
@@ -553,15 +426,6 @@
     },
     {
       "rank": 3,
-      "title": "The Simpsons",
-      "year": "1989",
-      "cert": "12",
-      "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
-      "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
-      "url": "https://www.themoviedb.org/tv/456"
-    },
-    {
-      "rank": 4,
       "title": "VisionQuest",
       "year": "2026",
       "cert": "12",
