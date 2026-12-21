@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T16:41:18.065Z",
+  "updated": "2026-12-21T23:28:38.204Z",
   "news": [
     {
       "title": "Ukraine war: latest strikes on Kerch Bridge 'completely halt' rail traffic, officials say",
@@ -10,12 +10,12 @@
       "desc": "Services across the bridge have been suspended as officials inspect the structure for damage."
     },
     {
-      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "title": "UK weather: Met Office ice warning as snow forecast for Christmas week",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
-      "published": "12/20/2026, 2:24:05 PM",
-      "desc": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades."
+      "url": "https://www.bbc.co.uk/weather/articles/c60rrwgerpzno",
+      "image": "https://ichef.bbci.co.uk/ace/branded_weather/1200/cpsprodpb/da13/live/bab6b680-fc6c-11f1-833b-81c7d06cc3f7.jpg",
+      "published": "12/20/2026, 1:34:53 PM",
+      "desc": "Wintry conditions to start the new week in the festive run-up  but milder air is on its way for Christmas itself"
     },
     {
       "title": "William dragging tree with family among festive images as Christmas card released",
@@ -26,232 +26,224 @@
       "desc": "The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays."
     },
     {
-      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "title": "Briefings against King over Lords plan must stop, says No 10",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f7a9/live/c1b48f10-fc13-11f1-b5bf-2ffb2826065f.jpg",
-      "published": "12/20/2026, 3:10:30 AM",
-      "desc": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025."
-    },
-    {
-      "title": "Seehaus prison: This family share their home with young offenders",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5a72/live/442608a0-faf9-11f1-857b-116d6e26972c.png",
-      "published": "12/20/2026, 12:49:44 AM",
-      "desc": "Can some young men be stopped from reoffending if they experience family life rather than prison life?"
+      "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9cc8/live/56e765f0-fbf9-11f1-bd0a-d3140ebbd999.jpg",
+      "published": "12/19/2026, 11:21:26 PM",
+      "desc": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch."
     }
   ],
   "sports": [
     {
-      "title": "Manchester United 0-1 Tottenham Hotspur: Spurs boost European hopes",
+      "title": "Everton: Toffees extend winless run after defeat by Nottingham Forest",
       "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/football/live/cxr5gyzdlz4vt",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8c92/live/cbb69720-fc8f-11f1-b462-6bbda1ac84cb.jpg",
-      "published": "12/20/2026, 4:37:23 PM",
-      "desc": "Tottenham beat Manchester United to boost their hopes of finishing in the Women's Super League top three."
+      "url": "http://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/00b1/live/920a2510-fc8e-11f1-9ed3-398e6ca8259e.jpg",
+      "published": "12/20/2026, 11:07:10 PM",
+      "desc": "David Moyes questions desire of Everton as they slip to defeat at Nottingham Forest to extend their winless run."
     },
     {
-      "title": "World Darts Championship results: Scratch golfer Jack Drayton through to third round",
+      "title": "Source - Pickens benched for 1st series for disciplinary reasons - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50841379/pickens-benched-1st-series-disciplinary-reasons",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756690_1296x729_16-9.jpg",
+      "published": "12/20/2026, 10:04:54 PM",
+      "desc": "Cowboys wide receiver George Pickens was disciplined for off-field issues as he was kept off the field for the first series Sunday against the Rams."
+    },
+    {
+      "title": "Source-Joel Embiid (ankle) to be reevaluated in 1 week - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50841347/source-joel-embiid-ankle-reevaluated-one-week",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1755722_1296x729_16-9.jpg",
+      "published": "12/20/2026, 10:01:32 PM",
+      "desc": "76ers center Joel Embiid is out for Monday's game against the Charlotte Hornets with a left ankle sprain/bone bruise and will be reevaluated in one week."
+    },
+    {
+      "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/4044/live/a25796e0-fcb7-11f1-95bb-413e7878ef9a.jpg",
+      "published": "12/20/2026, 9:52:09 PM",
+      "desc": "Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement."
+    },
+    {
+      "title": "Bears expected to bring back C.J. Gardner-Johnson - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50841140/bears-expected-bring-back-cj-gardner-johnson",
+      "image": "https://a.espncdn.com/photo/2026/0312/r1627538_1296x729_16-9.jpg",
+      "published": "12/20/2026, 9:44:31 PM",
+      "desc": "The injury-plagued Bears are expected to bring back veteran defensive back C.J. Gardner-Johnson, coach Ben Johnson said Sunday."
+    },
+    {
+      "title": "World Darts Championship results: Beau Greaves produces incredible comeback to reach third round",
       "source": "BBC Sport",
       "url": "http://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/12ef/live/c56ebb00-fc8e-11f1-9ed3-398e6ca8259e.jpg",
-      "published": "12/20/2026, 4:37:09 PM",
-      "desc": "Jack Drayton's decision to pursue a career in darts over golf continues to be vindicated with a stunning win over Jeffrey de Graaf to reach the third round of the PDC World Championship."
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/6832/live/4bbd5820-fcbb-11f1-95bb-413e7878ef9a.jpg",
+      "published": "12/20/2026, 9:37:11 PM",
+      "desc": "Beau Greaves produces an incredible comeback to become the second female player to reach the third round at the PDC World Championship, beating Germany's Gabriel Clemens."
     },
     {
-      "title": "Nottingham Forest 2-1 Everton: Oliver Glasner's side hang on for thoroughly-deserved win",
+      "title": "Man Utd news: Club hit rock bottom but Mauricio Pochettino sure 'disaster' only temporary",
       "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/football/live/cmkg5k9r31grt",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/068d/live/e2949cc0-fc8b-11f1-9ed3-398e6ca8259e.jpg",
-      "published": "12/20/2026, 4:22:19 PM",
-      "desc": "Nottingham Forest comprehensively outplay Everton but have to hang on to claim a deserved victory and move five points clear of the Premier League relegation zone."
+      "url": "http://www.bbc.co.uk/sport/football/articles/cj200r4ev26po",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/b1ec/live/5e982930-fcb0-11f1-857b-116d6e26972c.jpg",
+      "published": "12/20/2026, 9:37:09 PM",
+      "desc": "Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936."
     },
     {
-      "title": "Sunderland vs Crystal Palace: Premier League preview, team news, stats & head-to-head",
+      "title": "Deportivo vs Real Madrid: Jose Mourinho's side aim to close gap to La Liga leaders Barcelona",
       "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/football/live/cqe85lng2znxt",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/bc98/live/0dc13bd0-fc8a-11f1-9ed3-398e6ca8259e.jpg",
-      "published": "12/20/2026, 4:07:23 PM",
-      "desc": "Follow live text commentary, score updates and match stats from Sunderland vs Crystal Palace in the Premier League"
+      "url": "http://www.bbc.co.uk/sport/football/live/crx2035y84l2t",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/59ac/live/df122590-fcb3-11f1-83aa-1be806eb3ef7.jpg",
+      "published": "12/20/2026, 9:07:18 PM",
+      "desc": "Follow live text commentary as Deportivo host Jose Mourinho's Real Madrid in La Liga."
     },
     {
-      "title": "Brighton & Hove Albion vs Ipswich Town: Premier League preview, team news, stats & head-to-head",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/football/live/c6m2ld1481k7t",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7c1e/live/e10afa10-fc8c-11f1-b462-6bbda1ac84cb.jpg",
-      "published": "12/20/2026, 4:07:19 PM",
-      "desc": "Follow live text commentary, score updates and match stats from Brighton & Hove Albion vs Ipswich Town in the Premier League"
-    },
-    {
-      "title": "How To Bet Today's Best Games: Browns-Giants, Lions-Vikings, More — Dec. 20",
+      "title": "Jay Glazer Reveals Which Coordinators Will Be Top Head Coach Candidates",
       "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/nfl/how-bet-todays-best-games-browns-giants-lions-vikings-more-dec-20",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2025/11/1294/728/goff1.jpg?ve=1&tl=1",
-      "published": "12/20/2026, 3:45:24 PM",
-      "desc": "Check out how to bet a massive day in the NFL and women's college hoops."
+      "url": "https://www.foxsports.com/stories/nfl/jay-glazer-which-coordinators-top-head-coaching-candidates",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/glayyyyzer.jpg?ve=1&tl=1",
+      "published": "12/20/2026, 8:14:56 PM",
+      "desc": "Which coordinators are best-positioned to be NFL head coaches next season? FOX Insider Jay Glazer broke it all down on \"FOX NFL Kickoff.\""
     },
     {
-      "title": "Arsenal vs Manchester United: Premier League preview, team news, stats & head-to-head",
+      "title": "Titans star rookie WR Carnell Tate leaves with ankle injury - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50839573/titans-star-rookie-wr-carnell-tate-leaves-ankle-injury",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762423_1296x729_16-9.jpg",
+      "published": "12/20/2026, 7:54:57 PM",
+      "desc": "Titans rookie receiver Carnell Tate was ruled out for the remainder of Sunday's game because of an ankle injury."
+    },
+    {
+      "title": "Gary O'Neil: Ipswich sack manager after just six months in charge",
       "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/football/live/c5j9mkye87kkt",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5aca/live/57193e60-fc88-11f1-8935-49374a003b59.jpg",
-      "published": "12/20/2026, 3:37:22 PM",
-      "desc": "Follow live text coverage and radio commentary as leaders Arsenal host Manchester United in the Premier League."
+      "url": "http://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/eb7a/live/5c0f70d0-6139-11ee-ac8c-9d18dbc280ea.png",
+      "published": "12/20/2026, 7:52:09 PM",
+      "desc": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League."
     },
     {
-      "title": "South Africa vs England: Stephen Fleming era starts with statement win for tourists in first Test",
+      "title": "Falcons WR Drake London suffers concussion against Commanders - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50839214/falcons-wr-drake-london-suffers-concussion-commanders",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762425_1296x729_16-9.jpg",
+      "published": "12/20/2026, 7:10:14 PM",
+      "desc": "Falcons wide receiver Drake London was ruled out due to a concussion in the second quarter Sunday against the Commanders."
+    },
+    {
+      "title": "Man Utd are bottom of the table at Christmas - what does history tell us?",
       "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/5c3b/live/142cade0-fc7d-11f1-a601-dfcf3c550564.jpg",
-      "published": "12/20/2026, 3:07:10 PM",
-      "desc": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa."
+      "url": "http://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/9e9f/live/bc6d3b20-fca3-11f1-b58d-1b7a227a3a13.jpg",
+      "published": "12/20/2026, 7:07:07 PM",
+      "desc": "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?"
     },
     {
-      "title": "Rangers vs Heart of Midlothian LIVE: Scottish Premiership radio commentary, text updates, stats, team news, report & reaction",
+      "title": "Tottenham make big strides in WSL - can Man Utd do the same?",
       "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/football/live/cr930zwgj5ext",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/807e/live/894abe70-fc7b-11f1-a601-dfcf3c550564.jpg",
-      "published": "12/20/2026, 2:37:18 PM",
-      "desc": "Listen to Sportsound commentary from Ibrox and follow live text updates and match stats as Rangers host Heart of Midlothian in the Scottish Premiership."
+      "url": "http://www.bbc.co.uk/sport/football/articles/cm7003e48ed6o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d417/live/9a938ef0-fc9e-11f1-83aa-1be806eb3ef7.jpg",
+      "published": "12/20/2026, 6:52:15 PM",
+      "desc": "Tottenham have taken big strides as they close in the Women's Super League's top three - and Manchester United are determined to match them, despite defeat when they met on Sunday."
     },
     {
-      "title": "Floyd Mayweather bets $1m on Jake Paul to lose next fight - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/boxing/story/_/id/50837451/floyd-mayweather-1m-jake-paul-cedric-doumbe",
-      "image": "https://a.espncdn.com/photo/2026/1220/r1762314_1296x729_16-9.jpg",
-      "published": "12/20/2026, 2:23:16 PM",
-      "desc": "Floyd Mayweather has placed a $1 million bet that Jake Paul will lose his upcoming fight on Christmas Eve."
-    },
-    {
-      "title": "Former NHL goaltender Antti Niemi dies at age 43 - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nhl/story/_/id/50837060/former-nhl-goaltender-antti-niemi-dies-age-43",
-      "image": "https://a.espncdn.com/photo/2015/0624/nhl_a_Niemi_RW_1296x729.jpg",
-      "published": "12/20/2026, 1:07:31 PM",
-      "desc": "Former NHL goaltender Antti Niemi, who backstopped the Blackhawks to their first Stanley Cup title in nearly five decades, has died at age 43."
-    },
-    {
-      "title": "Premier League LIVE: Build-up, team news, match stats, score updates & live text commentary from across the Premier League",
+      "title": "England in South Africa: Joe Root says team are 'miles off' despite impressive win",
       "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/football/live/cvy0exr9wpj7t",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2734/live/2d339e20-fba1-11f1-884f-fddda5f6509e.jpg",
-      "published": "12/20/2026, 1:07:19 PM",
-      "desc": "Follow live text commentary, score updates and match stats as Brighton host Ipswich, Nottingham Forest face Everton and Sunderland take on Crystal Palace"
+      "url": "http://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/2aa5/live/18a88420-fca0-11f1-b58d-1b7a227a3a13.jpg",
+      "published": "12/20/2026, 6:52:09 PM",
+      "desc": "England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg."
     },
     {
-      "title": "Sources - Buccaneers focused on supporting Bucky Irving - ESPN",
+      "title": "Stars place Mikko Rantanen on injured reserve - ESPN",
       "source": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/50834001/sources-buccaneers-focused-supporting-bucky-irving",
-      "image": "https://a.espncdn.com/photo/2026/1218/r1761639_1296x729_16-9.jpg",
-      "published": "12/20/2026, 1:00:00 PM",
-      "desc": "The Buccaneers are focused on supporting Bucky Irving and making sure the RB receives the care he needs, according to sources."
+      "url": "https://www.espn.com/nhl/story/_/id/50838955/stars-place-mikko-rantanen-injured-reserve",
+      "image": "https://a.espncdn.com/photo/2026/0105/r1597053_1296x729_16-9.jpg",
+      "published": "12/20/2026, 6:32:36 PM",
+      "desc": "The Stars have placed Mikko Rantanen on injured reserve with a hand injury, with the team expecting its star forward to be out for a while."
     },
     {
-      "title": "Sources - Lions expected to start Chris Hubbard at LT - ESPN",
+      "title": "Man United bottom of PL at Christmas, relegation fear intensifies - ESPN",
       "source": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/50834837/sources-lions-expected-start-chris-hubbard-lt",
-      "image": "https://a.espncdn.com/photo/2023/0929/r1231151_1296x729_16-9.jpg",
-      "published": "12/20/2026, 12:30:00 PM",
-      "desc": "Chris Hubbard, who wasn't on an NFL roster less than a month ago, will start at left tackle for the Lions on Sunday against the Vikings, sources told ESPN."
+      "url": "https://www.espn.com/soccer/story/_/id/50838438/manchester-united-premier-league-bottom-christmas",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762414_1296x729_16-9.jpg",
+      "published": "12/20/2026, 6:26:00 PM",
+      "desc": "Manchester United will suffer the ignominy of being at the bottom of the Premier League table on Christmas Day after losing at Arsenal on Sunday."
     },
     {
-      "title": "Women's Super League LIVE: Build-up, team news, live text commentary, score updates & match stats from across the WSL",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/football/live/c81dvrw04gyzt",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/18d5/live/1112e560-fc6a-11f1-833b-81c7d06cc3f7.jpg",
-      "published": "12/20/2026, 12:07:14 PM",
-      "desc": "Follow live text commentary, score updates and match stats from five games across the WSL starting with Charlton Athletic v Arsenal and Manchester City v Everton"
-    },
-    {
-      "title": "Notre Dame loses to USC despite Hannah Hidalgo's heroics - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/womens-college-basketball/story/_/id/50836666/notre-dame-loses-usc-hannah-hidalgo-heroics",
-      "image": "https://a.espncdn.com/photo/2026/1220/r1762279_1296x729_16-9.jpg",
-      "published": "12/20/2026, 11:21:59 AM",
-      "desc": "No. 5 Notre Dame suffered its 1st loss of the season despite an outstanding effort from Hannah Hidalgo, losing 86-75 to No. 4 USC at the Players Era Showcase."
-    },
-    {
-      "title": "Thomas Castellanos, Texas Tech suffer heartbreak in CFP loss to Miami - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/story/_/id/50836154/thomas-castellanos-texas-tech-suffer-heartbreak-cfp-loss-miami",
-      "image": "https://a.espncdn.com/photo/2026/1220/r1762259_1296x729_16-9.jpg",
-      "published": "12/20/2026, 8:41:32 AM",
-      "desc": "After winning another legal battle to take the field, Thomas Castellanos came up one play short of leading Texas Tech past Miami in a 35-33 double-overtime loss."
-    },
-    {
-      "title": "Senate Passes Protect College Sports Act, Bill Heads To White House",
+      "title": "Davante Adams Injury Update: Return Possible For Christmas Day vs. Seahawks",
       "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/college-sports/senate-passes-protect-college-sports-act-bill-heads-white-house",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/09/1294/728/gettyimages-2294819569-2-scaled.jpg?ve=1&tl=1",
-      "published": "12/20/2026, 8:14:42 AM",
-      "desc": "The Senate passed the Protect College Sports Act in Washington, D.C. on Sunday night in one of the most important proceedings in the history of the industry."
+      "url": "https://www.foxsports.com/stories/nfl/davante-adams-injury-update-return-possible-christmas-day-vs-seahawks",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/davante-adams-16x9-1.jpg?ve=1&tl=1",
+      "published": "12/20/2026, 6:03:42 PM",
+      "desc": "With the Rams fighting to stay alive in the NFC wild-card race, Jay Glazer reports that much-needed reinforcements could soon be on the way."
     }
   ],
   "tech": [
     {
-      "title": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\" - Eurogamer.net",
-      "source": "Eurogamer.net",
-      "url": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
-      "image": "https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "published": "12/20/2026, 1:56:10 PM",
-      "desc": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after a former Epic exec dismissed critics of the company as \"the low IQ crowd\"."
-    },
-    {
-      "title": "8 Cool New Gadgets to Keep on Your Radar - Gear Patrol",
-      "source": "Gear Patrol",
-      "url": "https://www.gearpatrol.com/audio/best-new-tech-releases-12-20-26/",
-      "image": "https://www.gearpatrol.com/wp-content/uploads/sites/2/2026/12/9000nq-details-02-16x9-Lead-1.webp",
-      "published": "12/20/2026, 1:00:00 PM",
-      "desc": "Catching you up on the past week’s most notable product releases."
-    },
-    {
-      "title": "Column | 4 surprisingly hopeful things we learned about the brain this year - The Washington Post",
-      "source": "The Washington Post",
-      "url": "https://www.washingtonpost.com/wellness/2026/12/20/4-surprisingly-hopeful-things-we-learned-about-brain-this-year/",
-      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/RXIM2EOC6VABZDN5UODQEKICJQ.jpg&w=1440",
-      "published": "12/20/2026, 10:34:52 AM",
-      "desc": "As a former neuroscientist, I was encouraged by discoveries that show how our brains can adapt and recover."
-    },
-    {
-      "title": "Retro Recap: Phantasy Star, Ridge Racer & DOOM - All The Classic Gaming News From The Past Week - Time Extension",
-      "source": "Timeextension.com",
-      "url": "https://www.timeextension.com/features/retro-recap-phantasy-star-ridge-racer-and-doom-all-the-classic-gaming-news-from-the-past-week",
-      "image": "https://images.timeextension.com/247cd63615322/1280x720.jpg",
-      "published": "12/20/2026, 10:00:00 AM",
-      "desc": "We also got our very own Worms level this week!"
-    },
-    {
-      "title": "Xbox gets seven new games next week, including Warhounds - TrueAchievements",
-      "source": "TrueAchievements",
-      "url": "https://www.trueachievements.com/news/new-xbox-games-december-21",
-      "image": "https://www.trueachievements.com/imgs/182091/xbox-gets-seven-new-games-next-week-including-warhounds.jpg",
-      "published": "12/20/2026, 9:04:23 AM",
-      "desc": "Next week, Warhounds, Cast n Chill, Gold Mining Simulator - Definitive Edition, and four more new games launch across Xbox consoles and Xbox PC."
-    },
-    {
-      "title": "MKBHD Calls Tim Cook ‘the Final Boss of Not Answering the Question,’ Explains Why He Quit Interviewing Tech CEOs - The Mac Observer",
+      "title": "Wild New Theory Suggests The Universe Once Created Its Own Time Machines - ScienceAlert",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ0lQbmRVRnpMT2hkc0lFNUFCQ2kxZTFPWVVJaGhtc2ItR296YjM5YnpUbnVMZEpORWR3RkJ2YXFsNFZVaEhmMlctaEhzUEtzRVFJZHBYQUhhaW9kVG5aaGlQNXNJUHl6Y24xaHNRdE5ORVVXYi1xbzNOcXBpTXpHMVltTDk4a0xtTzctbkxoeC1zSlNlOVVMVTNrZFYxZXVO?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVGxhLVpZUDE1MVQxN0JUOUtxS0hFWFdDbVlHUXhNb0VFc1N1N0l6Qk0weGJ4YVRlMm1VNmt2SEFUZWlsUThEdFdQTm5uOUdGYmZncmRZV0p0YTdIZHZwVFFpa3ZfMjY2UHpTX2ZFTzdfUm9CQVB1Z296a2JxazRjQU80aS1ObGg4UDdDTVlPUTJMY3FRSWt0c0xCekVDZ3FEa3FYa0ExQ0o?oc=5",
       "image": "",
-      "published": "12/20/2026, 6:18:14 AM",
+      "published": "12/20/2026, 10:00:14 PM",
       "desc": ""
     },
     {
-      "title": "Final Fantasy Embarks on Journey With Kentucky Fried Chicken - Anime News Network",
-      "source": "Anime News Network",
-      "url": "https://www.animenewsnetwork.com/interest/2026-12-19/final-fantasy-embarks-on-journey-with-kentucky-fried-chicken/.245019",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHI/cms/interest.3/245019/ff-kfc-2026.jpg",
-      "published": "12/20/2026, 4:30:00 AM",
-      "desc": "Not made with real Chocobo // Kentucky Fried Chicken Japan (KFC) and massively popular video game series Final Fantasy announced a collaboration on Friday...."
+      "title": "Physical Disc Sales Are Surging All Over… Except For Gaming - Kotaku",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWGtXd3JSSkY3Ym56X3dfdnFKNWtzZGpkZGpNbEFVQTU0aHhRbEFSZFFLRXJ4YVpGU0dDZ192VTJodXhvUGJqQlRGcms2X0JJTTRTUHMycDJsMTJlMU43RnNLYnR0ckdzMlVNX2pzQTdEOW10bks5MHZMSHZvR3JJUDh6U1BoR0ZwNGRaTWltdnBTUQ?oc=5",
+      "image": "",
+      "published": "12/20/2026, 9:39:33 PM",
+      "desc": ""
     },
     {
-      "title": "We Asked Pro Painters How to Get Neater Edges With a Roller—Here’s How They Use Painter’s Tape - The Spruce",
-      "source": "Thespruce.com",
-      "url": "https://www.thespruce.com/how-to-use-painters-tape-on-a-roller-12363640",
-      "image": "https://www.thespruce.com/thmb/LFgbonaYvr-PqjpX2umhJPacTeQ=/2124x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-1352062298-f2d8265d18184330ab2f0a8da046012e.jpg",
-      "published": "12/20/2026, 3:43:00 AM",
-      "desc": "Professional painters share how painter’s tape on a roller, proper taping, and angled brushwork can help create cleaner paint edges."
+      "title": "Epic Games Set to Ban AI Training on Its Products in Ironic Twist - Polygon.com",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/epic-games-terms-of-service-update-ai-training/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/2026-02-24-12_38_50-4-fortnite-chapter-2-the-end-event-cinematic-cutscene-with-_the-rock_-youtub.png?w=1600&h=900&fit=crop",
+      "published": "12/20/2026, 9:03:51 PM",
+      "desc": "Epic Games has adopted an AI-focused model but doesn't want its products to be used to help train the technology."
+    },
+    {
+      "title": "5 Best Video Games Like Red Dead Redemption - SVG",
+      "source": "SVG",
+      "url": "https://www.svg.com/2351240/best-video-games-like-red-dead-redemption/",
+      "image": "https://www.svg.com/img/gallery/5-best-video-games-like-red-dead-redemption/l-intro-1797639451.jpg",
+      "published": "12/20/2026, 7:00:00 PM",
+      "desc": "Whether it's the period setting, the immersive details, or the level of gunplay, these five games come closest to the \"Red Dead Redemption\" experience."
+    },
+    {
+      "title": "The underrated pleasures of an internet radio - TechCrunch",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_5289.jpeg?resize=1200,900",
+      "published": "12/20/2026, 6:34:00 PM",
+      "desc": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide"
+    },
+    {
+      "title": "Solomon H. Snyder, Johns Hopkins neuroscientist, dies at 87 - Baltimore Sun",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQW90dGt4WXNfUXZqOFJBam9lNDlBWXY0VHdYN1o4YUl4S1hjRVBxMFFXQUJSWFVwbkl3NEVHV0lxOVRvYkJKUGxkWHMzRlhNVV93ZUVkMGgwUTYwcExBbm1WajZqYkFMY1NhaU5WNFYtRGVZdVpZbWVFeTN2SHFxbVdIdHI?oc=5",
+      "image": "",
+      "published": "12/20/2026, 6:08:33 PM",
+      "desc": ""
+    },
+    {
+      "title": "You Might See the PS6 and Xbox Helix in 2027, but You’ll Absolutely Hate the Price - IGN",
+      "source": "IGN",
+      "url": "https://www.ign.com/articles/you-might-see-the-ps6-and-xbox-helix-in-2027-but-youll-absolutely-hate-the-price",
+      "image": "https://assets-prd.ignimgs.com/2026/12/16/lookback-lookforward-newconsoles-blogroll-1797424864069.jpg?width=1280&format=jpg&auto=webp&quality=80",
+      "published": "12/20/2026, 6:00:00 PM",
+      "desc": "There's a good chance the PS6 and Xbox Helix are officially revealed in 2027. There's an even bigger chance that you'll absolutely hate their price tags."
+    },
+    {
+      "title": "Former Nintendo designer worries that Nintendo could lean in too heavily to freedom and open world design - My Nintendo News",
+      "source": "My Nintendo News",
+      "url": "https://mynintendonews.com/2026/12/20/former-nintendo-designer-worries-that-nintendo-could-lean-in-too-heavily-to-freedom-and-open-world-design/",
+      "image": "https://i0.wp.com/mynintendonews.com/wp-content/uploads/2024/05/nintendo_logo_3.jpg?fit=1920%2C1080&ssl=1",
+      "published": "12/20/2026, 5:42:46 PM",
+      "desc": "Nintendo has been hitting home runs out of the park for years and in recent times the Kyoto-based company has been experimenting with open world design to much success. Former Nintendo Designer…"
     }
   ],
   "education": [
@@ -341,6 +333,15 @@
     },
     {
       "rank": 3,
+      "title": "Touched by the BBC",
+      "artist": "Crewkerne Gazette",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/77/00/397700c9-7feb-60e0-79fd-03e169251e3d/artwork.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/bd/1f/2fbd1f60-23e4-61c7-8c41-fa5387ec3bbd/mzaf_530513835571479.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/touched-by-the-bbc/6842685661?i=6842685662&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Crewkerne%20Gazette%20Touched%20by%20the%20BBC"
+    },
+    {
+      "rank": 4,
       "title": "A Little cat, A Lot of Love",
       "artist": "Sven T.",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/93/3f/dd933fb4-e783-1a02-a8fa-e31d9d417016/artwork.jpg/300x300bb.jpg",
@@ -349,7 +350,7 @@
       "searchUrl": "https://www.youtube.com/results?search_query=Sven%20T.%20A%20Little%20cat%2C%20A%20Lot%20of%20Love"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "Babydoll",
       "artist": "Jamie Miller",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/15/d2/e615d28f-70b5-e43a-b3c8-460dca39c9e5/26UMGIM97516.rgb.jpg/300x300bb.jpg",
@@ -358,22 +359,13 @@
       "searchUrl": "https://www.youtube.com/results?search_query=Jamie%20Miller%20Babydoll"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "This is England",
       "artist": "Danny Bones",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/71/ba/c5/71bac540-21ea-a1f6-5bde-cfc294133dac/838.jpg/300x300bb.jpg",
       "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/d2/02/0fd20281-e9c8-8783-5693-99b2a9e7da7c/mzaf_769906205805582578.plus.aac.p.m4a",
       "appleUrl": "https://music.apple.com/gb/album/this-is-england/1854449184?i=1854449185&uo=4",
       "searchUrl": "https://www.youtube.com/results?search_query=Danny%20Bones%20This%20is%20England"
-    },
-    {
-      "rank": 6,
-      "title": "Stop The Wedding!",
-      "artist": "Ashe",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/5b/f7/f25bf72b-3eaa-4f4e-76bd-00d5fd9ea2b9/mzaf_15368875546218592546.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/stop-the-wedding/6795697684?i=6795697687&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Ashe%20Stop%20The%20Wedding!"
     },
     {
       "rank": 7,
@@ -386,6 +378,15 @@
     },
     {
       "rank": 8,
+      "title": "Stop The Wedding!",
+      "artist": "Ashe",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/5b/f7/f25bf72b-3eaa-4f4e-76bd-00d5fd9ea2b9/mzaf_15368875546218592546.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/stop-the-wedding/6795697684?i=6795697687&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Ashe%20Stop%20The%20Wedding!"
+    },
+    {
+      "rank": 9,
       "title": "Flower In A Hurricane [From GTAVI: Original Score]",
       "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/23/54/af235448-23b3-a3bf-0738-87f6c44a4bbc/5056556187486_cover.jpg/300x300bb.jpg",
@@ -394,25 +395,25 @@
       "searchUrl": "https://www.youtube.com/results?search_query=Justice%2C%20Tame%20Impala%2C%20SZA%20%26%20King%20Gizzard%20%26%20The%20Lizard%20Wizard%20Flower%20In%20A%20Hurricane%20%5BFrom%20GTAVI%3A%20Original%20Score%5D"
     },
     {
-      "rank": 9,
-      "title": "Touched by the BBC",
-      "artist": "Crewkerne Gazette",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/77/00/397700c9-7feb-60e0-79fd-03e169251e3d/artwork.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/bd/1f/2fbd1f60-23e4-61c7-8c41-fa5387ec3bbd/mzaf_530513835571479.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/touched-by-the-bbc/6842685661?i=6842685662&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Crewkerne%20Gazette%20Touched%20by%20the%20BBC"
-    },
-    {
       "rank": 10,
-      "title": "Let's Raise a Glass",
-      "artist": "The Hawkstone Farmers Choir",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/03/f3/fd/03f3fdcc-c963-f07b-3fd0-f104f50e5f0a/711641279419.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/3c/22/a33c22e3-e591-0f2d-a3cf-10278a90db4e/mzaf_6295786402044165394.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/lets-raise-a-glass/6835438444?i=6835438575&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=The%20Hawkstone%20Farmers%20Choir%20Let's%20Raise%20a%20Glass"
+      "title": "December, 1963 (Oh What a Night!)",
+      "artist": "Frankie Valli & The Four Seasons",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/a4/35/59/a43559be-0c7e-abfe-041c-db37e4a6a59a/603497931408.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/b7/20/96b72024-e467-60b7-a558-de4caaed13fa/mzaf_16189898144210146264.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/december-1963-oh-what-a-night/535221077?i=535221481&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Frankie%20Valli%20%26%20The%20Four%20Seasons%20December%2C%201963%20(Oh%20What%20a%20Night!)"
     },
     {
       "rank": 11,
+      "title": "Grease",
+      "artist": "Frankie Valli",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/25/d5/dc/25d5dc67-bf45-6e42-510e-bcf6bcee1cda/00602547377951.rgb.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/20/da/fb20da1e-0fd0-ec8f-5144-f99e4c8e80a3/mzaf_10525392571761001814.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/grease/1440844625?i=1440844630&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Frankie%20Valli%20Grease"
+    },
+    {
+      "rank": 12,
       "title": "XMAS",
       "artist": "Kylie Minogue",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/46/04/53/460453db-a937-a90f-5246-98e36d8d436d/5026854149585.jpg/300x300bb.jpg",
@@ -421,7 +422,16 @@
       "searchUrl": "https://www.youtube.com/results?search_query=Kylie%20Minogue%20XMAS"
     },
     {
-      "rank": 12,
+      "rank": 13,
+      "title": "Let's Raise a Glass",
+      "artist": "The Hawkstone Farmers Choir",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/03/f3/fd/03f3fdcc-c963-f07b-3fd0-f104f50e5f0a/711641279419.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/3c/22/a33c22e3-e591-0f2d-a3cf-10278a90db4e/mzaf_6295786402044165394.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/lets-raise-a-glass/6835438444?i=6835438575&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=The%20Hawkstone%20Farmers%20Choir%20Let's%20Raise%20a%20Glass"
+    },
+    {
+      "rank": 14,
       "title": "Last Christmas (Single Version)",
       "artist": "Wham!",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/300x300bb.jpg",
@@ -430,31 +440,13 @@
       "searchUrl": "https://www.youtube.com/results?search_query=Wham!%20Last%20Christmas%20(Single%20Version)"
     },
     {
-      "rank": 13,
+      "rank": 15,
       "title": "Feliz Navidad",
       "artist": "José Feliciano",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/74/25/f8/7425f8f8-342b-9ea8-f351-fa04be92989a/828768491126.jpg/300x300bb.jpg",
       "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/16/ce/a316ce0c-f4f7-c9f6-8624-c3f22c070f86/mzaf_5948854912126594269.plus.aac.p.m4a",
       "appleUrl": "https://music.apple.com/gb/album/feliz-navidad/190859546?i=190859558&uo=4",
       "searchUrl": "https://www.youtube.com/results?search_query=Jos%C3%A9%20Feliciano%20Feliz%20Navidad"
-    },
-    {
-      "rank": 14,
-      "title": "Fairytale of New York (feat. Kirsty MacColl)",
-      "artist": "The Pogues",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/8d/a1/148da1d9-e819-325e-f3ff-598e8c6448ac/s06.hbzohdue.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/f7/43/43f7439e-31e0-2272-c9ab-826bdcde4a86/mzaf_2610414247738613500.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/fairytale-of-new-york-feat-kirsty-maccoll/52576005?i=52576042&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=The%20Pogues%20Fairytale%20of%20New%20York%20(feat.%20Kirsty%20MacColl)"
-    },
-    {
-      "rank": 15,
-      "title": "Rise Slow",
-      "artist": "Kimo Sounds",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/27/8a/23278a46-aa21-30f3-9e68-213772c53ea7/825181567094.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/8e/48/578e4876-2078-c1fd-d059-545e35825e95/mzaf_12624640908717768465.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/rise-slow/6789752111?i=6789752112&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Kimo%20Sounds%20Rise%20Slow"
     }
   ],
   "movies": [
@@ -514,15 +506,6 @@
     },
     {
       "rank": 7,
-      "title": "Ramayana: Rise of a Legend",
-      "year": "2026",
-      "cert": "12A",
-      "poster": "https://image.tmdb.org/t/p/w342/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
-      "overview": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
-      "url": "https://www.themoviedb.org/movie/656908"
-    },
-    {
-      "rank": 8,
       "title": "Wildwood",
       "year": "2026",
       "cert": "12A",
@@ -531,13 +514,22 @@
       "url": "https://www.themoviedb.org/movie/791523"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "Bad Day",
       "year": "2026",
       "cert": "12",
       "poster": "https://image.tmdb.org/t/p/w342/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
       "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
       "url": "https://www.themoviedb.org/movie/1515392"
+    },
+    {
+      "rank": 9,
+      "title": "Ramayana: Rise of a Legend",
+      "year": "2026",
+      "cert": "12A",
+      "poster": "https://image.tmdb.org/t/p/w342/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
+      "overview": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+      "url": "https://www.themoviedb.org/movie/656908"
     },
     {
       "rank": 10,
@@ -550,12 +542,12 @@
     },
     {
       "rank": 11,
-      "title": "Jumanji: Open World",
+      "title": "Ebenezer",
       "year": "2026",
       "cert": "12A",
-      "poster": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-      "url": "https://www.themoviedb.org/movie/1260649"
+      "poster": "https://image.tmdb.org/t/p/w342/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+      "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
+      "url": "https://www.themoviedb.org/movie/1567605"
     }
   ],
   "tv": [
@@ -570,6 +562,15 @@
     },
     {
       "rank": 2,
+      "title": "VisionQuest",
+      "year": "2026",
+      "cert": "12",
+      "poster": "https://image.tmdb.org/t/p/w342/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
+      "overview": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
+      "url": "https://www.themoviedb.org/tv/213375"
+    },
+    {
+      "rank": 3,
       "title": "The Simpsons",
       "year": "1989",
       "cert": "12",
