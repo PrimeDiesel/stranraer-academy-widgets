@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-21T00:14:46.935Z",
+  "updated": "2026-12-21T06:57:39.818Z",
   "news": [
+    {
+      "title": "Newspaper headlines:",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cvlyjyl5k2d3o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/504b/live/6dea1980-fc14-11f1-b5bf-2ffb2826065f.jpg",
+      "published": "12/20/2026, 3:11:07 AM",
+      "desc": "Several newspaper front pages cover Andy Burnham condemning attacks on the King from inside his government."
+    },
+    {
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f7a9/live/c1b48f10-fc13-11f1-b5bf-2ffb2826065f.jpg",
+      "published": "12/20/2026, 3:10:30 AM",
+      "desc": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025."
+    },
     {
       "title": "Briefings against King over Lords plan must stop, says No 10",
       "source": "BBC News",
@@ -10,12 +26,12 @@
       "desc": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch."
     },
     {
-      "title": "King's Christmas message to come from Highgrove for first time",
+      "title": "South Korea: Study guru Lee Jin-woo's stunning exam results sparked suspicions of AI cheating - then he was found dead",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c617478zl2q8o",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bce3/live/afa1fc30-fbbf-11f1-9370-d5018922a27d.jpg",
-      "published": "12/19/2026, 10:02:29 PM",
-      "desc": "The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas."
+      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg",
+      "published": "12/19/2026, 11:05:29 PM",
+      "desc": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures."
     },
     {
       "title": "Strictly Come Dancing crowns its latest winner",
@@ -24,32 +40,96 @@
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/82f3/live/4df56ab0-fbf3-11f1-b462-6bbda1ac84cb.jpg",
       "published": "12/19/2026, 9:26:36 PM",
       "desc": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday."
-    },
-    {
-      "title": "Melania Trump calls Thomas Massie's Epstein allegations 'lies'",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg",
-      "published": "12/19/2026, 8:38:17 PM",
-      "desc": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife."
-    },
-    {
-      "title": "Glasgow carnival ride horror 'was like a car crash'",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/10ac/live/1c965770-fba0-11f1-884f-fddda5f6509e.jpg",
-      "published": "12/19/2026, 12:59:24 PM",
-      "desc": "A 44-year-old woman remains in hospital with life-threatening injuries after an accident on a ride at the Irn-Bru Carnival in Glasgow."
     }
   ],
   "sports": [
     {
-      "title": "Bucky Irving Returned To Buccaneers Facilities Amid Retirement Speculation",
+      "title": "Buffalo Bills hold on, outlast Chicago Bears to get to 12-2 - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50835505/buffalo-bills-hold-outlast-chicago-bears-get-12-2",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762258_1296x729_16-9.jpg",
+      "published": "12/20/2026, 6:33:30 AM",
+      "desc": "With another imperfect performance that was simply strong enough to get the job done, the 12-2 Buffalo Bills posted a 34-28 victory over the Chicago Bears at Highmark Stadium on Saturday night, moving to 4-0 this season against the juggernaut NFC North."
+    },
+    {
+      "title": "Devin Haney unifies belts, wants Ryan Garcia-Teofimo Lopez winner - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/boxing/story/_/id/50835403/devin-haney-unifies-belts-wants-ryan-garcia-teofimo-lopez-winner",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762250_1296x729_16-9.jpg",
+      "published": "12/20/2026, 6:13:51 AM",
+      "desc": "Devin Haney outpointed Liam Paro add the IBF belt to his WBO title, then called for the winner of the Feb. 6 Ryan Garcia-Teofimo Lopez for the undisputed crown."
+    },
+    {
+      "title": "Mahomes leads top reactions to wild Texas Tech-Miami finish - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50835236/texas-tech-miami-social-reaction-patrick-mahomes",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762251_1296x729_16-9.jpg",
+      "published": "12/20/2026, 5:46:00 AM",
+      "desc": "The Red Raider alum and diehard fan expressed his disappointment via emoji after his squad came up short in an instant classic."
+    },
+    {
+      "title": "Cooper Flagg authors 48-point night in Mavericks' victory - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50835272/cooper-flagg-authors-48-point-night-mavericks-victory",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762249_1296x729_16-9.jpg",
+      "published": "12/20/2026, 5:44:03 AM",
+      "desc": "Dallas star Cooper Flagg, 19, who checked out with 5:05 remaining, had 48 points, seven rebounds, eight assists, three steals and two blocks on Saturday night, helping the Mavericks to a 128-107 victory over the Chicago Bulls at American Airlines Center."
+    },
+    {
+      "title": "Grit, Glory And Grown Men Crying: Inside The Soul Of Iowa Football",
       "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/nfl/bucky-irving-buccaneers-latest-news",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/bucky-irving.jpg?ve=1&tl=1",
-      "published": "12/19/2026, 11:58:39 PM",
-      "desc": "Here's the latest on Tampa Bay Buccaneers running back Bucky Irving from FOX Sports Jay Glazer"
+      "url": "https://www.foxsports.com/stories/college-football/iowa-tennessee-kirk-ferentz-grit-glory",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/iowa-16x9-4.jpg?ve=1&tl=1",
+      "published": "12/20/2026, 5:38:13 AM",
+      "desc": "Iowa football is built on grit, toughness and an iron will. FOX Sports' RJ Young explains how the Hawkeyes revealed something even more powerful to the country: heart."
+    },
+    {
+      "title": "2026-27 CFP Quarterfinal Odds: Lines, Spreads, What To Know For All 4 Games",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/college-football/2026-27-cfp-quarterfinal-odds-lines-spreads-what-know-all-4-games",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/carr-1219.jpg?ve=1&tl=1",
+      "published": "12/20/2026, 5:26:42 AM",
+      "desc": "Check out the odds and what to know for the second round of the College Football Playoff."
+    },
+    {
+      "title": "Josh Allen's Slump Is A Thing Of The Past: 3 Takeaways From Bills' Win Over Bears",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/bears-bills-takeaways-caleb-williams-josh-allen",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/josh-allen-bears-bills-takeaways-horiz.jpg?ve=1&tl=1",
+      "published": "12/20/2026, 5:21:42 AM",
+      "desc": "Here's what we learned from the Bills' win over the Bears."
+    },
+    {
+      "title": "Mensah, Miami complete comeback to stun Texas Tech in 2OT - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50835070/mensah-miami-complete-comeback-stun-texas-tech-2ot",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762220_1296x729_16-9.jpg",
+      "published": "12/20/2026, 5:17:46 AM",
+      "desc": "Darian Mensah connected with Cooper Barkate on a 3-yard scoring pass in the second overtime, and Miami beat Texas Tech 35-33 in a College Football Playoff first-round game Saturday night."
+    },
+    {
+      "title": "Seahawks bypass 'fancy points,' do enough to outlast Eagles - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50834582/seahawks-bypass-fancy-points-do-enough-outlast-eagles",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762236_1296x729_16-9.jpg",
+      "published": "12/20/2026, 4:08:56 AM",
+      "desc": "Despite being heavily favored over the four-win Philadelphia Eagles, the Seattle Seahawks needed a second-half rally and an interception on a Hail Mary attempt in the closing seconds to escape Lincoln Financial Field with a 25-17 victory Saturday night."
+    },
+    {
+      "title": "Bears vs. Bills Live Updates, Score: Bears Strike First",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/live-blog/nfl/bears-vs-bills-live-updates-score",
+      "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/liveblog-16x9sat.jpg",
+      "published": "12/20/2026, 1:03:36 AM",
+      "desc": "Live updates, score and highlights as the Bears face the Bills on Saturday night."
+    },
+    {
+      "title": "Sarkisian: Manning's toughness personified in win over Boise - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50832364/manning-toughness-personified-win-boise",
+      "image": "https://a.espncdn.com/photo/2026/1219/r1762053_1296x729_16-9.jpg",
+      "published": "12/20/2026, 12:24:58 AM",
+      "desc": "Arch Manning passed for three touchdowns to Ryan Wingo, and Derrek Cooper ran for 143 yards and a long score to lead Texas to a 44-18 win over Boise State on Saturday in the first round of the College Football Playoff."
     },
     {
       "title": "Cacace v Ball: Belfast's Cacace retains WBA super-featherweight title on points",
@@ -60,12 +140,12 @@
       "desc": "Anthony Cacace retains the WBA super-featherweight title with a unanimous points win over Nick Ball following a gruelling battle in Belfast."
     },
     {
-      "title": "Vols back WR Staley after crucial drop in CFP loss to Iowa - ESPN",
+      "title": "Sources-NBA finds Bucks guilty of salary cap circumvention - ESPN",
       "source": "ESPN",
-      "url": "https://www.espn.com/college-football/story/_/id/50831842/vols-back-wr-staley-crucial-drop-cfp-loss-iowa",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1762151_1296x729_16-9.jpg",
-      "published": "12/19/2026, 11:33:20 PM",
-      "desc": "Vols players, coaches came to the defense of receiver Braylon Staley, who dropped a go-ahead touchdown pass with one minute left in Iowa's 25-24 win over Tennessee."
+      "url": "https://www.espn.com/nba/story/_/id/50832043/sources-nba-finds-bucks-guilty-salary-cap-circumvention",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761651_1296x729_16-9.jpg",
+      "published": "12/19/2026, 11:47:39 PM",
+      "desc": "The NBA found the Bucks guilty of salary cap circumvention when they re-signed Gary Trent Jr. and is stripping them of two first-round picks."
     },
     {
       "title": "Tottenham analysis: Spurs crying out for a goalscorer and a penalty after 2-1 defeat at Liverpool",
@@ -92,46 +172,6 @@
       "desc": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side."
     },
     {
-      "title": "Is Nick Sirianni On The Hot Seat? Jay Glazer Details Eagles Head Coach's Future",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/nfl/eagles-head-coach-nick-sirianni-hot-seat-rumors",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/nick-sirianni-1.jpg?ve=1&tl=1",
-      "published": "12/19/2026, 10:17:13 PM",
-      "desc": "Jay Glazer shared his thoughts on coach Nick Sirianni's future in Philadelphia."
-    },
-    {
-      "title": "Sources-Knicks coaches, staffers have now all received rings - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50830798/sources-knicks-coaches-staffers-now-all-received-rings",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1762119_1024x576_16-9.jpg",
-      "published": "12/19/2026, 10:08:00 PM",
-      "desc": "All Knicks coaches and staffers have now received their 2026 NBA championship rings after months of delay, sources told ESPN."
-    },
-    {
-      "title": "Ryan Moesch Propels Syracuse To Win Over Providence In Hall Of Fame Series",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/college-basketball/syracuse-providence-highlights-acc-big-east-ryan-moesch-stats",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/orange.jpg?ve=1&tl=1",
-      "published": "12/19/2026, 9:33:19 PM",
-      "desc": "Ryan Moesch scored a personal-best 29 points, Amarri Monroe scored 21, and Syracuse defeated Providence in the Hall of Fame Series at TD Garden."
-    },
-    {
-      "title": "Seahawks vs. Eagles Live Updates, Score: Seahawks Look To Keep Pace In The NFC",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/live-blog/nfl/seahawks-vs-eagles-live-updates-score",
-      "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/liveblog-16x9brady.jpg",
-      "published": "12/19/2026, 9:23:21 PM",
-      "desc": "Live updates, score and highlights as the Eagles host the Seahawks on Saturday night."
-    },
-    {
-      "title": "Iowa moves on in CFP after thriller vs. Tennessee - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/story/_/id/50830042/iowa-moves-cfp-thriller-vs-tennessee",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1762067_1024x576_16-9.jpg",
-      "published": "12/19/2026, 8:58:59 PM",
-      "desc": "Iowa survived a late scare from Tennessee to advance in the College Football Playoff with a thrilling upset victory over the Volunteers."
-    },
-    {
       "title": "Alex Bruce: Rotherham sack manager and place Steve McClaren in charge on interim basis",
       "source": "BBC Sport",
       "url": "http://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o",
@@ -146,56 +186,64 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e147/live/5363f440-fbe8-11f1-a108-ebdb8a0af33b.jpg",
       "published": "12/19/2026, 8:37:17 PM",
       "desc": "Follow live text commentary, score updates and match stats from Barcelona vs Real Sociedad in the Spanish La Liga"
-    },
-    {
-      "title": "Montana QB Keali'i Ah Yat to enter transfer portal - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/story/_/id/50829758/montana-qb-kealii-ah-yat-enter-transfer-portal",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1762052_1296x729_16-9.jpg",
-      "published": "12/19/2026, 8:33:14 PM",
-      "desc": "Montana quarterback Keali'i Ah Yat, who has 9,509 career passing yards and 96 touchdowns in four seasons, plans to enter the transfer portal."
-    },
-    {
-      "title": "Man City 2-1 Hull: Donnarumma howler leaves Maresca shaking",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/db5a/live/1e122130-fbd0-11f1-9a8c-55ba8513df27.jpg",
-      "published": "12/19/2026, 7:37:18 PM",
-      "desc": "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday."
-    },
-    {
-      "title": "Thunder lose Ajay Mitchell for season with torn ACL, MCL - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50829048/thunder-lose-ajay-mitchell-season-torn-acl-mcl",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1761820_1296x729_16-9.jpg",
-      "published": "12/19/2026, 7:14:25 PM",
-      "desc": "Thunder guard Ajay Mitchell is out for the rest of the season after tearing the ACL and MCL in his left knee."
-    },
-    {
-      "title": "Patriots QB Tommy DeVito (ribs) questionable for MNF - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/50828840/patriots-qb-tommy-devito-ribs-questionable-mnf",
-      "image": "https://a.espncdn.com/photo/2026/1211/r1758471_1296x729_16-9.jpg",
-      "published": "12/19/2026, 6:44:50 PM",
-      "desc": "Patriots quarterback Tommy DeVito is questionable for Monday night's game against the Chiefs with a rib injury."
-    },
-    {
-      "title": "England in South Africa: Harry Brook defended by Emilio Gay after dismissal in Johannesburg",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/0782/live/50218ec0-fbcd-11f1-b462-6bbda1ac84cb.jpg",
-      "published": "12/19/2026, 6:37:10 PM",
-      "desc": "Emilio Gay defends Harry Brook after the England vice-captain succumbs to an ugly dismissal on day three of the first Test against South Africa in Johannesburg."
     }
   ],
   "tech": [
     {
-      "title": "Newly Discovered GTA 6 Glitch Lets You Keep And Customize The Tank - Kotaku",
+      "title": "Sony Preparing 'Enhanced Shopping Experience' in 2027 as Many Pre-Orders Get Cancelled - Push Square",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/sony-preparing-enhanced-shopping-experience-in-2027-as-many-pre-orders-get-cancelled",
+      "image": "https://images.pushsquare.com/e7cb289ce9ab3/1280x720.jpg",
+      "published": "12/20/2026, 1:00:00 AM",
+      "desc": "Laufey's Collector's Box and FlexStrike among them"
+    },
+    {
+      "title": "[1.0] SiahZ's Perma Eclipse Shadow Assassin League Starter - Mobalytics",
+      "source": "Mobalytics.gg",
+      "url": "https://mobalytics.gg/poe-2/builds/siahz-s-perma-eclipse-shadow-league-starter",
+      "image": "https://cdn.mobalytics.gg/assets/poe-2/images/og-images/og-image-optimized.png?v=1",
+      "published": "12/20/2026, 12:43:03 AM",
+      "desc": "Conquer the game with [1.0] SiahZ's Perma Eclipse Shadow Assassin League Starter PoE 2 Shadow build! Learn everything about the build: equipment, skill gems, passive tree, gameplay, and mechanics."
+    },
+    {
+      "title": "A Private, Self-Hosted 5G Network On Consumer Hardware - Hackaday",
+      "source": "Hackaday",
+      "url": "https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/private-5g-main.jpg",
+      "published": "12/20/2026, 12:00:00 AM",
+      "desc": "Over the last few decades, cellular networks have allowed a large percentage of humanity to have always-on access to the world’s information. Generally, these networks are built and run by hu…"
+    },
+    {
+      "title": "Vampire Survivors Creators Throw A Free Party Game On Steam - Kotaku",
       "source": "Kotaku",
-      "url": "https://kotaku.com/newly-discovered-gta-6-glitch-lets-you-keep-and-customize-the-tank-2001011124",
-      "image": "https://kotaku.com/app/uploads/2026/11/gta-6-1.jpg",
-      "published": "12/19/2026, 8:30:31 PM",
-      "desc": "With the aid of an SUV and a pile of tires, a now-viral clip shows players how they can register a war machine as if it were any other vehicle"
+      "url": "https://kotaku.com/the-vampire-survivors-go-3d-in-free-surprise-party-game-on-steam-2001011131",
+      "image": "https://kotaku.com/app/uploads/2026/12/vampireparty-1131x675.jpg",
+      "published": "12/19/2026, 11:51:53 PM",
+      "desc": "Hurry up and grab Poncle's latest little oddball Vampire Party before the sun rises and its discount turns to ash"
+    },
+    {
+      "title": "Santa Peter Cup Battle Royale in NA East: Session 1 - Fortnite Tracker",
+      "source": "Fortnite Tracker",
+      "url": "https://fortnitetracker.com/events/epicgames_S44_SantaPeterCup_NAE",
+      "image": "",
+      "published": "12/19/2026, 11:00:00 PM",
+      "desc": ""
+    },
+    {
+      "title": "Novel Way to Slow AI Hacks: Distract Bots With Games - Newser",
+      "source": "Newser",
+      "url": "https://www.newser.com/story/401690/novel-way-to-slow-ai-hacks-distract-bots-with-games.html",
+      "image": "https://cdn.newser.com/image/1731353-12-20261219165118.jpeg",
+      "published": "12/19/2026, 10:21:00 PM",
+      "desc": "Study suggests intruders can waste a lot of time playing Tetris and Frogger"
+    },
+    {
+      "title": "Tales of the Abyss Reprise dev explains why Luke is now the only playable character - Nintendo Everything",
+      "source": "Nintendoeverything.com",
+      "url": "https://nintendoeverything.com/tales-of-the-abyss-reprise-dev-explains-why-only-luke-is-playable/",
+      "image": "https://nintendoeverything.com/wp-content/uploads/Tales-of-the-Abyss-Reprise-why-only-Luke-is-playable.jpg",
+      "published": "12/19/2026, 9:48:35 PM",
+      "desc": "Tales of the Abyss Reprise producer Yuki Ishikawa has commented on the decision to have Luke be the only playable character in the game. This is a big change from the first release of the RPG. In the original version, you were able to play as a variety of cha…"
     },
     {
       "title": "James Bond Will Return In a ‘007 First Light’ Sequel - Gizmodo",
@@ -204,54 +252,6 @@
       "image": "https://gizmodo.com/app/uploads/2025/09/007-bondgame-hed-1200x675.jpg",
       "published": "12/19/2026, 7:50:50 PM",
       "desc": "Less than a year after launch, IO Interactive's '007 First Light' already has a sequel guaranteed."
-    },
-    {
-      "title": "Jenny McCarthy says she ‘almost died’ after wellness treatment caused ‘severe diarrhea’ - New York Post",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/19/health/jenny-mccarthy-says-she-almost-died-after-wellness-treatment/",
-      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-1ganictfw-1797708372802.jpg?quality=75&strip=all&1797690413&w=1200",
-      "published": "12/19/2026, 7:30:00 PM",
-      "desc": "The actress and host swears by a treatment many other celebs adore for its purported anti-aging properties. She’s learned the hard way what not to do."
-    },
-    {
-      "title": "Megabonk Developer's Secret Identity Revealed to Be YouTuber DaniDev - IGN",
-      "source": "IGN",
-      "url": "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev",
-      "image": "https://assets-prd.ignimgs.com/2025/10/06/megabonk-quickreview-blogroll-1759785792647.jpg?width=1280&format=jpg&auto=webp&quality=80",
-      "published": "12/19/2026, 7:28:19 PM",
-      "desc": "The secret identity of the developer behind viral indie game Megabonk has been revealed to be none other than YouTuber DaniDev."
-    },
-    {
-      "title": "NVIDIA may release the GeForce RTX 6090 and GeForce RTX 6080 in February 2027. - GameGPU",
-      "source": "Gamegpu.com",
-      "url": "https://en.gamegpu.com/news/zhelezo/nvidia-mozhet-vypustit-geforce-rtx-6090-i-geforce-rtx-6080-v-fevrale-2027-goda",
-      "image": "https://gamegpu.com/images/1_2026/NEWS/Q4/Dec/19/rtx_60_1_gpu.webp",
-      "published": "12/19/2026, 5:56:07 PM",
-      "desc": "NVIDIA is preparing to announce GeForce RTX 60 series graphics cards based on the Rubin architecture with GR202, GR203, GR204, and GR206 chips and up to 32 GB of GDDR7."
-    },
-    {
-      "title": "HP Unveils Next-Gen EliteBook X “Intel Core Ultra Series 4” & ZBook Ultra “AMD Ryzen AI 500” Laptops: Nova Lake With Up To 85 TOPS NPU, 9600 MT/s Memory, Launches In March - Wccftech",
-      "source": "Wccftech",
-      "url": "https://wccftech.com/hp-next-gen-elitebook-x-intel-core-ultra-series-4-zbook-ultra-amd-ryzen-ai-500-laptops/",
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/HP-EliteBook-2027-1920x1079.jpg",
-      "published": "12/19/2026, 5:45:08 PM",
-      "desc": "HP unveiled its 2027 fleet of laptops, which will come in EliteBook & ZBook flavors, featuring Intel Core Ultra Series 4 & AMD Ryzen AI 500."
-    },
-    {
-      "title": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal - Eurogamer.net",
-      "source": "Eurogamer.net",
-      "url": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
-      "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-19-at-16.14.18.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "published": "12/19/2026, 4:31:10 PM",
-      "desc": "The BioShock remake has passed 1 million wishlists less than a week after its Game Awards reveal."
-    },
-    {
-      "title": "The 12 Best Family-Friendly Video Games Of 2026 To Play With Your Kids Or Siblings - GameSpot",
-      "source": "GameSpot",
-      "url": "https://www.gamespot.com/articles/best-family-friendly-video-games/",
-      "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Best-Family-Games.jpg",
-      "published": "12/19/2026, 4:01:54 PM",
-      "desc": "The best video games for kids and adults to play together suit a bunch of different genres, moods, age groups, and skill levels."
     }
   ],
   "education": [
@@ -395,6 +395,24 @@
     },
     {
       "rank": 9,
+      "title": "Circles",
+      "artist": "James Blunt",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/8e/2b/178e2b94-8f53-74b8-3642-7ef36502d5f5/1200214944070.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c2/47/e7/c247e71e-62f9-bba4-2bb8-32eebe1603bb/mzaf_538069470934348477.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/circles/6805055407?i=6805055410&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=James%20Blunt%20Circles"
+    },
+    {
+      "rank": 10,
+      "title": "Snowman",
+      "artist": "Sia",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/85/c3/21/85c32113-1c4c-571c-7602-88f568d8081c/075679861016.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/4c/43/2e4c43fb-efc6-4ea4-ffd2-141511e9a69e/mzaf_11409859438872626218.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/snowman/1440098012?i=1440098017&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Sia%20Snowman"
+    },
+    {
+      "rank": 11,
       "title": "Fairytale of New York (feat. Kirsty MacColl)",
       "artist": "The Pogues",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/8d/a1/148da1d9-e819-325e-f3ff-598e8c6448ac/s06.hbzohdue.jpg/300x300bb.jpg",
@@ -403,7 +421,7 @@
       "searchUrl": "https://www.youtube.com/results?search_query=The%20Pogues%20Fairytale%20of%20New%20York%20(feat.%20Kirsty%20MacColl)"
     },
     {
-      "rank": 10,
+      "rank": 12,
       "title": "Feliz Navidad",
       "artist": "José Feliciano",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/74/25/f8/7425f8f8-342b-9ea8-f351-fa04be92989a/828768491126.jpg/300x300bb.jpg",
@@ -412,49 +430,31 @@
       "searchUrl": "https://www.youtube.com/results?search_query=Jos%C3%A9%20Feliciano%20Feliz%20Navidad"
     },
     {
-      "rank": 11,
+      "rank": 13,
+      "title": "Let's Raise a Glass",
+      "artist": "The Hawkstone Farmers Choir",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/03/f3/fd/03f3fdcc-c963-f07b-3fd0-f104f50e5f0a/711641279419.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/3c/22/a33c22e3-e591-0f2d-a3cf-10278a90db4e/mzaf_6295786402044165394.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/lets-raise-a-glass/6835438444?i=6835438575&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=The%20Hawkstone%20Farmers%20Choir%20Let's%20Raise%20a%20Glass"
+    },
+    {
+      "rank": 14,
+      "title": "Rise Slow",
+      "artist": "Kimo Sounds",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/27/8a/23278a46-aa21-30f3-9e68-213772c53ea7/825181567094.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/8e/48/578e4876-2078-c1fd-d059-545e35825e95/mzaf_12624640908717768465.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/rise-slow/6789752111?i=6789752112&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Kimo%20Sounds%20Rise%20Slow"
+    },
+    {
+      "rank": 15,
       "title": "All I Want for Christmas Is You",
       "artist": "Mariah Carey",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/300x300bb.jpg",
       "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/93/49/df93491d-65a6-bb2d-eb03-9ad3b3d62438/mzaf_10792594730801509593.plus.aac.p.m4a",
       "appleUrl": "https://music.apple.com/gb/album/all-i-want-for-christmas-is-you/585972750?i=585972803&uo=4",
       "searchUrl": "https://www.youtube.com/results?search_query=Mariah%20Carey%20All%20I%20Want%20for%20Christmas%20Is%20You"
-    },
-    {
-      "rank": 12,
-      "title": "XMAS",
-      "artist": "Kylie Minogue",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/46/04/53/460453db-a937-a90f-5246-98e36d8d436d/5026854149585.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/0d/20/c10d20c3-761f-973c-1ce4-fa2f3e380327/mzaf_11353971597298767177.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/xmas/6796030567?i=6796030715&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Kylie%20Minogue%20XMAS"
-    },
-    {
-      "rank": 13,
-      "title": "We're Still Here (feat. Military Wives Choirs, The Muster Point Veterans & Veterans in Crisis Sunderland)",
-      "artist": "Stu Mendelson",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/43/98/91/43989199-363e-9f95-b5e7-cbf5bdada2ff/artwork.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/ef/dd/b4efdd8b-d650-b94f-1cbd-513cb0c06ce4/mzaf_10408473885940772209.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/were-still-here-feat-military-wives-choirs-the-muster/6816323638?i=6816323640&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Stu%20Mendelson%20We're%20Still%20Here%20(feat.%20Military%20Wives%20Choirs%2C%20The%20Muster%20Point%20Veterans%20%26%20Veterans%20in%20Crisis%20Sunderland)"
-    },
-    {
-      "rank": 14,
-      "title": "Driving Home for Christmas",
-      "artist": "Chris Rea",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ca/6d/f4/ca6df4b3-133c-5771-2fde-25cfd9a3efd5/190295711870.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/20/ce/2f20ce56-ccc4-3fc6-1c94-3938f976b1a8/mzaf_12385550023208979964.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/driving-home-for-christmas/1309541739?i=1309544023&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Chris%20Rea%20Driving%20Home%20for%20Christmas"
-    },
-    {
-      "rank": 15,
-      "title": "Merry Christmas",
-      "artist": "Ed Sheeran & Elton John",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f4/22/23/f42223bc-9636-239d-83ba-95313f0c3f8a/190296347870.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/6a/a3/b46aa311-549e-2a44-775f-a28690525a69/mzaf_12409963967713336352.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/merry-christmas/1597450880?i=1597450885&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Ed%20Sheeran%20%26%20Elton%20John%20Merry%20Christmas"
     }
   ],
   "movies": [
@@ -496,15 +496,6 @@
     },
     {
       "rank": 5,
-      "title": "Bad Day",
-      "year": "2026",
-      "cert": "12",
-      "poster": "https://image.tmdb.org/t/p/w342/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
-      "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
-      "url": "https://www.themoviedb.org/movie/1515392"
-    },
-    {
-      "rank": 6,
       "title": "I Play Rocky",
       "year": "2026",
       "cert": "12A",
@@ -513,16 +504,16 @@
       "url": "https://www.themoviedb.org/movie/1286656"
     },
     {
-      "rank": 7,
-      "title": "The Hunger Games: Sunrise on the Reaping",
+      "rank": 6,
+      "title": "The Cat in the Hat",
       "year": "2026",
-      "cert": "12A",
-      "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-      "url": "https://www.themoviedb.org/movie/1300968"
+      "cert": "PG",
+      "poster": "https://image.tmdb.org/t/p/w342/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
+      "url": "https://www.themoviedb.org/movie/1117898"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "Wildwood",
       "year": "2026",
       "cert": "12A",
@@ -531,7 +522,7 @@
       "url": "https://www.themoviedb.org/movie/791523"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "Ramayana: Rise of a Legend",
       "year": "2026",
       "cert": "12A",
@@ -540,31 +531,22 @@
       "url": "https://www.themoviedb.org/movie/656908"
     },
     {
-      "rank": 10,
-      "title": "The Man with the Bag",
+      "rank": 9,
+      "title": "Bad Day",
       "year": "2026",
-      "cert": "PG",
-      "poster": "https://image.tmdb.org/t/p/w342/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-      "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
-      "url": "https://www.themoviedb.org/movie/1137888"
+      "cert": "12",
+      "poster": "https://image.tmdb.org/t/p/w342/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
+      "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+      "url": "https://www.themoviedb.org/movie/1515392"
     },
     {
-      "rank": 11,
+      "rank": 10,
       "title": "Ebenezer",
       "year": "2026",
       "cert": "12A",
       "poster": "https://image.tmdb.org/t/p/w342/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
       "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
       "url": "https://www.themoviedb.org/movie/1567605"
-    },
-    {
-      "rank": 12,
-      "title": "Street Fighter",
-      "year": "2026",
-      "cert": "12A",
-      "poster": "https://image.tmdb.org/t/p/w342/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
-      "url": "https://www.themoviedb.org/movie/1153576"
     }
   ],
   "tv": [
@@ -579,21 +561,12 @@
     },
     {
       "rank": 2,
-      "title": "The Simpsons",
-      "year": "1989",
+      "title": "The Chosen",
+      "year": "2019",
       "cert": "12",
-      "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
-      "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
-      "url": "https://www.themoviedb.org/tv/456"
-    },
-    {
-      "rank": 3,
-      "title": "Ranma1/2",
-      "year": "2024",
-      "cert": "12",
-      "poster": "https://image.tmdb.org/t/p/w342/cDThx8yRYbdPOSgHbjihS4q7GYc.jpg",
-      "overview": "Akane Tendo meets her new fiancé, Ranma Saotome, a martial arts prodigy with a twist: he magically transforms into a girl upon touching cold water.",
-      "url": "https://www.themoviedb.org/tv/259140"
+      "poster": "https://image.tmdb.org/t/p/w342/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
+      "overview": "The life of Christ through the eyes of those who encountered him.",
+      "url": "https://www.themoviedb.org/tv/85077"
     }
   ]
 }
