@@ -1,29 +1,29 @@
 {
-  "generated": "2026-12-21T13:21:28.062Z",
-  "day": 354,
+  "generated": "2026-12-22T12:52:19.671Z",
+  "day": 355,
   "movie": {
-    "title": "Mulan",
+    "title": "Indiana Jones and the Last Crusade",
     "safe": true,
-    "cert": "U",
+    "cert": "PG",
     "source": "tmdb-uk",
-    "year": "1998",
-    "plot": "When Imperial China calls one man from every family to defend the empire from invading Huns, a young woman disguises herself as a soldier to take her ailing father’s place. Facing ruthless invaders, brutal training, and the risk of execution if discovered, she must decide who she truly is— and what she’s willing to fight for.",
-    "poster": "https://image.tmdb.org/t/p/w500/jAbexAtB0aSfP5Ay4TpWHARyVnG.jpg",
+    "year": "1989",
+    "plot": "In 1938, an art collector appeals to eminent archaeologist Dr. Indiana Jones to embark on a search for the Holy Grail. Indy learns that a medieval historian has vanished while searching for it, and the missing man is his own father, Dr. Henry Jones Sr.. He sets out to rescue his father by following clues in the old man's notebook, which his father had mailed to him before he went missing. Indy arrives in Venice, where he enlists the help of a beautiful academic, Dr. Elsa Schneider, along with Marcus Brody and Sallah. Together they must stop the Nazis from recovering the power of eternal life and taking over the world!",
+    "poster": "https://image.tmdb.org/t/p/w500/sizg1AU8f8JDZX4QIgE4pjUMBvx.jpg",
     "genre": "",
     "season": null
   },
   "song": {
-    "key": "Billie Eilish-Bad Guy",
+    "key": "Culture Club-Karma Chameleon",
     "safe": true,
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1a/37/d1/1a37d1b1-8508-54f2-f541-bf4e437dda76/19UMGIM05028.rgb.jpg/600x600bb.jpg",
-    "year": "2019",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/64/60/01/646001cb-c2d2-7973-2361-2ed830659724/13ULAIM49270.rgb.jpg/600x600bb.jpg",
+    "year": "1983",
     "v": 4
   },
   "album": {
-    "key": "James Taylor-Sweet Baby James",
+    "key": "Antonio Vivaldi-The Four Seasons",
     "safe": true,
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ed/c3/5a/edc35aac-57d0-44aa-4969-8bb4c13aed52/603497849154.jpg/600x600bb.jpg",
-    "year": "1970",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/86/36/19/86361943-ccdb-c7f4-6c03-d8da70efe537/4895241446191_3000.jpg/600x600bb.jpg",
+    "year": "1993",
     "v": 4
   }
 }
