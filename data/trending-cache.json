@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-22T13:37:53.478Z",
+  "updated": "2026-12-22T20:14:51.805Z",
   "news": [
+    {
+      "title": "Mosaic found at school where Aristotle taught Alexander the Great",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a6c6/live/7b8ac180-fd53-11f1-846a-eb263a05727a.jpg",
+      "published": "12/21/2026, 5:59:27 PM",
+      "desc": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era."
+    },
+    {
+      "title": "Two rides shut down by inspectors day before Glasgow carnival accident",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crjee28d0pn8o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2083/live/58714f40-fb12-11f1-b462-6bbda1ac84cb.jpg",
+      "published": "12/21/2026, 5:15:26 PM",
+      "desc": "The Health and Safety Executive took enforcement action after \"concerns were identified\" with the Lifting Cyclone Twist and XS Miami rides."
+    },
     {
       "title": "Andrew tells court man who ran towards car seemed like a 'hostile threat'",
       "source": "BBC News",
@@ -10,103 +26,224 @@
       "desc": "Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him."
     },
     {
-      "title": "Parents pay tribute to Silver Englefield, five, who died on their wedding day",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxddd7p7gdj1o",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/fe8c/live/24b57230-fd2e-11f1-bbf3-2f61110603a9.png",
-      "published": "12/21/2026, 11:26:55 AM",
-      "desc": "Silver Englefield, five, was found on Tuesday after extensive searches at the wedding venue in Newbury."
-    },
-    {
       "title": "Tina Daheley named as new BBC Breakfast host",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cmy88x125nz7o",
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/b00c/live/66a7f3a0-fd2b-11f1-92be-130b135e015a.jpg",
       "published": "12/21/2026, 11:00:09 AM",
       "desc": "The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty."
-    },
-    {
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
-      "published": "12/21/2026, 10:22:56 AM",
-      "desc": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals."
-    },
-    {
-      "title": "Royal Christmas cards: See the festive photos released by Europe's royal families",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c804wxv7nl65o",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4331/live/31cb07d0-fd26-11f1-83aa-1be806eb3ef7.png",
-      "published": "12/21/2026, 10:11:38 AM",
-      "desc": "There are friendship bracelets, pets and Scandi noir vibes among this year's collection of royal Christmas cards."
     }
   ],
-  "sports": [],
+  "sports": [
+    {
+      "title": "Men's CBB AP Top 25: Kentucky Enters Poll And Makes Rankings History",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/mens-college-basketball/associated-press-kentucky-wildcats-illinois-illini",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/14e8b350-kentuckyh1.jpg?ve=1&tl=1",
+      "published": "12/21/2026, 7:40:11 PM",
+      "desc": "Kentucky has become the first program to be ranked for 1,000 total weeks in the AP Top 25 men's college basketball poll."
+    },
+    {
+      "title": "Inside The Garage: Andretti Hopeful That New Digs Will Set Stage For Success",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/indycar/inside-garage-andretti-new-headquarters-foundation-for-success",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/artboard-1-77.jpg?ve=1&tl=1",
+      "published": "12/21/2026, 7:26:49 PM",
+      "desc": "Will Andretti's spacious new headquarters help set the foundation for future success? Executives and drivers, alike, believe that will be the case."
+    },
+    {
+      "title": "Burnley: Championship club under EFL transfer embargo for filing accounts late",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/e704/live/774cfc80-fd6e-11f1-9a65-0bf1ce1069b4.jpg",
+      "published": "12/21/2026, 7:22:14 PM",
+      "desc": "Burnley are placed under a transfer embargo for filing their annual accounts late."
+    },
+    {
+      "title": "Justin Kramer Keeps Wake Forest Focused On Texas As Matt Entz Takes Over Post-CFP",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/college-football/wake-forest-looks-to-future-under-entz-while-interim-coach-prepares-for-cfp-tussle-with-texas",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/dc0aaf33-3014e00a-gettyimages-2306208754-scaled.jpg?ve=1&tl=1",
+      "published": "12/21/2026, 7:21:54 PM",
+      "desc": "Wake Forest is looking to a future under new coach Matt Entz even while trying to keep the focus on the upcoming College Football Playoff quarterfinal against Texas under interim coach Justin Kramer."
+    },
+    {
+      "title": "Rams Open Davante Adams’ Practice Window Ahead Of Christmas Clash With Seahawks",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/wr-davante-adams-returning-to-practice-with-rams-this-week-hoping-to-play-on-christmas",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/adams1.jpg?ve=1&tl=1",
+      "published": "12/21/2026, 7:07:51 PM",
+      "desc": "Receiver Davante Adams will return to practice for the Los Angeles Rams this week with the hope of playing in a vital game against the Seattle Seahawks on Christmas night."
+    },
+    {
+      "title": "Eliminated at 5-9, Cowboys Face Familiar Questions About Schottenheimer’s Future",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/jerry-jones-next-move-will-be-the-subject-of-rampant-speculation-as-cowboys-miss-playoffs-again",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/gettyimages-2310256253-scaled.jpg?ve=1&tl=1",
+      "published": "12/21/2026, 6:54:47 PM",
+      "desc": "The speculation on Jerry Jones' next move will kick into a higher gear now that the Dallas Cowboys are officially eliminated from playoff contention."
+    },
+    {
+      "title": "Premier League LIVE: Chelsea vs Aston Villa - preview, team news, stats & head-to-head",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/football/live/c68x00pwg0wqt",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/c4a3/live/92525a20-fd69-11f1-83aa-1be806eb3ef7.jpg",
+      "published": "12/21/2026, 6:52:14 PM",
+      "desc": "Follow live text commentary, score updates and match stats from Chelsea vs Aston Villa in the Premier League."
+    },
+    {
+      "title": "Women's CBB AP Top 25: Undefeated Kentucky Reaches No. 5 For 1st Time Since 2013",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/womens-college-basketball/associated-press-poll-kentucky-uconn-ucla-south-carolina",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/kentuckyh1.jpg?ve=1&tl=1",
+      "published": "12/21/2026, 6:06:50 PM",
+      "desc": "Kentucky has moved up to No. 5 in The Associated Press Top 25 women’s basketball poll as the top 10 is reordered by a slew of ranked-ranked matchups."
+    },
+    {
+      "title": "Kentucky becomes the first program with 1,000 weeks ranked in the AP Top 25 men's basketball poll - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/mens-college-basketball/story/_/id/50849635/kentucky-becomes-first-program-1000-weeks-ranked-ap-top-25-men-basketball-poll",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1219/eb7df470-bf32-46ca-95b3-5a061b35ccb5/eb7df470-bf32-46ca-95b3-5a061b35ccb5.jpg",
+      "published": "12/21/2026, 6:03:16 PM",
+      "desc": "Kentucky became the first program to be ranked for 1,000 total weeks in the AP Top 25 men's college basketball poll, when the Wildcats reentered at No. 25."
+    },
+    {
+      "title": "PDC World Darts Championship results: Pizza delivery driver Adam Gawlas makes Czech Republic history",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/4988/live/2aa62240-fd5e-11f1-bba1-1dc7aaef0ea9.jpg",
+      "published": "12/21/2026, 5:52:09 PM",
+      "desc": "Part-time pizza delivery driver Adam Gawlas makes history as he becomes the first player from the Czech Republic to reach the third round of the PDC World Championship."
+    },
+    {
+      "title": "Super Bowl LX streakers fined, banned from future NFL events - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50849544/super-bowl-lx-streakers-fined-banned-nfl-events",
+      "image": "https://a.espncdn.com/photo/2026/1221/r1762882_1296x729_16-9.jpg",
+      "published": "12/21/2026, 5:51:16 PM",
+      "desc": "Two fans who ran on the field during Super Bowl LX have pleaded guilty for their actions, resulting in fines, community service and a ban from future games and events."
+    },
+    {
+      "title": "NFL Week 15 Betting Recap: 'Roller Coaster' Week For Books As Bills Rally",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/nfl-weekend-recap-roller-coaster-week-books-bills-rally-dogs-bark",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/bills-rally_everson_nfl_horizontal.jpg?ve=1&tl=1",
+      "published": "12/21/2026, 5:23:27 PM",
+      "desc": "The public made out well on the Bills' comeback win, but books made up for it when the underdogs came through. Patrick Everson recaps the weekend."
+    },
+    {
+      "title": "Rams WR Davante Adams to return to practice this week - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50849417/rams-wr-davante-adams-return-practice-week",
+      "image": "https://a.espncdn.com/photo/2026/1221/r1762860_1296x729_16-9.jpg",
+      "published": "12/21/2026, 5:21:22 PM",
+      "desc": "Rams WR Davante Adams will return to practice this week with the \"hope that he's going to maybe be able to play on Friday\" against the Seahawks."
+    },
+    {
+      "title": "Kentucky at No. 5 in AP women's poll for 1st time in 13 years - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/womens-college-basketball/story/_/id/50849312/kentucky-no-5-ap-women-poll-1st-13-years",
+      "image": "https://a.espncdn.com/photo/2026/1210/r1758024_1296x729_16-9.jpg",
+      "published": "12/21/2026, 5:10:10 PM",
+      "desc": "Kentucky hit No. 5 in The AP Top 25 women's basketball poll for the first time in 13 years, while the top 4 teams stayed the same with South Carolina at No. 1."
+    },
+    {
+      "title": "Lakers may mount legal challenge amid RSN's possible closure - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50849289/lakers-mount-legal-challenge-amid-rsn-possible-closure",
+      "image": "https://a.espncdn.com/photo/2026/0813/r1701246_1296x729_16-9.jpg",
+      "published": "12/21/2026, 5:10:00 PM",
+      "desc": "The Lakers may be considering a legal challenge against its regional sports network, which may be shuttered by its parent company at the end of December."
+    },
+    {
+      "title": "Beau Greaves: How the 22-year-old darts player has seen her stock rise",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/1810/live/d9864300-fd4d-11f1-846a-eb263a05727a.jpg",
+      "published": "12/21/2026, 4:22:08 PM",
+      "desc": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey."
+    },
+    {
+      "title": "Sale set sail, Itoje's retro role and a dual-sport draw - Prem talking points",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/rugby-union/articles/c9p881lynx65o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/eee1/live/fc3c1c30-fd43-11f1-857b-116d6e26972c.png",
+      "published": "12/21/2026, 2:52:12 PM",
+      "desc": "An action-packed round of Prem Rugby has tightened up the top-four race and thrown up some stellar scores."
+    },
+    {
+      "title": "Wimbledon tennis site expansion: Plans to go ahead despite appeal",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/news/articles/c5744lry7g0po",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4cf8/live/ce0e6320-6633-11f0-af20-030418be2ca5.jpg",
+      "published": "12/21/2026, 2:52:09 PM",
+      "desc": "The All England Club wants to build 38 new tennis courts and an 8,000-seat stadium in Wimbledon."
+    }
+  ],
   "tech": [
     {
-      "title": "New plastic Javelin Land Speeders swoop into the Horus Heresy - Warhammer Community",
-      "source": "Warhammer-community.com",
-      "url": "https://www.warhammer-community.com/articles/qed6k3lc/new-plastic-javelin-land-speeders-swoop-into-the-horus-heresy",
-      "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/thh_javelinreveal-dec21-2-share-4gytqwn3qf.jpg",
-      "published": "12/21/2026, 1:57:30 PM",
-      "desc": "Get your first look at the new Legiones Astartes kit for the Age of Darkness."
+      "title": "Nintendo kicks off new \"Play the Hits\" sale for Switch 2 and Switch - Nintendo Everything",
+      "source": "Nintendoeverything.com",
+      "url": "https://nintendoeverything.com/nintendo-kicks-off-new-play-the-hits-sale-for-switch-2-and-switch/",
+      "image": "https://nintendoeverything.com/wp-content/uploads/Nintendo-Switch-2-Switch-Play-the-Hits-sale.jpg",
+      "published": "12/21/2026, 5:39:01 PM",
+      "desc": "New 2026 Nintendo Play the Hits sale for Switch 2 and Switch includes deals on a ton of popular games."
     },
     {
-      "title": "50+ PS5 Games to Buy in PS Store's Massive January Sale - Push Square",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/features/50plus-ps5-games-to-buy-in-ps-stores-massive-january-sale",
-      "image": "https://images.pushsquare.com/b7a3e1cb7889a/1280x720.jpg",
-      "published": "12/21/2026, 1:00:00 PM",
-      "desc": "Prepare those wallets"
+      "title": "The 10 Worst Games Of 2026 According To Metacritic - Kotaku",
+      "source": "Kotaku",
+      "url": "https://kotaku.com/the-10-worst-games-of-2026-according-to-metacritic-2001010765",
+      "image": "https://kotaku.com/app/uploads/2026/12/worst-games-2026-kotaku.jpg",
+      "published": "12/21/2026, 5:30:36 PM",
+      "desc": "The worst-reviewed games this year include Code Violet, Agefield High, and Samson"
     },
     {
-      "title": "ASUS teases new ROG Zephyrus gaming laptops for CES 2027 - VideoCardz.com",
-      "source": "Videocardz.com",
-      "url": "https://videocardz.com/newz/asus-teases-new-rog-zephyrus-gaming-laptops-for-ces-2027",
-      "image": "https://cdn.videocardz.com/1/2026/12/1d12d.webp",
-      "published": "12/21/2026, 12:27:50 PM",
-      "desc": "ASUS will present its next Zephyrus gaming laptops on January 5. The teaser does not confirm which processors or graphics chips the 2027 models will use."
+      "title": "Google releases Antigravity app on Android and iPhone - 9to5Google",
+      "source": "9to5google.com",
+      "url": "http://9to5google.com/2026/12/21/google-antigravity-android-iphone/",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-antigravity-mobile-cover-a.jpg?quality=82&strip=all&resize=1200,628",
+      "published": "12/21/2026, 4:52:00 PM",
+      "desc": "Following the Googlebook launch in October, Google Antigravity is now available on Android and iOS."
     },
     {
-      "title": "Donkey Kong '94's Long-Awaited Game Boy Color Fan Remaster Arrives This Christmas - Time Extension",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeWozMzM1X3RyWHFDb0Y4eHp0LVdUek5aMHVsdDZqX2h4Q2NFaW9DOGY1SklYQkw4bFpPc2dGR01qNFlQLU15SzdSTTFiQ2l0dHhhWkFkaDYzSy03ckx5dExmYkM5WmpXZEdOdC1IZENmR1QxOEEwbFN5YUJzd0FRVTRUd1dnN2U2aG1Gaml2eEpXQkMyYUphT2hiZ2ZDaWI3TC02d3VmQThoZE5XZWQ3aC1FeFEyTmpTQTl0UGtjSQ?oc=5",
-      "image": "",
-      "published": "12/21/2026, 12:00:00 PM",
-      "desc": ""
-    },
-    {
-      "title": "GTA 6 PC Port Vodka 0.9.0 Improves Frame Pacing & Reduces Stutters - DSOGaming",
-      "source": "DSOGaming",
-      "url": "https://www.dsogaming.com/videotrailer-news/gta-6-pc-port-vodka-0-9-0-improves-frame-pacing-reduces-stutters/",
-      "image": "",
-      "published": "12/21/2026, 11:48:10 AM",
-      "desc": ""
-    },
-    {
-      "title": "The 50 best games of 2026 - Polygon.com",
+      "title": "Sony Surprises PS5 Fans With Huge Last-Minute Gaming Sale - Polygon.com",
       "source": "Polygon",
-      "url": "https://www.polygon.com/best-games-2026/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/polygon-50-best-games-of-the-year-2026.jpg?w=1600&h=900&fit=crop",
-      "published": "12/21/2026, 11:01:17 AM",
-      "desc": "Despite the Grand Theft Auto 6 of it all, 2026 was a pivotal year for new games, where creativity stood out more than ever."
+      "url": "https://www.polygon.com/playstation-store-ps5-winter-sale-best-games-discount-sony/",
+      "image": "",
+      "published": "12/21/2026, 4:11:15 PM",
+      "desc": ""
     },
     {
-      "title": "New Xbox Elite Controller will get customizable faceplates, official renders here - Windows Central",
-      "source": "Windows Central",
-      "url": "https://www.windowscentral.com/gaming/xbox/the-xbox-elite-controller-series-3-to-have-customizable-faceplates-here-are-the-first-three-official-renders",
-      "image": "https://cdn.mos.cms.futurecdn.net/C3EqLW3iyKWFEJNYXUSaaR-1920-80.jpg",
-      "published": "12/21/2026, 10:00:00 AM",
-      "desc": "Our sources recently shared renders of upcoming customizable Xbox Elite Controller Series 3 options, suggesting a reveal and release date might be imminent."
+      "title": "Specialized Demo 11 vs. Raaw Yalla V2: What Does an Extra $3,500 Get You on the Trail? - Pinkbike",
+      "source": "Pinkbike.com",
+      "url": "https://www.pinkbike.com/news/review-specialized-demo-11-vs-raaw-yalla-v2-what-does-an-extra-3500-get-you-on-the-trail.html",
+      "image": "",
+      "published": "12/21/2026, 4:00:00 PM",
+      "desc": ""
     },
     {
-      "title": "Samsung wants Galaxy owners who keep phones for 3+ years to look forward to their next one - Android Authority",
-      "source": "Android Authority",
-      "url": "https://www.androidauthority.com/samsung-next-galaxy-existing-owners-priority-3748631/",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2026/02/Samsung-Galaxy-S26-S26-Plus-S26-Ultra-stood-up-side-angle.jpg",
-      "published": "12/21/2026, 9:11:00 AM",
-      "desc": "Samsung's new MX chief says existing Galaxy owners are first priority for the next Galaxy, as people now keep phones for over three years."
+      "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates - The Verge",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/elite3.jpg?quality=90&strip=all&crop=0,10.752375412061,100,78.495249175877",
+      "published": "12/21/2026, 3:45:26 PM",
+      "desc": "According to leaked renders, Microsoft’s upcoming Xbox Elite 3 controller will feature swappable faceplates so you can customize the gamepad’s appearance."
+    },
+    {
+      "title": "Tim Sweeney Digs Himself A Deeper Hole, Attempting To Explain A Hypocritical Stance On AI - Kotaku",
+      "source": "Kotaku",
+      "url": "https://kotaku.com/tim-sweeney-digs-himself-a-deeper-hole-attempting-to-explain-a-hypocritical-stance-on-ai-2001011653",
+      "image": "https://kotaku.com/app/uploads/2026/10/marvel-fortnite.jpg",
+      "published": "12/21/2026, 3:30:16 PM",
+      "desc": "You can't train your AI on Fortnite, but Epic can sure make Fortnite using trained AIs"
+    },
+    {
+      "title": "Messages got two feature upgrades it really needed in iOS 27 - 9to5Mac",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/21/messages-got-two-feature-upgrades-it-really-needed-in-ios-27/",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/messages-app-icon-ios-27.jpg?quality=82&strip=all&resize=1200,628",
+      "published": "12/21/2026, 3:20:00 PM",
+      "desc": "iOS 27 introduced a wide variety of new features across many Apple apps, including Messages. Here are two recent upgrades..."
     }
   ],
   "education": [
@@ -214,21 +351,21 @@
     },
     {
       "rank": 5,
-      "title": "This is England",
-      "artist": "Danny Bones",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/71/ba/c5/71bac540-21ea-a1f6-5bde-cfc294133dac/838.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/d2/02/0fd20281-e9c8-8783-5693-99b2a9e7da7c/mzaf_769906205805582578.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/this-is-england/1854449184?i=1854449185&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Danny%20Bones%20This%20is%20England"
-    },
-    {
-      "rank": 6,
       "title": "Babydoll",
       "artist": "Jamie Miller",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/15/d2/e615d28f-70b5-e43a-b3c8-460dca39c9e5/26UMGIM97516.rgb.jpg/300x300bb.jpg",
       "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/0f/a6/4c0fa6ea-c3d4-cfe3-8ceb-11dfffb2f53b/mzaf_131464960054833274.plus.aac.p.m4a",
       "appleUrl": "https://music.apple.com/gb/album/babydoll/6794168372?i=6794168373&uo=4",
       "searchUrl": "https://www.youtube.com/results?search_query=Jamie%20Miller%20Babydoll"
+    },
+    {
+      "rank": 6,
+      "title": "This is England",
+      "artist": "Danny Bones",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/71/ba/c5/71bac540-21ea-a1f6-5bde-cfc294133dac/838.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/d2/02/0fd20281-e9c8-8783-5693-99b2a9e7da7c/mzaf_769906205805582578.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/this-is-england/1854449184?i=1854449185&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Danny%20Bones%20This%20is%20England"
     },
     {
       "rank": 7,
@@ -268,24 +405,15 @@
     },
     {
       "rank": 11,
-      "title": "Let's Raise a Glass",
-      "artist": "The Hawkstone Farmers Choir",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/03/f3/fd/03f3fdcc-c963-f07b-3fd0-f104f50e5f0a/711641279419.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/3c/22/a33c22e3-e591-0f2d-a3cf-10278a90db4e/mzaf_6295786402044165394.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/lets-raise-a-glass/6835438444?i=6835438575&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=The%20Hawkstone%20Farmers%20Choir%20Let's%20Raise%20a%20Glass"
+      "title": "Driving Home for Christmas",
+      "artist": "Chris Rea",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ca/6d/f4/ca6df4b3-133c-5771-2fde-25cfd9a3efd5/190295711870.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/20/ce/2f20ce56-ccc4-3fc6-1c94-3938f976b1a8/mzaf_12385550023208979964.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/driving-home-for-christmas/1309541739?i=1309544023&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Chris%20Rea%20Driving%20Home%20for%20Christmas"
     },
     {
       "rank": 12,
-      "title": "Merry Christmas",
-      "artist": "Ed Sheeran & Elton John",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f4/22/23/f42223bc-9636-239d-83ba-95313f0c3f8a/190296347870.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/6a/a3/b46aa311-549e-2a44-775f-a28690525a69/mzaf_12409963967713336352.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/merry-christmas/1597450880?i=1597450885&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Ed%20Sheeran%20%26%20Elton%20John%20Merry%20Christmas"
-    },
-    {
-      "rank": 13,
       "title": "Last Christmas (Single Version)",
       "artist": "Wham!",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/300x300bb.jpg",
@@ -294,7 +422,7 @@
       "searchUrl": "https://www.youtube.com/results?search_query=Wham!%20Last%20Christmas%20(Single%20Version)"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "title": "Fairytale of New York (feat. Kirsty MacColl)",
       "artist": "The Pogues",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/8d/a1/148da1d9-e819-325e-f3ff-598e8c6448ac/s06.hbzohdue.jpg/300x300bb.jpg",
@@ -303,13 +431,22 @@
       "searchUrl": "https://www.youtube.com/results?search_query=The%20Pogues%20Fairytale%20of%20New%20York%20(feat.%20Kirsty%20MacColl)"
     },
     {
+      "rank": 14,
+      "title": "Let's Raise a Glass",
+      "artist": "The Hawkstone Farmers Choir",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/03/f3/fd/03f3fdcc-c963-f07b-3fd0-f104f50e5f0a/711641279419.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/3c/22/a33c22e3-e591-0f2d-a3cf-10278a90db4e/mzaf_6295786402044165394.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/lets-raise-a-glass/6835438444?i=6835438575&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=The%20Hawkstone%20Farmers%20Choir%20Let's%20Raise%20a%20Glass"
+    },
+    {
       "rank": 15,
-      "title": "Grease",
-      "artist": "Frankie Valli",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/25/d5/dc/25d5dc67-bf45-6e42-510e-bcf6bcee1cda/00602547377951.rgb.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/20/da/fb20da1e-0fd0-ec8f-5144-f99e4c8e80a3/mzaf_10525392571761001814.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/grease/1440844625?i=1440844630&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Frankie%20Valli%20Grease"
+      "title": "Merry Christmas",
+      "artist": "Ed Sheeran & Elton John",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f4/22/23/f42223bc-9636-239d-83ba-95313f0c3f8a/190296347870.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/6a/a3/b46aa311-549e-2a44-775f-a28690525a69/mzaf_12409963967713336352.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/merry-christmas/1597450880?i=1597450885&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Ed%20Sheeran%20%26%20Elton%20John%20Merry%20Christmas"
     }
   ],
   "movies": [
@@ -351,15 +488,6 @@
     },
     {
       "rank": 5,
-      "title": "I Play Rocky",
-      "year": "2026",
-      "cert": "12A",
-      "poster": "https://image.tmdb.org/t/p/w342/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
-      "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
-      "url": "https://www.themoviedb.org/movie/1286656"
-    },
-    {
-      "rank": 6,
       "title": "The Cat in the Hat",
       "year": "2026",
       "cert": "PG",
@@ -368,16 +496,16 @@
       "url": "https://www.themoviedb.org/movie/1117898"
     },
     {
-      "rank": 7,
-      "title": "Ramayana: Rise of a Legend",
+      "rank": 6,
+      "title": "I Play Rocky",
       "year": "2026",
       "cert": "12A",
-      "poster": "https://image.tmdb.org/t/p/w342/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
-      "overview": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
-      "url": "https://www.themoviedb.org/movie/656908"
+      "poster": "https://image.tmdb.org/t/p/w342/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+      "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+      "url": "https://www.themoviedb.org/movie/1286656"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "Wildwood",
       "year": "2026",
       "cert": "12A",
@@ -386,7 +514,34 @@
       "url": "https://www.themoviedb.org/movie/791523"
     },
     {
+      "rank": 8,
+      "title": "Jumanji: Open World",
+      "year": "2026",
+      "cert": "12A",
+      "poster": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+      "url": "https://www.themoviedb.org/movie/1260649"
+    },
+    {
       "rank": 9,
+      "title": "Ramayana: Rise of a Legend",
+      "year": "2026",
+      "cert": "12A",
+      "poster": "https://image.tmdb.org/t/p/w342/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
+      "overview": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+      "url": "https://www.themoviedb.org/movie/656908"
+    },
+    {
+      "rank": 10,
+      "title": "The Angry Birds Movie 3",
+      "year": "2026",
+      "cert": "U",
+      "poster": "https://image.tmdb.org/t/p/w342/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+      "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
+      "url": "https://www.themoviedb.org/movie/1300926"
+    },
+    {
+      "rank": 11,
       "title": "Bad Day",
       "year": "2026",
       "cert": "12",
@@ -398,21 +553,30 @@
   "tv": [
     {
       "rank": 1,
-      "title": "VisionQuest",
-      "year": "2026",
-      "cert": "12",
-      "poster": "https://image.tmdb.org/t/p/w342/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
-      "overview": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
-      "url": "https://www.themoviedb.org/tv/213375"
-    },
-    {
-      "rank": 2,
       "title": "Harry Potter",
       "year": "2026",
       "cert": "12",
       "poster": "https://image.tmdb.org/t/p/w342/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
       "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
       "url": "https://www.themoviedb.org/tv/224377"
+    },
+    {
+      "rank": 2,
+      "title": "The Simpsons",
+      "year": "1989",
+      "cert": "12",
+      "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
+      "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
+      "url": "https://www.themoviedb.org/tv/456"
+    },
+    {
+      "rank": 3,
+      "title": "Ranma1/2",
+      "year": "2024",
+      "cert": "12",
+      "poster": "https://image.tmdb.org/t/p/w342/cDThx8yRYbdPOSgHbjihS4q7GYc.jpg",
+      "overview": "Akane Tendo meets her new fiancé, Ranma Saotome, a martial arts prodigy with a twist: he magically transforms into a girl upon touching cold water.",
+      "url": "https://www.themoviedb.org/tv/259140"
     }
   ]
 }
