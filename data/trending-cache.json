@@ -1,13 +1,29 @@
 {
-  "updated": "2026-12-23T16:20:59.757Z",
+  "updated": "2026-12-23T21:50:55.460Z",
   "news": [
+    {
+      "title": "Joanne Young: Police hunt seventh suspect after six men jailed",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/38da/live/d85f3800-fe25-11f1-8a12-ff4890b186c7.jpg",
+      "published": "12/22/2026, 6:03:44 PM",
+      "desc": "Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation."
+    },
+    {
+      "title": "Pair jailed for stealing cars worth £2.6m to ship to UAE",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c61wr0jjdzp7o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ac79/live/8bd97b80-fe2f-11f1-a896-2bc67ff33f80.png",
+      "published": "12/22/2026, 5:41:51 PM",
+      "desc": "Youcef Zourdani and Bilal Owaid cherry-picked cars - mostly new Land Rovers, Toyotas and Lexus - in supermarket car parks and on London roads."
+    },
     {
       "title": "Six members of Diego Maradona's medical team guilty of contributing to his death",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o",
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
       "published": "12/22/2026, 3:23:32 PM",
-      "desc": "The court has found six members of Maradona's medical team criminally responsible for his death in 2020."
+      "desc": "Maradona died while recovering at home from brain surgery to remove a blood clot."
     },
     {
       "title": "Christmas 1p supermarket vegetable sale causes anger among farmers",
@@ -18,87 +34,224 @@
       "desc": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs."
     },
     {
-      "title": "Man convicted of threatening Andrew Mountbatten-Windsor",
+      "title": "Trump confirms deal to sell Red Cross building to Trump library foundation",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw200mzxd5y2o",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/55d8/live/e02afd60-fe18-11f1-8a12-ff4890b186c7.jpg",
-      "published": "12/22/2026, 2:59:36 PM",
-      "desc": "Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May."
-    },
-    {
-      "title": "Avengers: Doomsday post-credits scene added to all screenings after outcry",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwy7780gjj2do",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3484/live/c5763f50-fdf2-11f1-aeca-836e7cd560a6.jpg",
-      "published": "12/22/2026, 12:51:13 PM",
-      "desc": "Many viewers were angered that the scene was only shown on screens branded as Disney's premium format."
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/31c1/live/54116960-fdf8-11f1-aeca-836e7cd560a6.jpg",
+      "published": "12/22/2026, 12:33:53 PM",
+      "desc": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
     }
   ],
-  "sports": [],
+  "sports": [
+    {
+      "title": "Football gossip: Amad, Osimhen, Balogun, Manzambi, Amass, Gittens, Ait-Nouri",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/29ff/live/6893cb20-fe49-11f1-b462-6bbda1ac84cb.png",
+      "published": "12/22/2026, 9:37:14 PM",
+      "desc": "Sunderland want to re-sign Amad Diallo, Victor Osimhen is interested in joining Manchester United, Johan Manzambi is attracting clubs across Europe, plus more."
+    },
+    {
+      "title": "Titans induct Chris Johnson into Ring of Honor at his home - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50861587/titans-induct-chris-johnson-ring-honor-home",
+      "image": "https://a.espncdn.com/photo/2026/0911/r1715062_1296x729_16-9.jpg",
+      "published": "12/22/2026, 9:17:03 PM",
+      "desc": "The Titans inducted former running back Chris Johnson into their ring of honor last week at his home in Orlando, Florida, the team announced Tuesday."
+    },
+    {
+      "title": "Sources - North Carolina finalizing Austin Thomas hire as GM - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50861509/sources-north-carolina-finalizing-austin-thomas-hire-gm",
+      "image": "https://a.espncdn.com/photo/2024/1201/r1422223_1296x729_16-9.jpg",
+      "published": "12/22/2026, 9:09:57 PM",
+      "desc": "North Carolina is finalizing a multi-year deal to hire Austin Thomas as general manager for the Tar Heels' football program, sources confirmed to ESPN."
+    },
+    {
+      "title": "Brook to come out of retirement to face Eubank in Manchester",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/efb0/live/dd9bcfd0-fb1f-11f1-bded-df1e127ae3b6.png",
+      "published": "12/22/2026, 8:52:07 PM",
+      "desc": "Former world champion Kell Brook comes out of retirement to face fellow Briton Chris Eubank Jr at Manchester's AO Arena on 6 March."
+    },
+    {
+      "title": "Ipswich Town: England assistant Anthony Barry close to Portman Road job",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/28fe/live/cb029730-fe41-11f1-8688-0350b5f56099.jpg",
+      "published": "12/22/2026, 8:52:05 PM",
+      "desc": "Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach."
+    },
+    {
+      "title": "Ivan Toney: Man Utd consider move for Al-Ahli's England striker",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/df5d/live/d65ac890-fe3d-11f1-956f-bf3173795f07.jpg",
+      "published": "12/22/2026, 8:22:08 PM",
+      "desc": "England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window."
+    },
+    {
+      "title": "Mike Vrabel says he backs Tommy DeVito agent Sean Stellato - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50860972/mike-vrabel-says-backs-tommy-devito-agent-sean-stellato",
+      "image": "https://a.espncdn.com/photo/2026/1222/r1763360_1296x729_16-9.jpg",
+      "published": "12/22/2026, 8:14:35 PM",
+      "desc": "Patriots coach Mike Vrabel says the organization is happy to have Sean Stellato, the agent for QB Tommy DeVito, around the team."
+    },
+    {
+      "title": "Diana Taurasi, Derrick Rose among 1st-time Naismith HOF candidates - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50860920/diana-taurasi-derrick-rose-1st-naismith-hof-candidates",
+      "image": "https://a.espncdn.com/photo/2026/1221/r1763027_1296x729_16-9.jpg",
+      "published": "12/22/2026, 8:09:47 PM",
+      "desc": "Former No. 1 overall picks and league MVPs Diana Taurasi and Derrick Rose headline the list of first-time candidates for the Basketball Hall of Fame."
+    },
+    {
+      "title": "Kevin Durant's signature Nike shoes through the years - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50860515/kevin-durant-nike-signature-shoes",
+      "image": "https://a.espncdn.com/photo/2026/1222/r1763333_1296x729_16-9.jpg",
+      "published": "12/22/2026, 8:02:00 PM",
+      "desc": "Here's a look back at the 19 signature kicks the now-concluded partnership between the star forward and Nike produced."
+    },
+    {
+      "title": "Luis Rubiales sexual assault conviction upheld by Spain's Supreme Court",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/news/articles/ck799nqplw8eo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg",
+      "published": "12/22/2026, 7:52:07 PM",
+      "desc": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final."
+    },
+    {
+      "title": "Jerry Jones talks Cowboys being eliminated, Schottenheimer - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50860765/jerry-jones-talks-cowboys-being-eliminated-schottenheimer",
+      "image": "https://a.espncdn.com/photo/2026/1222/r1763346_1296x729_16-9.jpg",
+      "published": "12/22/2026, 7:46:26 PM",
+      "desc": "When Jerry Jones named Brian Schottenheimer as the 10th coach in Cowboys history in 2025, he acknowledged it was risky to hire a first-time head coach."
+    },
+    {
+      "title": "The Panthers Are Surging. Just How Good Have They Been, And What Does It Mean?",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/panthers-bryce-young-nfl-playoff-picture",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/16x9-36.jpg?ve=1&tl=1",
+      "published": "12/22/2026, 7:40:47 PM",
+      "desc": "We put the Panthers' recent success into context, as we find out what it could mean for their playoff run and beyond."
+    },
+    {
+      "title": "PDC World Darts Championship results: Justin Hood beats Danny Noppert for second successive year",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/8247/live/4e74c090-fe27-11f1-8a12-ff4890b186c7.jpg",
+      "published": "12/22/2026, 6:37:10 PM",
+      "desc": "Justin Hood beats Dutchman Danny Noppert for the second successive year in the PDC World Championship second round."
+    },
+    {
+      "title": "NFL Places Ravens WR Rashod Bateman On Commissioner’s Exempt List",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/ravens-wr-rashod-bateman-barred-from-games-and-practices-after-georgia-domestic-violence-indictment",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/ravens.jpg?ve=1&tl=1",
+      "published": "12/22/2026, 6:25:07 PM",
+      "desc": "The NFL has banned Baltimore Ravens receiver Rashod Bateman from games and practice following an indictment in a Georgia domestic violence case."
+    },
+    {
+      "title": "Kevin Durant's attorney rips Nike for improper termination - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50859478/kevin-durant-attorney-rips-nike-improper-termination",
+      "image": "https://a.espncdn.com/photo/2026/0424/r1648724_1296x729_16-9.jpg",
+      "published": "12/22/2026, 5:55:07 PM",
+      "desc": "An attorney for Kevin Durant called out Nike for \"improperly terminating a legend\" one day after the shoe company ended its lifetime deal with the Rockets star."
+    },
+    {
+      "title": "Daniel Jones Reportedly Set To Start For Falcons In Week 16 vs. Buccaneers",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/daniel-jones-atlanta-falcons-andy-dalton-tampa-bay-buccaneers",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/jonesh1.jpg?ve=1&tl=1",
+      "published": "12/22/2026, 5:30:53 PM",
+      "desc": "After spending the past three weeks on the Atlanta Falcons’ practice squad, Daniel Jones is set to start Sunday against the Tampa Bay Buccaneers."
+    },
+    {
+      "title": "QB Stock Market Week 16: Bryce Young Is A Star. Why Isn't Joe Burrow Shining?",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/qb-stock-market-week-16-bryce-young-star-why-isnt-joe-burrow-shining",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/50e25527-16x9-qb-stockmar.jpg?ve=1&tl=1",
+      "published": "12/22/2026, 5:25:29 PM",
+      "desc": "Bryce Young is who we thought he was. Is Jayden Daniels? Who is Anthony Richardson? Here are Henry McKenna's latest QB rankings."
+    },
+    {
+      "title": "Sam Kerr transfer: Chelsea's record scorer returns on permanent deal",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/f3db/live/46767eb0-fe22-11f1-8a12-ff4890b186c7.jpg",
+      "published": "12/22/2026, 4:52:07 PM",
+      "desc": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club."
+    }
+  ],
   "tech": [
     {
-      "title": "Xbox is down, stopping users from signing in and playing games - The Verge",
+      "title": "21 New Mountain Bikes and eMTBs That May Tempt You in 2027 - Pinkbike",
+      "source": "Pinkbike.com",
+      "url": "https://www.pinkbike.com/news/22-new-bikes-and-ebikes-that-may-tempt-you-in-2027.html",
+      "image": "https://ep1.pinkbike.org/p4pb23260043/p4pb23260043.jpg",
+      "published": "12/22/2026, 7:08:19 PM",
+      "desc": "Not too many tea leaves were harmed in the making of this article."
+    },
+    {
+      "title": "Adam Cole's Top 10 Games of 2026 - Giant Bomb",
+      "source": "Giantbomb.com",
+      "url": "https://giantbomb.com/articles/adam-coles-top-10-games-of-2026",
+      "image": "https://media.giantbomb.com/media--file--ac-12-10-2026.png",
+      "published": "12/22/2026, 7:00:00 PM",
+      "desc": "Adam Cole's Top 10 Games of 2026 - A guest list for GiantBomb.com's 2026 Game of the Year extravaganza."
+    },
+    {
+      "title": "GTA VI’s Best Ending Is Better Than Its Worst Chapter - Aftermath",
+      "source": "Aftermath.site",
+      "url": "https://aftermath.site/gta-6-grand-theft-auto-vi-ending/",
+      "image": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/gta-6-jason-lucia-tree.jpg",
+      "published": "12/22/2026, 5:57:19 PM",
+      "desc": "GTA VI isn't without its faults"
+    },
+    {
+      "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026 - The Verge",
       "source": "The Verge",
-      "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&strip=all&crop=0%2C10.728364100735%2C100%2C78.54327179853&w=1200",
-      "published": "12/22/2026, 1:07:33 PM",
-      "desc": "Xbox Live is currently experiencing a “major” outage that’s leaving players unable to sign into their accounts and play games."
+      "url": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Big-Walk-Press-Image-Header.jpg?quality=90&strip=all&crop=0%2C10.719220880748%2C100%2C78.561558238503&w=1200",
+      "published": "12/22/2026, 5:49:44 PM",
+      "desc": "Steam’s Winter Sale runs through January 4th, offering PC gamers a chance to save on everything from Big Walk and 007 First Light to Marathon and Queen’s Domain."
     },
     {
-      "title": "DNA Design DK-87 Upgrade Kit For Age Of The Primes Micronus Prime - TFW2005",
-      "source": "Tfw2005.com",
-      "url": "https://news.tfw2005.com/2026/12/22/dna-design-dk-87-upgrade-kit-for-age-of-the-primes-micronus-prime-580830",
-      "image": "",
-      "published": "12/22/2026, 1:03:59 PM",
-      "desc": ""
-    },
-    {
-      "title": "The Arc browser is dead. It’s also everywhere - The Verge",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25631539/STK283_ARC_BROWSER.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "published": "12/22/2026, 1:00:00 PM",
-      "desc": "After more than five years, The Browser Company’s first product has died. Now, products like Dia, Ardia, Cra, Zen, and others aim to replace it."
-    },
-    {
-      "title": "Watch the final part of Astartes II in just two days - Warhammer Community",
-      "source": "Warhammer-community.com",
-      "url": "https://www.warhammer-community.com/articles/qvob8cze/watch-the-final-part-of-astartes-ii-in-just-two-days",
-      "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/whplus-dec22-2-share_new-qwcgl4ckl4.jpg",
-      "published": "12/22/2026, 12:55:56 PM",
-      "desc": "A look ahead at this week’s upcoming Warhammer TV episodes."
-    },
-    {
-      "title": "Lost your wallet? A $20,000 robot could help with that - Fox News",
-      "source": "Fox News",
-      "url": "https://www.foxnews.com/tech/lost-wallet-20000-robot-could-help",
-      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/voxel-home-robot-plants-1.jpg",
-      "published": "12/22/2026, 12:17:51 PM",
-      "desc": "A New York City robotics company, Tuesday Labs, opens reservations for its $20,000 Voxel home robot that tidies rooms and finds lost wallets."
-    },
-    {
-      "title": "PlayStation dunked on after asking players which games they remember unwrapping at Christmas, apparently forgetting it's ending production of discs - Eurogamer.net",
-      "source": "Eurogamer.net",
-      "url": "https://www.eurogamer.net/playstation-germany-x-post-deleted-christmas-tree-disc-memories",
-      "image": "https://assetsio.gnwcdn.com/sony-ps5-discs.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "published": "12/22/2026, 11:58:30 AM",
-      "desc": "Christmas is a time for evoking fond memories! And then in Sony's case, realising you're threatening those memories and rapidly trying to save face"
-    },
-    {
-      "title": "Twitch Streamer xQc Accused Of Vibe-Coding Rip-Off Of Unreleased Indie Game After Playing Its Steam Demo - Kotaku",
-      "source": "Kotaku",
-      "url": "https://kotaku.com/twitch-streamer-xqc-accused-of-vibe-coding-rip-off-indie-game-steam-demo-2001012132",
-      "image": "https://kotaku.com/app/uploads/2026/12/XQCs-vibecoded-version-of-Basement-To-The-Sky-Twitch-1200x675.jpg",
-      "published": "12/22/2026, 11:38:48 AM",
-      "desc": "The dev behind Basement to the Sky stated they are 'really disappointed and stressed out' after watching the streamer"
-    },
-    {
-      "title": "Can Microsoft Finally ‘De-Enshittify’ Windows 11? - Gizmodo",
+      "title": "iPhone 18, iPhone 18e, and iPhone Air 2 Designs Revealed in Massive Leak - Gizmodo",
       "source": "Gizmodo.com",
-      "url": "https://gizmodo.com/microsoft-windows-11-fixes-2000854273",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Windows-11-Laptop-Recycle-Bin-1200x675.jpg",
-      "published": "12/22/2026, 11:00:00 AM",
-      "desc": "This was a massive year for Windows 11 improvements, but Microsoft has more to do to build back trust among PC gamers, workers, and beyond."
+      "url": "https://gizmodo.com/iphone-18-leak-iphone-18e-iphone-air-2-2000855205",
+      "image": "https://gizmodo.com/app/uploads/2026/03/Apple-iPhone-17e-18-1200x675.jpg",
+      "published": "12/22/2026, 5:30:55 PM",
+      "desc": "A massive design leak is giving us a peek at the iPhone 18, iPhone 18e, and iPhone Air 2 months ahead of schedule."
+    },
+    {
+      "title": "Castlevania Artist Ayami Kojima Is Re-Teaming With Koji Igarashi For Bloodstained: The Scarlet Engagement Art - Game Informer",
+      "source": "Gameinformer.com",
+      "url": "https://gameinformer.com/exclusive/2026/12/22/castlevania-artist-ayami-kojima-is-re-teaming-with-koji-igarashi-for",
+      "image": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/12/21/11e65383/bloodstained-keyartheader.jpg.webp",
+      "published": "12/22/2026, 4:55:00 PM",
+      "desc": "Ayami Kojima did the iconic character art for games like Castlevania: Symphony of the Night and Aris of Sorrow, and she has drawn new art for the Bloodstained sequel. - Game Informer"
+    },
+    {
+      "title": "Apple Expected to Release These 18 New Products Next Year - MacRumors",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/22/18-new-apple-products-coming-next-year/",
+      "image": "https://images.macrumors.com/t/bk2N_fO8Kkb58OMudH1Nzd1LgGI=/2048x/article-new/2026/01/Apple-Event-Logo.jpeg",
+      "published": "12/22/2026, 4:30:52 PM",
+      "desc": "Following a jam-packed September to December that saw Apple unveil the iPhone Duo, HomeView, MacBook Pro with PROLED XDR display, new (RED) products,..."
+    },
+    {
+      "title": "Exclusive: A closer look at One UI 9.5's upcoming AI-powered Proactive Assistance feature - SamMobile",
+      "source": "SamMobile",
+      "url": "https://www.sammobile.com/news/samsung-ai-powered-proactive-assistance-feature-closer-look/",
+      "image": "https://www.sammobile.com/wp-content/uploads/2026/11/One-UI-9-vs-One-UI-9.5.jpg",
+      "published": "12/22/2026, 4:17:00 PM",
+      "desc": "Samsung's upcoming feature in One UI 9.5 called Proactive Assistance appears to use Gemini to analyse notifications and suggest actions."
     }
   ],
   "education": [
@@ -170,21 +323,21 @@
   "music": [
     {
       "rank": 1,
-      "title": "Touched by the BBC",
-      "artist": "Crewkerne Gazette",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/77/00/397700c9-7feb-60e0-79fd-03e169251e3d/artwork.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/bd/1f/2fbd1f60-23e4-61c7-8c41-fa5387ec3bbd/mzaf_530513835571479.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/touched-by-the-bbc/6842685661?i=6842685662&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Crewkerne%20Gazette%20Touched%20by%20the%20BBC"
-    },
-    {
-      "rank": 2,
       "title": "Christmassy",
       "artist": "Staying Relevant & Florrie Bark",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/70/6b/36/706b36bb-a998-893e-d4a4-e2a16590fe9e/131257.jpg/300x300bb.jpg",
       "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/2a/3d/d02a3d61-9a0b-ee69-e01f-95e538adf4cc/mzaf_3357850501842964570.plus.aac.p.m4a",
       "appleUrl": "https://music.apple.com/gb/album/christmassy/6840085178?i=6840085181&uo=4",
       "searchUrl": "https://www.youtube.com/results?search_query=Staying%20Relevant%20%26%20Florrie%20Bark%20Christmassy"
+    },
+    {
+      "rank": 2,
+      "title": "Touched by the BBC",
+      "artist": "Crewkerne Gazette",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/77/00/397700c9-7feb-60e0-79fd-03e169251e3d/artwork.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/bd/1f/2fbd1f60-23e4-61c7-8c41-fa5387ec3bbd/mzaf_530513835571479.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/touched-by-the-bbc/6842685661?i=6842685662&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Crewkerne%20Gazette%20Touched%20by%20the%20BBC"
     },
     {
       "rank": 3,
@@ -206,21 +359,21 @@
     },
     {
       "rank": 5,
-      "title": "This is England",
-      "artist": "Danny Bones",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/71/ba/c5/71bac540-21ea-a1f6-5bde-cfc294133dac/838.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/d2/02/0fd20281-e9c8-8783-5693-99b2a9e7da7c/mzaf_769906205805582578.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/this-is-england/1854449184?i=1854449185&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Danny%20Bones%20This%20is%20England"
-    },
-    {
-      "rank": 6,
       "title": "Babydoll",
       "artist": "Jamie Miller",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/15/d2/e615d28f-70b5-e43a-b3c8-460dca39c9e5/26UMGIM97516.rgb.jpg/300x300bb.jpg",
       "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/0f/a6/4c0fa6ea-c3d4-cfe3-8ceb-11dfffb2f53b/mzaf_131464960054833274.plus.aac.p.m4a",
       "appleUrl": "https://music.apple.com/gb/album/babydoll/6794168372?i=6794168373&uo=4",
       "searchUrl": "https://www.youtube.com/results?search_query=Jamie%20Miller%20Babydoll"
+    },
+    {
+      "rank": 6,
+      "title": "This is England",
+      "artist": "Danny Bones",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/71/ba/c5/71bac540-21ea-a1f6-5bde-cfc294133dac/838.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/d2/02/0fd20281-e9c8-8783-5693-99b2a9e7da7c/mzaf_769906205805582578.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/this-is-england/1854449184?i=1854449185&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Danny%20Bones%20This%20is%20England"
     },
     {
       "rank": 7,
@@ -233,21 +386,21 @@
     },
     {
       "rank": 8,
-      "title": "Stop The Wedding!",
-      "artist": "Ashe",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/5b/f7/f25bf72b-3eaa-4f4e-76bd-00d5fd9ea2b9/mzaf_15368875546218592546.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/stop-the-wedding/6795697684?i=6795697687&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Ashe%20Stop%20The%20Wedding!"
-    },
-    {
-      "rank": 9,
       "title": "Let's Raise a Glass",
       "artist": "The Hawkstone Farmers Choir",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/03/f3/fd/03f3fdcc-c963-f07b-3fd0-f104f50e5f0a/711641279419.jpg/300x300bb.jpg",
       "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/3c/22/a33c22e3-e591-0f2d-a3cf-10278a90db4e/mzaf_6295786402044165394.plus.aac.p.m4a",
       "appleUrl": "https://music.apple.com/gb/album/lets-raise-a-glass/6835438444?i=6835438575&uo=4",
       "searchUrl": "https://www.youtube.com/results?search_query=The%20Hawkstone%20Farmers%20Choir%20Let's%20Raise%20a%20Glass"
+    },
+    {
+      "rank": 9,
+      "title": "Stop The Wedding!",
+      "artist": "Ashe",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/5b/f7/f25bf72b-3eaa-4f4e-76bd-00d5fd9ea2b9/mzaf_15368875546218592546.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/stop-the-wedding/6795697684?i=6795697687&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Ashe%20Stop%20The%20Wedding!"
     },
     {
       "rank": 10,
@@ -269,6 +422,24 @@
     },
     {
       "rank": 12,
+      "title": "Christmassy (Karaoke Version)",
+      "artist": "Staying Relevant & Florrie Bark",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/70/6b/36/706b36bb-a998-893e-d4a4-e2a16590fe9e/131257.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/b5/c9/31b5c966-c4e9-038b-f0f3-1343d432df8d/mzaf_8370974492993154276.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/christmassy-karaoke-version/6840085178?i=6840085185&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Staying%20Relevant%20%26%20Florrie%20Bark%20Christmassy%20(Karaoke%20Version)"
+    },
+    {
+      "rank": 13,
+      "title": "Fairytale of New York (feat. Kirsty MacColl)",
+      "artist": "The Pogues",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/8d/a1/148da1d9-e819-325e-f3ff-598e8c6448ac/s06.hbzohdue.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/f7/43/43f7439e-31e0-2272-c9ab-826bdcde4a86/mzaf_2610414247738613500.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/fairytale-of-new-york-feat-kirsty-maccoll/52576005?i=52576042&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=The%20Pogues%20Fairytale%20of%20New%20York%20(feat.%20Kirsty%20MacColl)"
+    },
+    {
+      "rank": 14,
       "title": "Christmas in Belfast",
       "artist": "The Shamrocks",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4a/b6/ae/4ab6ae5e-144f-2860-37f4-98bb12dd1939/5063858401332_cover.jpg/300x300bb.jpg",
@@ -277,31 +448,13 @@
       "searchUrl": "https://www.youtube.com/results?search_query=The%20Shamrocks%20Christmas%20in%20Belfast"
     },
     {
-      "rank": 13,
-      "title": "Last Christmas (Single Version)",
-      "artist": "Wham!",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/59/f2/0a59f205-382d-f0a0-32ac-e7a61ad840d0/mzaf_7929677222644259686.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/last-christmas-single-version/202117886?i=202117984&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Wham!%20Last%20Christmas%20(Single%20Version)"
-    },
-    {
-      "rank": 14,
+      "rank": 15,
       "title": "Feliz Navidad",
       "artist": "José Feliciano",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/74/25/f8/7425f8f8-342b-9ea8-f351-fa04be92989a/828768491126.jpg/300x300bb.jpg",
       "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/16/ce/a316ce0c-f4f7-c9f6-8624-c3f22c070f86/mzaf_5948854912126594269.plus.aac.p.m4a",
       "appleUrl": "https://music.apple.com/gb/album/feliz-navidad/190859546?i=190859558&uo=4",
       "searchUrl": "https://www.youtube.com/results?search_query=Jos%C3%A9%20Feliciano%20Feliz%20Navidad"
-    },
-    {
-      "rank": 15,
-      "title": "Fairytale of New York (feat. Kirsty MacColl)",
-      "artist": "The Pogues",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/8d/a1/148da1d9-e819-325e-f3ff-598e8c6448ac/s06.hbzohdue.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/f7/43/43f7439e-31e0-2272-c9ab-826bdcde4a86/mzaf_2610414247738613500.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/fairytale-of-new-york-feat-kirsty-maccoll/52576005?i=52576042&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=The%20Pogues%20Fairytale%20of%20New%20York%20(feat.%20Kirsty%20MacColl)"
     }
   ],
   "movies": [
@@ -370,12 +523,12 @@
     },
     {
       "rank": 8,
-      "title": "The Hunger Games: Sunrise on the Reaping",
+      "title": "Jumanji: Open World",
       "year": "2026",
       "cert": "12A",
-      "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-      "url": "https://www.themoviedb.org/movie/1300968"
+      "poster": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+      "url": "https://www.themoviedb.org/movie/1260649"
     },
     {
       "rank": 9,
@@ -388,12 +541,12 @@
     },
     {
       "rank": 10,
-      "title": "Jumanji: Open World",
+      "title": "Ebenezer",
       "year": "2026",
       "cert": "12A",
-      "poster": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-      "url": "https://www.themoviedb.org/movie/1260649"
+      "poster": "https://image.tmdb.org/t/p/w342/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+      "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
+      "url": "https://www.themoviedb.org/movie/1567605"
     },
     {
       "rank": 11,
@@ -417,6 +570,15 @@
     },
     {
       "rank": 2,
+      "title": "The Simpsons",
+      "year": "1989",
+      "cert": "12",
+      "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
+      "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
+      "url": "https://www.themoviedb.org/tv/456"
+    },
+    {
+      "rank": 3,
       "title": "VisionQuest",
       "year": "2026",
       "cert": "12",
