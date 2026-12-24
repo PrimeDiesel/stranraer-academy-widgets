@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-24T17:04:24.342Z",
+  "updated": "2026-12-24T21:56:13.540Z",
   "news": [
+    {
+      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4382/live/facc99a0-fee3-11f1-9f6b-0f12987c0a22.jpg",
+      "published": "12/23/2026, 4:54:36 PM",
+      "desc": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia."
+    },
     {
       "title": "Man jailed after abuse victim signalled stranger at Slough Currys",
       "source": "BBC News",
@@ -16,14 +24,6 @@
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/05e8/live/06c4d430-fee3-11f1-9964-5fae67907ab3.png",
       "published": "12/23/2026, 3:19:46 PM",
       "desc": "Al Carns has said his Distinguished Service Order (DSO), Military Cross, and OBE were taken."
-    },
-    {
-      "title": "Joey Barton remains in prison for Christmas as bail refused",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmn88je29wv5o",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/970e/live/eb1b6af0-326e-11f1-a16a-396ab9b34017.png",
-      "published": "12/23/2026, 11:26:55 AM",
-      "desc": "The 44-year-old is due to stand trial next year accused of causing grievous bodily harm with intent."
     },
     {
       "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
@@ -42,71 +42,216 @@
       "desc": "The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy"
     }
   ],
-  "sports": [],
+  "sports": [
+    {
+      "title": "Maxx Crosby Day To Day With Shoulder Injury; Raiders Extend QB Aidan O'Connell",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/maxx-crosby-injury-update-raiders-extend-aidan-oconnell",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/maxx.jpg?ve=1&tl=1",
+      "published": "12/23/2026, 9:52:51 PM",
+      "desc": "Raiders coach Klint Kubiak said pass rusher Maxx Crosby is day to day with a right shoulder injury, while the team extended QB Aidan O'Connell."
+    },
+    {
+      "title": "Football gossip: Nunez, Keane, Camara, Schade, Balogun, Fernandez",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/49ca/live/20594340-ff0b-11f1-857b-116d6e26972c.png",
+      "published": "12/23/2026, 9:52:17 PM",
+      "desc": "Manchester United boss Mauricio Pochettino pushing to sign Darwin Nunez, Everton not prepared to sell Michael Keane despite Crystal Palace interest, Liverpool closely monitoring Lamine Camara, plus more."
+    },
+    {
+      "title": "West Brom 'great escape' hero Russell Hoult dies aged 54",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/9b37/live/7a276660-ff13-11f1-aebd-79a7a320d3e1.jpg",
+      "published": "12/23/2026, 9:52:16 PM",
+      "desc": "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54."
+    },
+    {
+      "title": "Boxing: Cedric Doumbe charges Jake Paul at chaotic weigh-in",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/boxing/articles/c8933y353ygxo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/ed03/live/6992b160-fef5-11f1-b2da-2b3f653cd9b4.jpg",
+      "published": "12/23/2026, 9:52:15 PM",
+      "desc": "Cedric Doumbe charges Jake Paul during a heated weigh-in before their cruiserweight fight in Dubai."
+    },
+    {
+      "title": "Tiger Woods: American to use career money list exemption to compete on 2027 PGA Tour",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/golf/articles/c5n442ze87xdo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/60a6/live/a782a540-ff11-11f1-bf10-d565debcc287.jpg",
+      "published": "12/23/2026, 9:52:13 PM",
+      "desc": "Tiger Woods choses to activate his top-25 career money list exemption to compete on the 2027 PGA Tour before the deadline on Wednesday."
+    },
+    {
+      "title": "Man City: Enzo Maresca happy with goalkeeper Gianluigi Donnarumma despite mistakes",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/0ef3/live/259fc8b0-fecf-11f1-839e-310ed0f73c2d.jpg",
+      "published": "12/23/2026, 9:37:12 PM",
+      "desc": "Manchester City manager Enzo Maresca reiterates his support of goalkeeper Gianluigi Donnarumma and insists back-up Geronimo Rulli is \"good enough\" to play."
+    },
+    {
+      "title": "The lost art of nicknames, and why Brazilians are dropping them",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/football/articles/ck987n03gqyvo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/31de/live/5dc2e850-ee8d-11f1-abd1-5701c4c00f42.jpg",
+      "published": "12/23/2026, 9:37:06 PM",
+      "desc": "Where once we had Ricardo 'Harry Potter' Quaresma and the 'Eighth King of Rome', it now seems the art of a good nickname in football is dying out."
+    },
+    {
+      "title": "Injured 49ers WRs Mike Evans, Deebo Samuel Miss Practice Ahead Of Chiefs Matchup",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/san-francisco-49ers-injuries-mike-evans-deebo-samuel-chiefs-clinch",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/evansh1.jpg?ve=1&tl=1",
+      "published": "12/23/2026, 9:26:20 PM",
+      "desc": "Receivers Mike Evans and Deebo Samuel were held out of practice for the San Francisco 49ers after leaving last week’s game early with injuries."
+    },
+    {
+      "title": "Steelers sign veteran QB Rush, place DL Benton on IR - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50868826/steelers-sign-veteran-qb-rush-place-dl-benton-ir",
+      "image": "https://a.espncdn.com/photo/2026/0913/r1716116_1296x729_16-9.jpg",
+      "published": "12/23/2026, 9:18:50 PM",
+      "desc": "The Steelers signed well-traveled quarterback Cooper Rush to the practice squad Wednesday, giving the team veteran depth behind new starter Will Howard."
+    },
+    {
+      "title": "Eagles place star RB Saquon Barkley on season-ending IR - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir",
+      "image": "https://a.espncdn.com/photo/2026/1106/r1742193_2_1296x729_16-9.jpg",
+      "published": "12/23/2026, 9:09:26 PM",
+      "desc": "The Eagles placed Saquon Barkley on IR, bringing the star RB's injury-plagued season to an end."
+    },
+    {
+      "title": "Detroit Lions Don't Expect Center Cade Mays To Return This Season",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/detroit-lions-injuries-cade-mays-center",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/cadeh1.jpg?ve=1&tl=1",
+      "published": "12/23/2026, 8:59:57 PM",
+      "desc": "The Detroit Lions are not expecting center Cade Mays to return this season, dashing hopes that he could come back from an ankle injury."
+    },
+    {
+      "title": "Tiger to use exemption in '27, possibly play more tournaments - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/golf/story/_/id/50868735/tiger-use-exemption-27-possibly-play-more-tournaments",
+      "image": "https://a.espncdn.com/photo/2026/1202/r1754450_1296x729_16-9.jpg",
+      "published": "12/23/2026, 8:59:53 PM",
+      "desc": "Tiger Woods will use a Career Money Exemption for the 2027 PGA Tour season, allowing him to preserve his eligibility and play in more tournaments, if he chooses."
+    },
+    {
+      "title": "World Darts Championship 2027: Why are players complaining of an Ally Pally draught?",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/darts/articles/c8g44q77q4p5o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d1c0/live/f451a4c0-fed0-11f1-839e-310ed0f73c2d.jpg",
+      "published": "12/23/2026, 8:52:14 PM",
+      "desc": "Republic of Ireland's William O'Connor was among the players to complain following draughts they have experienced while playing in the 2027 World Darts Championship."
+    },
+    {
+      "title": "Cristiano Ronaldo scores his 992nd career goal as Al-Nassr win Saudi Super Cup",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/2dc6/live/404451c0-ff03-11f1-9fa6-cf13276c3d88.jpg",
+      "published": "12/23/2026, 8:52:13 PM",
+      "desc": "Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup."
+    },
+    {
+      "title": "Tom Brady's NFL Power Rankings: Which Team Has Black Magic, According To The GOAT?",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/tom-bradys-nfl-power-rankings-49ers-bills-bears-lions-broncos-seahawks",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/26brady-power-rankings-week-15-a.png?ve=1&tl=1",
+      "published": "12/23/2026, 8:47:58 PM",
+      "desc": "Tom Brady believes one of the teams in the top five of his power rankings might have some sorcery."
+    },
+    {
+      "title": "Steelers Add Veteran QB To Practice Squad In Wake Of Mason Rudolph Injury",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/steelers-sign-qb-cooper-rush-to-practice-squad-following-injury-to-mason-rudolph",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/rush2.jpg?ve=1&tl=1",
+      "published": "12/23/2026, 8:27:31 PM",
+      "desc": "The Pittsburgh Steelers have signed quarterback Cooper Rush to their practice squad, adding veteran depth behind new starter Will Howard."
+    },
+    {
+      "title": "NFL Fact Or Fiction: Chiefs To Miss Playoffs? Bears Are NFL's Best Team When Healthy?",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/chiefs-miss-playoffs-lions-will-win-nfc-north-bears-best-nfl-team",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/hero-11.jpg?ve=1&tl=1",
+      "published": "12/23/2026, 8:11:48 PM",
+      "desc": "The Chiefs will be watching the postseason from home? Healthy Bears better than 49ers? Zac Taylor must go? We tackle your hottest NFL takes."
+    },
+    {
+      "title": "Rob Manfred says MLB has lost money for 7 straight years - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/mlb/story/_/id/50868180/rob-manfred-says-mlb-lost-money-7-straight-seasons",
+      "image": "https://a.espncdn.com/photo/2026/1103/r1740589_1296x729_16-9.jpg",
+      "published": "12/23/2026, 7:30:49 PM",
+      "desc": "Rob Manfred told Congress on Wednesday that MLB has lost money in seven straight years while defending its push for a salary cap."
+    }
+  ],
   "tech": [
     {
-      "title": "29-Year-Old Video Game ROM Site Gets Taken Offline By AI Malware Attack - Kotaku",
-      "source": "Kotaku",
-      "url": "https://kotaku.com/29-year-old-video-game-rom-site-gets-taken-offline-by-ai-malware-attack-2001012935",
-      "image": "https://kotaku.com/app/uploads/2026/12/Vimms-lair.jpg",
-      "published": "12/23/2026, 3:30:08 PM",
-      "desc": "Vimm's Lair is telling users to reinstall Windows and change their passwords"
+      "title": "SpaceX just took a big step toward reusable rockets with historic double catch. Here's what analysts are saying - CNBC",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/spacex-historic-double-catch-analyst-reaction.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108576780-1798032383102-gettyimages-2311280008-7k1a5904_s6kfhfcs.jpeg?v=1798032403&w=1920&h=1080",
+      "published": "12/23/2026, 6:09:00 PM",
+      "desc": "Wall Street is bullish on SpaceX following the space company's successful catch of two parts of one of its rockets, per several new analyst notes."
     },
     {
-      "title": "A new Warhammer animation – and YOU decide who’s in it - Warhammer Community",
-      "source": "Warhammer-community.com",
-      "url": "https://www.warhammer-community.com/en-gb/articles/9wshzkwp/a-new-warhammer-animation-and-you-decide-whos-in-it/",
-      "image": "",
-      "published": "12/23/2026, 2:56:08 PM",
-      "desc": ""
+      "title": "Eyepatch Wolf’s #11 to #2 Games of 2026 - Giant Bomb",
+      "source": "Giantbomb.com",
+      "url": "https://giantbomb.com/articles/eyepatch-wolfs-11-to-2-games-of-2026",
+      "image": "https://media.giantbomb.com/media--file--maxresdefault-12-18-2025.jpg",
+      "published": "12/23/2026, 6:00:00 PM",
+      "desc": "Eyepatch Wolf’s #11 to #2 Games of 2026 - A guest list for GiantBomb.com's 2026 Game of the Year extravaganza."
     },
     {
-      "title": "19 date-specific Xbox achievements you don't want to miss over the holidays - TrueAchievements",
-      "source": "TrueAchievements",
-      "url": "https://www.trueachievements.com/news/date-specific-xbox-achievements-holidays-2026",
-      "image": "https://www.trueachievements.com/imgs/182133/unlock-these-19-datespecific-xbox-achievements-over-the-holidays.jpg",
-      "published": "12/23/2026, 2:49:02 PM",
-      "desc": "The holidays are here, but that doesn't mean you can slack off on hunting achievements! Here are all the date-specific achievements you can unlock over the festive period."
+      "title": "Roku's home screen is recommending Fox apps following acquisition - Ars Technica",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2024/03/Roku-TV-1152x648.jpg",
+      "published": "12/23/2026, 5:20:38 PM",
+      "desc": "Users can opt out of recommendations."
     },
     {
-      "title": "Developers Co-Opted Cozy Gaming More Than Ever In 2026 - Kotaku",
-      "source": "Kotaku",
-      "url": "https://kotaku.com/2026-was-an-abysmal-year-for-cozy-gaming-2001012324",
-      "image": "https://kotaku.com/app/uploads/2026/12/year-in-review-1200x675.jpg",
-      "published": "12/23/2026, 2:37:56 PM",
-      "desc": "Games ranging from Heartopia to Petit Planet embraced divisive mechanics in a stark contrast to fan-favorites like Stardew Valley."
+      "title": "Amazon's Winter Sale just dropped — Shop the deals up to 65% off - Fox News",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/deals/amazon-winter-sale",
+      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/the-amazon-black-friday-deals-worth-your-money-save-up-to-70-on-apple-ninja-hanes-eddie-bauer-and-more.jpg",
+      "published": "12/23/2026, 4:57:05 PM",
+      "desc": "Amazon's Winter Sale cuts prices up to 65% off until Jan. 11. Deals include $200 off the Dyson AirWrap, a $10 Hanes hoodie, $25 off the newest AirPods and more."
     },
     {
-      "title": "Backlash erupts as popular streamer xQc AI-clones indie game live on camera - Eurogamer.net",
-      "source": "Eurogamer.net",
-      "url": "https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky",
-      "image": "https://assetsio.gnwcdn.com/basement-to-the-sky-screen-1.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-      "published": "12/23/2026, 2:10:20 PM",
-      "desc": "Former Overwatch pro Félix \"xQc\" Lengyel has AI \"vibe-coded\" a clone of indie game Basement to the Sky live, on camera, to a large audience."
-    },
-    {
-      "title": "Friend’s AI pendant is now $999 per month - The Verge",
+      "title": "Samsung’s new stove will watch your pot so it doesn’t boil over - The Verge",
       "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Friend-AI-pendant.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "published": "12/23/2026, 2:03:21 PM",
-      "desc": "Friend’s AI pendant has been redesigned as a “much more premium experience,” according to founder Avi Schiffmann, and now costs users $999 per month."
+      "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/samsung.jpg?quality=90&strip=all&crop=0,10.667430009877,100,78.665139980246",
+      "published": "12/23/2026, 4:46:55 PM",
+      "desc": "If you get distracted in the kitchen Samsung has a new cooktop enroute that will keep an eye on pots and ensure they don’t boil over."
     },
     {
-      "title": "The last-minute gift guide for a tech nerd who already has everything - 9to5Google",
-      "source": "9to5google.com",
-      "url": "http://9to5google.com/2026/12/23/some-gifts-that-might-be-perfect-for-the-tech-nerd-who-already-has-everything/",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gifts-for-tech-nerds.jpg?quality=82&strip=all&resize=1200,628",
-      "published": "12/23/2026, 1:41:00 PM",
-      "desc": "Gifting is definitely more of an art than a science, so we’ve rounded up a handful of our favorite products,..."
+      "title": "I found a web-based Gmail alternative ahead of Google's January 2027 changes - Android Police",
+      "source": "Android Police",
+      "url": "https://www.androidpolice.com/browser-based-alternative-for-gmail/",
+      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2024/03/gmail-web-app-hero-image.jpg?w=1600&h=900&fit=crop",
+      "published": "12/23/2026, 4:00:10 PM",
+      "desc": "A browser-based alternative to Gmail"
     },
     {
-      "title": "Tech's Biggest Winners Of 2026 - Engadget",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52LXpJVHg3d2tta1dHSXN5cnhtNExNYjJWQmgxX3VmRWtUNU1sX0Z1U3hpaTNzeFJOMkMwbXRYRWd5TnFuMnlRcnNVbnpZSTAxOTVLakFvMWo4YlFhWWZJVVlEZlZjZnpRMjB1Z1Fraw?oc=5",
-      "image": "",
-      "published": "12/23/2026, 1:00:00 PM",
-      "desc": ""
+      "title": "Dylan Bakalar's Top 10 Games of 2026 - Giant Bomb",
+      "source": "Giantbomb.com",
+      "url": "https://giantbomb.com/articles/dylan-bakalars-top-10-games-of-2026",
+      "image": "https://media.giantbomb.com/media--file--dib-12-22-2026.png",
+      "published": "12/23/2026, 4:00:00 PM",
+      "desc": "Dylan Bakalar's Top 10 Games of 2026 - A guest list for GiantBomb.com's 2026 Game of the Year extravaganza."
+    },
+    {
+      "title": "Leaks reveal new iPhone Duo 2 and iPhone 20 Pro changes - 9to5Mac",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/23/leaks-reveal-new-iphone-duo-2-and-iphone-20-pro-changes/",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-duo-home-screen-us-hand.jpg?quality=82&strip=all&resize=1200,628",
+      "published": "12/23/2026, 3:59:00 PM",
+      "desc": "Here are the latest leaks about iPhone Duo 2 and lower-end iPhone 20 Pro models, all of which are expected to launch next fall."
     }
   ],
   "education": [
@@ -268,15 +413,6 @@
     },
     {
       "rank": 11,
-      "title": "Fairytale of New York (feat. Kirsty MacColl)",
-      "artist": "The Pogues",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/8d/a1/148da1d9-e819-325e-f3ff-598e8c6448ac/s06.hbzohdue.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/f7/43/43f7439e-31e0-2272-c9ab-826bdcde4a86/mzaf_2610414247738613500.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/fairytale-of-new-york-feat-kirsty-maccoll/52576005?i=52576042&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=The%20Pogues%20Fairytale%20of%20New%20York%20(feat.%20Kirsty%20MacColl)"
-    },
-    {
-      "rank": 12,
       "title": "Driving Home for Christmas",
       "artist": "Chris Rea",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ca/6d/f4/ca6df4b3-133c-5771-2fde-25cfd9a3efd5/190295711870.jpg/300x300bb.jpg",
@@ -285,7 +421,7 @@
       "searchUrl": "https://www.youtube.com/results?search_query=Chris%20Rea%20Driving%20Home%20for%20Christmas"
     },
     {
-      "rank": 13,
+      "rank": 12,
       "title": "Feliz Navidad",
       "artist": "José Feliciano",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/74/25/f8/7425f8f8-342b-9ea8-f351-fa04be92989a/828768491126.jpg/300x300bb.jpg",
@@ -294,22 +430,31 @@
       "searchUrl": "https://www.youtube.com/results?search_query=Jos%C3%A9%20Feliciano%20Feliz%20Navidad"
     },
     {
-      "rank": 14,
-      "title": "Last Christmas (Single Version)",
-      "artist": "Wham!",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/59/f2/0a59f205-382d-f0a0-32ac-e7a61ad840d0/mzaf_7929677222644259686.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/last-christmas-single-version/202117886?i=202117984&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Wham!%20Last%20Christmas%20(Single%20Version)"
+      "rank": 13,
+      "title": "Fairytale of New York (feat. Kirsty MacColl)",
+      "artist": "The Pogues",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/8d/a1/148da1d9-e819-325e-f3ff-598e8c6448ac/s06.hbzohdue.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/f7/43/43f7439e-31e0-2272-c9ab-826bdcde4a86/mzaf_2610414247738613500.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/fairytale-of-new-york-feat-kirsty-maccoll/52576005?i=52576042&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=The%20Pogues%20Fairytale%20of%20New%20York%20(feat.%20Kirsty%20MacColl)"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "title": "All I Want for Christmas Is You",
       "artist": "Mariah Carey",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/300x300bb.jpg",
       "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/93/49/df93491d-65a6-bb2d-eb03-9ad3b3d62438/mzaf_10792594730801509593.plus.aac.p.m4a",
       "appleUrl": "https://music.apple.com/gb/album/all-i-want-for-christmas-is-you/585972750?i=585972803&uo=4",
       "searchUrl": "https://www.youtube.com/results?search_query=Mariah%20Carey%20All%20I%20Want%20for%20Christmas%20Is%20You"
+    },
+    {
+      "rank": 15,
+      "title": "Last Christmas (Single Version)",
+      "artist": "Wham!",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/59/f2/0a59f205-382d-f0a0-32ac-e7a61ad840d0/mzaf_7929677222644259686.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/last-christmas-single-version/202117886?i=202117984&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Wham!%20Last%20Christmas%20(Single%20Version)"
     }
   ],
   "movies": [
@@ -318,7 +463,7 @@
       "title": "Avengers: Doomsday",
       "year": "2026",
       "cert": "12A",
-      "poster": "https://image.tmdb.org/t/p/w342/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+      "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "url": "https://www.themoviedb.org/movie/1003596"
     },
@@ -378,24 +523,6 @@
     },
     {
       "rank": 8,
-      "title": "The Angry Birds Movie 3",
-      "year": "2026",
-      "cert": "U",
-      "poster": "https://image.tmdb.org/t/p/w342/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-      "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
-      "url": "https://www.themoviedb.org/movie/1300926"
-    },
-    {
-      "rank": 9,
-      "title": "Ramayana: Rise of a Legend",
-      "year": "2026",
-      "cert": "12A",
-      "poster": "https://image.tmdb.org/t/p/w342/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
-      "overview": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
-      "url": "https://www.themoviedb.org/movie/656908"
-    },
-    {
-      "rank": 10,
       "title": "Jumanji: Open World",
       "year": "2026",
       "cert": "12A",
@@ -404,13 +531,22 @@
       "url": "https://www.themoviedb.org/movie/1260649"
     },
     {
-      "rank": 11,
-      "title": "The Hunger Games: Sunrise on the Reaping",
+      "rank": 9,
+      "title": "The Angry Birds Movie 3",
+      "year": "2026",
+      "cert": "U",
+      "poster": "https://image.tmdb.org/t/p/w342/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+      "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
+      "url": "https://www.themoviedb.org/movie/1300926"
+    },
+    {
+      "rank": 10,
+      "title": "Ramayana: Rise of a Legend",
       "year": "2026",
       "cert": "12A",
-      "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-      "url": "https://www.themoviedb.org/movie/1300968"
+      "poster": "https://image.tmdb.org/t/p/w342/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
+      "overview": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+      "url": "https://www.themoviedb.org/movie/656908"
     }
   ],
   "tv": [
@@ -425,12 +561,12 @@
     },
     {
       "rank": 2,
-      "title": "The Chosen",
-      "year": "2019",
+      "title": "VisionQuest",
+      "year": "2026",
       "cert": "12",
-      "poster": "https://image.tmdb.org/t/p/w342/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
-      "overview": "The life of Christ through the eyes of those who encountered him.",
-      "url": "https://www.themoviedb.org/tv/85077"
+      "poster": "https://image.tmdb.org/t/p/w342/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
+      "overview": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
+      "url": "https://www.themoviedb.org/tv/213375"
     }
   ]
 }
