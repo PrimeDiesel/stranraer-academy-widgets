@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-26T20:01:24.327Z",
+  "updated": "2026-12-26T23:27:16.280Z",
   "news": [
+    {
+      "title": "Bruce Willis' wife Emma Heming Willis calls for US national dementia registry",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a83c/live/a7b6c5c0-009f-11f2-b1cc-e7b97d2bcccc.jpg",
+      "published": "12/25/2026, 9:01:04 PM",
+      "desc": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line."
+    },
     {
       "title": "Strictly Come Dancing crowns its Christmas champions",
       "source": "BBC News",
@@ -8,14 +16,6 @@
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/aaed/live/c925a140-fb09-11f1-a65e-c357c97eeb8b.jpg",
       "published": "12/25/2026, 6:38:38 PM",
       "desc": "The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly."
-    },
-    {
-      "title": "King's Christmas broadcast: Technology must never eclipse light of humanity",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e398/live/00d95250-0076-11f2-857b-116d6e26972c.jpg",
-      "published": "12/25/2026, 3:10:04 PM",
-      "desc": "This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home."
     },
     {
       "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
@@ -44,12 +44,92 @@
   ],
   "sports": [
     {
-      "title": "Cardinals RB Jeremiyah Love to play, will be on play count - ESPN",
+      "title": "Australia v New Zealand - Cricket",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/cricket/scorecard/e-237191",
+      "image": "https://static.files.bbci.co.uk/core/website/assets/static/sport/bbc-sport-logo.ebbfcde41a.webp",
+      "published": "12/25/2026, 11:22:12 PM",
+      "desc": "Find out the in depth batting and bowling figures for Australia v New Zealand in the Men's International Test Match Series on BBC Sport."
+    },
+    {
+      "title": "Celtics run win streak to 11 with blowout win over Heat - ESPN",
       "source": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/50879364/cardinals-rb-jeremiyah-love-play-play-count",
-      "image": "https://a.espncdn.com/photo/2026/0907/r1712808_1296x729_16-9.jpg",
-      "published": "12/25/2026, 7:42:27 PM",
-      "desc": "Cardinals rookie running back Jeremiyah Love was activated to the 53-man roster on Friday, and the plan is for him to play Sunday against the Saints, albeit under a watchful eye, coach Mike LaFleur said Friday."
+      "url": "https://www.espn.com/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat",
+      "image": "https://a.espncdn.com/photo/2026/1225/r1764146_1296x729_16-9.jpg",
+      "published": "12/25/2026, 10:39:07 PM",
+      "desc": "Jayson Tatum scored 30 points with nine assists, and the Celtics extended their regular-season winning streak to 11 games by dismantling the Heat on Friday."
+    },
+    {
+      "title": "Seahawks elevate Mixon off practice squad, to play vs. Rams - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50880005/seahawks-elevate-mixon-practice-squad-play-vs-rams",
+      "image": "https://a.espncdn.com/photo/2025/1120/r1578281_1296x729_16-9.jpg",
+      "published": "12/25/2026, 10:06:54 PM",
+      "desc": "Seahawks elevated RB Joe Mixon off their practice squad and he is in line to start against the Rams on Friday night."
+    },
+    {
+      "title": "Receivers Evans, Samuel among four 49ers ruled out Sunday - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50879937/receivers-evans-samuel-four-49ers-ruled-sunday",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761725_1296x729_16-9.jpg",
+      "published": "12/25/2026, 9:50:42 PM",
+      "desc": "The 49ers will be without four key starters for Sunday afternoon's game against the Chiefs, including receivers Mike Evans and Deebo Samuel."
+    },
+    {
+      "title": "Chicago Leaves Green Bay Coal For Christmas: 3 Takeaways From Bears' Win vs. Packers",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/packers-bears-nfl-christmas-takeaways",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/bears-packers-takeaways.jpg?ve=1&tl=1",
+      "published": "12/25/2026, 9:47:30 PM",
+      "desc": "Here's what we learned from the Bears' win over the Packers."
+    },
+    {
+      "title": "Sources -- Trent to sign with Blazers after release from Bucks - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761651_1296x729_16-9.jpg",
+      "published": "12/25/2026, 9:34:00 PM",
+      "desc": "Bucks and Gary Trent Jr.'s reps have agreed on his release, and Trent now intends to sign a veteran minimum deal with the Trail Blazers, sources told ESPN."
+    },
+    {
+      "title": "NFL Playoff Picture, Bracket: AFC & NFC Seeds Amid Week 16 Battles",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/nfl-playoff-picture-bracket-afc-nfc-seeds-week-16",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/11/1294/728/playoff-picture-16x9-nfl.jpg?ve=1&tl=1",
+      "published": "12/25/2026, 9:26:19 PM",
+      "desc": "Here's what the NFL playoff picture looks like amid the Week 16 action."
+    },
+    {
+      "title": "Bears RB Kyle Monangai Carted Off With Knee Injury",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/chicago-bears-green-bay-packers-kyle-monangai-injury",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/monangaih1.jpg?ve=1&tl=1",
+      "published": "12/25/2026, 9:15:40 PM",
+      "desc": "The Bears lost running back Kyle Monangai to a knee injury against the Packers."
+    },
+    {
+      "title": "Falcons without star RB Robinson, WR London vs. Buccaneers - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50879618/falcons-star-rb-robinson-wr-london-vs-buccaneers",
+      "image": "https://a.espncdn.com/photo/2026/0804/r1697518_2_1296x729_16-9.jpg",
+      "published": "12/25/2026, 8:47:30 PM",
+      "desc": "Running back Bijan Robinson and wide receiver Drake London have both been ruled out for the  Falcons for their game Sunday against the Buccaneers."
+    },
+    {
+      "title": "Seahawks Adding RB Joe Mixon To Active Roster To Start Against Rams",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/seattle-seahawks-joe-mixon-los-angeles-rams-christmas-game",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/mixonh1.jpg?ve=1&tl=1",
+      "published": "12/25/2026, 8:37:24 PM",
+      "desc": "With multiple injuries in the backfield, the Seahawks are elevating Joe Mixon to the active roster to play the Rams on Friday night."
+    },
+    {
+      "title": "Bills vs. Broncos Live Updates, Score: AFC's No. 1 Seed On The Line In Denver",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/live-blog/nfl/bills-vs-broncos-live-updates-score",
+      "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/liveblog-16x92-19.jpg",
+      "published": "12/25/2026, 8:34:15 PM",
+      "desc": "Here are all the top moments and highlights from Friday's Bills-Broncos game."
     },
     {
       "title": "Bears center Jones replaces Bradbury, makes first NFL start - ESPN",
@@ -100,95 +180,31 @@
       "desc": "Jake Paul has said he will come back stronger and insisted Thursday's knockout defeat to Cédric Doumbé will not define him."
     },
     {
-      "title": "Sirianni Takes Blames For Eagles Failure To Target Zach Ertz For Record Reception",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/nfl/philadelphia-eagles-zach-ertz-nick-sirianni-franchise-catches-career-record",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/ertzh1.jpg?ve=1&tl=1",
-      "published": "12/25/2026, 3:07:06 PM",
-      "desc": "Zach Ertz needed one catch to set the Philadelphia Eagles' franchise record for career receptions, but instead he was never even targeted."
-    },
-    {
       "title": "Sport quiz: Take on BBC Sport's Christmas crossword",
       "source": "BBC Sport",
       "url": "http://www.bbc.co.uk/sport/articles/c5y44l9vk09yo",
       "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/98f2/live/d707ab70-fd6e-11f1-83aa-1be806eb3ef7.jpg",
       "published": "12/25/2026, 2:37:07 PM",
       "desc": "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get."
-    },
-    {
-      "title": "Howie Long Says ‘One-Dimensional’ Rams Face Tall Order Against Peaking Seahawks",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/nfl/first-things-first-howie-long-los-angeles-rams-seattle-seahawks-christmas",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/seahawks1.jpg?ve=1&tl=1",
-      "published": "12/25/2026, 2:31:51 PM",
-      "desc": "The stakes couldn't be higher for the Rams on Christmas day. To preview the game, FOX Sports analyst Howie Long joined \"First Things First\" to break down the showdown."
-    },
-    {
-      "title": "Is Beauden Barrett the Prem's biggest ever signing?",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/rugby-union/articles/cvx2x3x2pkyro",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/207f/live/4aee2110-fa25-11f1-91c1-c7d81c9d339a.jpg",
-      "published": "12/25/2026, 12:22:11 PM",
-      "desc": "BBC Sport analyses Beauden Barrett's move to Bristol - and you can have your say on the biggest signings down the years."
-    },
-    {
-      "title": "England: Elton John, baby Geoffrey Boycott and Mike Gatting's alarm clock - Christmas on tour",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/cb3b/live/b31c53b0-fe21-11f1-8a12-ff4890b186c7.jpg",
-      "published": "12/25/2026, 12:22:09 PM",
-      "desc": "How Elton John, Geoffrey Boycott dressed as a baby and Mike Gatting's alarm clock were all part of an England tour at Christmas."
-    },
-    {
-      "title": "It was the day that 66 goals were scored in Division One",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/9c63/live/63ec5b10-ff65-11f1-9898-dd7b9c3a0ba8.jpg",
-      "published": "12/25/2026, 12:22:07 PM",
-      "desc": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963."
-    },
-    {
-      "title": "NFL holiday gift exchanges: The wild and woolly, literally - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/50860995/nfl-holiday-gift-exchanges-christmas-presents",
-      "image": "https://a.espncdn.com/photo/2026/1224/nfl-art-of-gifts-holiday_16x9.jpg",
-      "published": "12/25/2026, 11:00:00 AM",
-      "desc": "Whether playing it for fun or sentiment, NFL gift exchanges can mean a lot to a locker room."
-    },
-    {
-      "title": "Asa Tribe injury: England batter out of South Africa tour after eye surgery on Christmas Eve",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/41a1/live/331dc880-0045-11f2-9009-1d72067ed471.jpg",
-      "published": "12/25/2026, 10:07:12 AM",
-      "desc": "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve."
-    },
-    {
-      "title": "Best sports photos of 2026: The stories behind the images",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/articles/cq0k667pn4lmo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/0bc8/live/1d165370-fa0c-11f1-83aa-1be806eb3ef7.jpg",
-      "published": "12/25/2026, 8:52:11 AM",
-      "desc": "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?"
-    },
-    {
-      "title": "What is it like to play sport on Christmas Day?",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/articles/cqrmm2m1422jo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/28a6/live/d7a8a740-feeb-11f1-9d10-b1d652b84ce0.jpg",
-      "published": "12/25/2026, 8:37:09 AM",
-      "desc": "The NBA and NFL both have long-standing traditions of hosting matches on Christmas Day."
-    },
-    {
-      "title": "Zach Ertz gets no targets, stays one catch shy of Eagles mark - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/50877228/zach-ertz-gets-no-targets-stays-one-catch-shy-eagles-mark",
-      "image": "https://a.espncdn.com/photo/2026/1225/r1764071_1296x729_16-9.jpg",
-      "published": "12/25/2026, 5:56:10 AM",
-      "desc": "Eagles coach Nick Sirianni took the heat after tight end Zach Ertz, who needed one catch to set the franchise career receptions record, was inexplicably blanked in Thursday's 17-13 loss to the Texans."
     }
   ],
   "tech": [
+    {
+      "title": "Poll: What Was Your Favourite Game of Christmas 2006? - Time Extension",
+      "source": "Timeextension.com",
+      "url": "https://www.timeextension.com/news/2026/12/poll-what-was-your-favourite-game-of-christmas-2006",
+      "image": "",
+      "published": "12/25/2026, 6:00:00 PM",
+      "desc": ""
+    },
+    {
+      "title": "These 5 Paid iPad Apps Are Worth Every Penny - BGR",
+      "source": "BGR",
+      "url": "https://www.bgr.com/2348748/paid-ipad-apps-worth-every-penny/",
+      "image": "https://www.bgr.com/img/gallery/these-5-paid-ipad-apps-are-worth-every-penny/l-intro-1797461160.jpg",
+      "published": "12/25/2026, 5:32:00 PM",
+      "desc": "While many people understandably prefer to use free apps whenever possible, these five great paid iPad apps are fairly priced and worth the cost."
+    },
     {
       "title": "Zelda producer says Nintendo Switch 2 \"has a lot of untapped potential,\" thinking about leveraging its capabilities for future games - Nintendo Everything",
       "source": "Nintendoeverything.com",
@@ -214,6 +230,14 @@
       "desc": "Treat yourself to a Christmas present"
     },
     {
+      "title": "Microsoft is bringing its faster NVMe driver from Windows Server to Windows 11 - TechSpot",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNalhaaEtITmdjNFpGRFdKY0pnZlNPV19CV2ZYMjRUQ3JMOHZsOXRQLWlKUE51bDJNNC1LQ0EzVVpueVU3UnZqTmwxUl9ORjNsWlh2TDBzWGdhcmJUVUN1R0l1Wm5QOXpuTmpvMlVLT2pYNzFmVUtydXNCaERvY05jNkxEcmZXYjViS1ZjWmJkbVNmLWlldEVYWktVcDROVkMyaHdXSQ?oc=5",
+      "image": "",
+      "published": "12/25/2026, 3:32:29 PM",
+      "desc": ""
+    },
+    {
       "title": "Sonic Team was told the Sonic series should be discontinued during Sonic Frontiers' development, director reveals Switch 2 porting process - GoNintendo",
       "source": "GoNintendo",
       "url": "https://gonintendo.com/contents/68534-sonic-team-was-told-the-sonic-series-should-be-discontinued-during-sonic-frontiers",
@@ -222,36 +246,12 @@
       "desc": ""
     },
     {
-      "title": "The 11 Best RPGs Under $20 in the Steam Winter Sale - Polygon.com",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iaHVMOHB2ellfWnRET2JOc1IzVUVvYUtUbHM0WW1Da0YwLXAtbHYxRW8wVkVPUGNWMjVMV2owYjJKSGIxZ05EQXlpdmdsdUxVYXFwZ0t3d3Nqdm5qSnlWb0FieVd3RE50RDUxT3pn?oc=5",
-      "image": "",
-      "published": "12/25/2026, 2:00:17 PM",
-      "desc": ""
-    },
-    {
-      "title": "I gave Gemini, ChatGPT, and Claude the same 5 everyday tasks; one was consistently better - Android Police",
-      "source": "Android Police",
-      "url": "https://www.androidpolice.com/gave-gemini-chatgpt-claude-the-same-everyday-tasks-one-was-consistently-better/",
-      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2026/04/gemini-vs-chatgpt-vs-claude-on-android.png?w=1600&h=900&fit=crop",
-      "published": "12/25/2026, 1:45:10 PM",
-      "desc": "Three AI giants, five everyday challenges"
-    },
-    {
-      "title": "MINISFORUM teases single-slot AI 6000 accelerator with 96GB memory - VideoCardz.com",
-      "source": "Videocardz.com",
-      "url": "https://videocardz.com/newz/minisforum-teases-single-slot-ai-6000-accelerator-with-96gb-memory",
-      "image": "https://cdn.videocardz.com/1/2026/12/MINISFORUM-AI-6000-96GB-AI-ACCELERATOR.webp",
-      "published": "12/25/2026, 1:30:28 PM",
-      "desc": "The AI 6000 reportedly features 96GB of memory and a blower cooler. MINISFORUM will also present its modular GX4 server platform at CES 2027."
-    },
-    {
-      "title": "You install or try these apps on your new Android smartphone - 9to5Google",
-      "source": "9to5google.com",
-      "url": "http://9to5google.com/2026/12/25/android-apps-new-smartphone/",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2023/10/Pixel-8-Pro-App-drawer-12.jpg?quality=82&strip=all&resize=1200,628",
-      "published": "12/25/2026, 1:29:00 PM",
-      "desc": "Just got a new smartphone for Christmas or another holiday? Here are 5 Android apps we think you should install on a new Android smartphone."
+      "title": "\"I've lost interest in the entire Galaxy S27 series\" is what most of you have been saying and I see why - PhoneArena",
+      "source": "PhoneArena",
+      "url": "https://www.phonearena.com/news/galaxy-s27-family-doesnt-spark-interest_id185786",
+      "image": "https://m-cdn.phonearena.com/images/article/185786-wide-two_1200/Ive-lost-interest-in-the-entire-Galaxy-S27-series-is-what-most-of-you-have-been-saying-and-I-see-why.jpg",
+      "published": "12/25/2026, 2:59:50 PM",
+      "desc": "The price hike is all but guaranteed. The real upgrades? Yeah, well…"
     }
   ],
   "education": [
@@ -359,6 +359,15 @@
     },
     {
       "rank": 5,
+      "title": "Flower In A Hurricane [From GTAVI: Original Score]",
+      "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/23/54/af235448-23b3-a3bf-0738-87f6c44a4bbc/5056556187486_cover.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/33/f5/0433f5b3-d831-1935-08e2-86e233973e02/mzaf_16615932387163717675.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/flower-in-a-hurricane-from-gtavi-original-score/6819802963?i=6819802968&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Justice%2C%20Tame%20Impala%2C%20SZA%20%26%20King%20Gizzard%20%26%20The%20Lizard%20Wizard%20Flower%20In%20A%20Hurricane%20%5BFrom%20GTAVI%3A%20Original%20Score%5D"
+    },
+    {
+      "rank": 6,
       "title": "Let's Raise a Glass",
       "artist": "The Hawkstone Farmers Choir",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/03/f3/fd/03f3fdcc-c963-f07b-3fd0-f104f50e5f0a/711641279419.jpg/300x300bb.jpg",
@@ -367,22 +376,13 @@
       "searchUrl": "https://www.youtube.com/results?search_query=The%20Hawkstone%20Farmers%20Choir%20Let's%20Raise%20a%20Glass"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "Merry Guffmas (feat. Majestic)",
       "artist": "Jamie O'Hara & Jason Cundy",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/21/24/d5/2124d5d2-efa2-3df7-0924-4dee6a665716/711641556077.jpg/300x300bb.jpg",
       "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/99/81/7d99818f-5320-e9da-0c18-e06277a83fc1/mzaf_8391870110873543520.plus.aac.p.m4a",
       "appleUrl": "https://music.apple.com/gb/album/merry-guffmas-feat-majestic/6845050811?i=6845050815&uo=4",
       "searchUrl": "https://www.youtube.com/results?search_query=Jamie%20O'Hara%20%26%20Jason%20Cundy%20Merry%20Guffmas%20(feat.%20Majestic)"
-    },
-    {
-      "rank": 7,
-      "title": "Flower In A Hurricane [From GTAVI: Original Score]",
-      "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/23/54/af235448-23b3-a3bf-0738-87f6c44a4bbc/5056556187486_cover.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/33/f5/0433f5b3-d831-1935-08e2-86e233973e02/mzaf_16615932387163717675.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/flower-in-a-hurricane-from-gtavi-original-score/6819802963?i=6819802968&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Justice%2C%20Tame%20Impala%2C%20SZA%20%26%20King%20Gizzard%20%26%20The%20Lizard%20Wizard%20Flower%20In%20A%20Hurricane%20%5BFrom%20GTAVI%3A%20Original%20Score%5D"
     },
     {
       "rank": 8,
@@ -395,6 +395,15 @@
     },
     {
       "rank": 9,
+      "title": "Snowman",
+      "artist": "Sia",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/85/c3/21/85c32113-1c4c-571c-7602-88f568d8081c/075679861016.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/4c/43/2e4c43fb-efc6-4ea4-ffd2-141511e9a69e/mzaf_11409859438872626218.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/snowman/1440098012?i=1440098017&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Sia%20Snowman"
+    },
+    {
+      "rank": 10,
       "title": "Fairytale of New York (feat. Kirsty MacColl)",
       "artist": "The Pogues",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/8d/a1/148da1d9-e819-325e-f3ff-598e8c6448ac/s06.hbzohdue.jpg/300x300bb.jpg",
@@ -403,22 +412,13 @@
       "searchUrl": "https://www.youtube.com/results?search_query=The%20Pogues%20Fairytale%20of%20New%20York%20(feat.%20Kirsty%20MacColl)"
     },
     {
-      "rank": 10,
-      "title": "A Little cat, A Lot of Love",
-      "artist": "Sven T.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/93/3f/dd933fb4-e783-1a02-a8fa-e31d9d417016/artwork.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/fe/16/e3fe1689-b3d9-48d5-1633-f12434f57d00/mzaf_3316793808777823725.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/a-little-cat-a-lot-of-love/6844340525?i=6844340526&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Sven%20T.%20A%20Little%20cat%2C%20A%20Lot%20of%20Love"
-    },
-    {
       "rank": 11,
-      "title": "Snowman",
-      "artist": "Sia",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/85/c3/21/85c32113-1c4c-571c-7602-88f568d8081c/075679861016.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/4c/43/2e4c43fb-efc6-4ea4-ffd2-141511e9a69e/mzaf_11409859438872626218.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/snowman/1440098012?i=1440098017&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Sia%20Snowman"
+      "title": "Last Christmas (Single Version)",
+      "artist": "Wham!",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/59/f2/0a59f205-382d-f0a0-32ac-e7a61ad840d0/mzaf_7929677222644259686.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/last-christmas-single-version/202117886?i=202117984&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Wham!%20Last%20Christmas%20(Single%20Version)"
     },
     {
       "rank": 12,
@@ -431,30 +431,30 @@
     },
     {
       "rank": 13,
-      "title": "Last Christmas (Single Version)",
-      "artist": "Wham!",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/59/f2/0a59f205-382d-f0a0-32ac-e7a61ad840d0/mzaf_7929677222644259686.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/last-christmas-single-version/202117886?i=202117984&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Wham!%20Last%20Christmas%20(Single%20Version)"
+      "title": "A Little cat, A Lot of Love",
+      "artist": "Sven T.",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/93/3f/dd933fb4-e783-1a02-a8fa-e31d9d417016/artwork.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/fe/16/e3fe1689-b3d9-48d5-1633-f12434f57d00/mzaf_3316793808777823725.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/a-little-cat-a-lot-of-love/6844340525?i=6844340526&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Sven%20T.%20A%20Little%20cat%2C%20A%20Lot%20of%20Love"
     },
     {
       "rank": 14,
-      "title": "Merry Christmas",
-      "artist": "Ed Sheeran & Elton John",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f4/22/23/f42223bc-9636-239d-83ba-95313f0c3f8a/190296347870.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/6a/a3/b46aa311-549e-2a44-775f-a28690525a69/mzaf_12409963967713336352.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/merry-christmas/1597450880?i=1597450885&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Ed%20Sheeran%20%26%20Elton%20John%20Merry%20Christmas"
-    },
-    {
-      "rank": 15,
       "title": "All I Want for Christmas Is You",
       "artist": "Mariah Carey",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/300x300bb.jpg",
       "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/93/49/df93491d-65a6-bb2d-eb03-9ad3b3d62438/mzaf_10792594730801509593.plus.aac.p.m4a",
       "appleUrl": "https://music.apple.com/gb/album/all-i-want-for-christmas-is-you/585972750?i=585972803&uo=4",
       "searchUrl": "https://www.youtube.com/results?search_query=Mariah%20Carey%20All%20I%20Want%20for%20Christmas%20Is%20You"
+    },
+    {
+      "rank": 15,
+      "title": "Merry Christmas",
+      "artist": "Ed Sheeran & Elton John",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f4/22/23/f42223bc-9636-239d-83ba-95313f0c3f8a/190296347870.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/6a/a3/b46aa311-549e-2a44-775f-a28690525a69/mzaf_12409963967713336352.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/merry-christmas/1597450880?i=1597450885&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Ed%20Sheeran%20%26%20Elton%20John%20Merry%20Christmas"
     }
   ],
   "movies": [
@@ -505,15 +505,6 @@
     },
     {
       "rank": 6,
-      "title": "I Play Rocky",
-      "year": "2026",
-      "cert": "12A",
-      "poster": "https://image.tmdb.org/t/p/w342/dvIH9e3WyiyRwFaZF6D8k3FBJgp.jpg",
-      "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
-      "url": "https://www.themoviedb.org/movie/1286656"
-    },
-    {
-      "rank": 7,
       "title": "Jumanji: Open World",
       "year": "2026",
       "cert": "12A",
@@ -522,7 +513,7 @@
       "url": "https://www.themoviedb.org/movie/1260649"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "Wildwood",
       "year": "2026",
       "cert": "12A",
@@ -531,13 +522,22 @@
       "url": "https://www.themoviedb.org/movie/791523"
     },
     {
-      "rank": 9,
-      "title": "The Angry Birds Movie 3",
+      "rank": 8,
+      "title": "I Play Rocky",
       "year": "2026",
-      "cert": "U",
-      "poster": "https://image.tmdb.org/t/p/w342/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-      "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
-      "url": "https://www.themoviedb.org/movie/1300926"
+      "cert": "12A",
+      "poster": "https://image.tmdb.org/t/p/w342/dvIH9e3WyiyRwFaZF6D8k3FBJgp.jpg",
+      "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+      "url": "https://www.themoviedb.org/movie/1286656"
+    },
+    {
+      "rank": 9,
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "year": "2026",
+      "cert": "12A",
+      "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "url": "https://www.themoviedb.org/movie/1300968"
     }
   ],
   "tv": [
@@ -558,6 +558,15 @@
       "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
       "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
       "url": "https://www.themoviedb.org/tv/456"
+    },
+    {
+      "rank": 3,
+      "title": "VisionQuest",
+      "year": "2026",
+      "cert": "12",
+      "poster": "https://image.tmdb.org/t/p/w342/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
+      "overview": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
+      "url": "https://www.themoviedb.org/tv/213375"
     }
   ]
 }
