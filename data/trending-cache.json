@@ -1,9 +1,317 @@
 {
-  "updated": "2026-12-27T17:50:49.201Z",
-  "news": [],
-  "sports": [],
-  "tech": [],
-  "education": [],
+  "updated": "2026-12-27T21:56:22.754Z",
+  "news": [
+    {
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
+      "published": "12/26/2026, 9:21:45 PM",
+      "desc": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
+    },
+    {
+      "title": "Fire crews called after Royal Navy warship HMS Glasgow takes on water",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm79914yllelo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f73f/live/5ea26530-014c-11f2-b31d-41f86b6a9378.jpg",
+      "published": "12/26/2026, 4:57:16 PM",
+      "desc": "The Scottish Fire and Rescue Service said it was called to BAE Systems' Scotstoun site just after 09:30 on Saturday."
+    },
+    {
+      "title": "Harry Potter show streamed by 2.7m on first day as Christmas TV viewing falls",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/ae31/live/9cf9e8c0-014d-11f2-83aa-1be806eb3ef7.jpg",
+      "published": "12/26/2026, 4:34:51 PM",
+      "desc": "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels."
+    },
+    {
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
+      "published": "12/26/2026, 1:21:31 PM",
+      "desc": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
+    }
+  ],
+  "sports": [
+    {
+      "title": "Hull 1-1 Liverpool: Andoni Iraola angry at John Egan equaliser",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/da99/live/8a2091c0-016d-11f2-857b-116d6e26972c.jpg",
+      "published": "12/26/2026, 9:22:10 PM",
+      "desc": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool."
+    },
+    {
+      "title": "Northwestern Breaks Up 4th Down Pass In Pinstripe Bowl Victory Over Virginia",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/college-football/northwestern-breaks-up-fourth-down-pass-in-2014-victory-over-virginia-in-pinstripe-bowl",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/northwestern.jpg?ve=1&tl=1",
+      "published": "12/26/2026, 9:02:37 PM",
+      "desc": "Alijah Jones broke up a fourth-down pass by Beau Pribula with 1:13 remaining and Northwestern hung on for a 20-14 victory over Virginia in the Pinstripe Bowl"
+    },
+    {
+      "title": "Northwestern's defense stops Virginia in Pinstripe Bowl win - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50886318/northwestern-stout-defense-stop-virginia-pinstripe-bowl",
+      "image": "https://a.espncdn.com/photo/2026/1226/r1764423_1296x729_16-9.jpg",
+      "published": "12/26/2026, 9:01:44 PM",
+      "desc": "Alijah Jones broke up a fourth-down pass by Beau Pribula with 1:13 remaining and Northwestern hung on for a 20-14 victory over Virginia on Saturday afternoon in the Pinstripe Bowl."
+    },
+    {
+      "title": "Bengals vs. Colts Live Updates, Score: Perine's 58-Yard Run Sets Up Cincinnati TD",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/live-blog/nfl/bengals-vs-colts-live-updates-score",
+      "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/liveblog-16x94-1.jpg",
+      "published": "12/26/2026, 8:54:42 PM",
+      "desc": "Live updates, score and highlights as the Bengals visit the Colts in a Week 16 matchup."
+    },
+    {
+      "title": "2026-27 NFL Week 16 Best Bets: Back Jags To Cover, Low Scoring In 49ers-Chiefs",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-week-16-best-bets-back-jags-cover-low-scoring-49ers-chiefs",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/05/1294/728/trevor-517.jpg?ve=1&tl=1",
+      "published": "12/26/2026, 8:48:03 PM",
+      "desc": "Geoff Schwartz expects a low-scoring game in Kansas City and likes Jacksonville's elite defense against a fading Cowboys team."
+    },
+    {
+      "title": "Bengals' Chase Brown out vs. Colts; Samaje Perine to be RB1 - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50886237/bengals-chase-brown-vs-colts-samaje-perine-rb1",
+      "image": "https://a.espncdn.com/photo/2026/0812/r1700737_1296x729_16-9.jpg",
+      "published": "12/26/2026, 8:46:34 PM",
+      "desc": "Bengals running back Chase Brown is inactive for Saturday's game against the Colts, and Samaje Perine will serve as the primary option in the backfield."
+    },
+    {
+      "title": "Football gossip: Mateta, Rashford, Balde, Haaland, Olise, Alexander-Arnold",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/962b/live/175bb7a0-0168-11f2-a655-b7e2774b9899.png",
+      "published": "12/26/2026, 8:37:11 PM",
+      "desc": "Manchester United and Barcelona are interested in Crystal Palace's Jean-Philippe Mateta, Barcelona left-back Alejandro Balde is keen joining Liverpool, Newcastle eye strikers in Germany and Croatia, plus more."
+    },
+    {
+      "title": "2026 NFL, CFB Odds: Best Bets For Clemson-Oklahoma St., 49ers-Chiefs",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/2026-nfl-cfb-odds-best-bets-clemson-oklahoma-state-49ers-chiefs",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/chiefs-1226.jpg?ve=1&tl=1",
+      "published": "12/26/2026, 8:30:42 PM",
+      "desc": "Sammy P is playing the contrarian this week. Check out his favorite four picks for the weekend."
+    },
+    {
+      "title": "Hull 1-1 Liverpool: How the players rated",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/dd11/live/547b7f80-015e-11f2-bc13-2bdd798e3731.jpg",
+      "published": "12/26/2026, 7:52:10 PM",
+      "desc": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League."
+    },
+    {
+      "title": "Georgia Safety Rasean Dinkins Arrested On Speeding Charges Ahead Of Peach Bowl",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/college-football/georgia-safety-rasean-dinkins-arrest-details",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/dinkins.jpg?ve=1&tl=1",
+      "published": "12/26/2026, 7:51:25 PM",
+      "desc": "Georgia Bulldogs safety Rasean Dinkins has been arrested for speeding, according to online jail records."
+    },
+    {
+      "title": "Will Howard Time! Here's Every Steelers QB Since Ben Roethlisberger",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/steelers-quarterbacks-will-howard-stats-ben-roethlisberger",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/f2604187-nfl-16x9-1.jpg?ve=1&tl=1",
+      "published": "12/26/2026, 7:41:37 PM",
+      "desc": "Will Howard will be the Pittsburgh Steelers' seventh starting quarterback since Ben Roethlisberger. Here's how each of them have fared."
+    },
+    {
+      "title": "David Moyes: Wayne Rooney says criticism unfair but can he survive latest slump?",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/39fe/live/c712c580-0159-11f2-bc13-2bdd798e3731.jpg",
+      "published": "12/26/2026, 7:37:20 PM",
+      "desc": "Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?"
+    },
+    {
+      "title": "Trent makes Blazers debut after being released by Bucks - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50885757/trent-makes-blazers-debut-being-released-bucks",
+      "image": "https://a.espncdn.com/photo/2017/0802/r239027_1296x729_16-9.jpg",
+      "published": "12/26/2026, 7:24:32 PM",
+      "desc": "Gary Trent Jr. took the court for the Portland Trail Blazers against Washington on Saturday after being released by the Bucks."
+    },
+    {
+      "title": "Kearse rooting for Jets' Bailey to break his rookie sack record - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50885422/kearse-rooting-jets-bailey-break-rookie-sack-record",
+      "image": "https://a.espncdn.com/photo/2022/0112/r960788_1296x729_16-9.jpg",
+      "published": "12/26/2026, 6:21:17 PM",
+      "desc": "Jevon Kearse is amazed that his single-season sack record for rookies has stood for 26 seasons, and now he's ready to hand it off. His message to Jets edge rusher David Bailey: Come get it, kid."
+    },
+    {
+      "title": "Steelers rule out TE Pat Freiermuth (knee, hamstring) - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50885262/steelers-rule-te-pat-freiermuth-knee-hamstring",
+      "image": "https://a.espncdn.com/photo/2026/1226/r1764361_1296x729_16-9.jpg",
+      "published": "12/26/2026, 5:57:50 PM",
+      "desc": "Steelers tight end Pat Freiermuth has been downgraded to out for Sunday's game against the Panthers with knee and hamstring injuries."
+    },
+    {
+      "title": "Tom Brady Gets Spooked By Seahawks' Live Mascot, 'Taima The Hawk'",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/seahawks-live-mascot-taima-the-hawk-tom-brady-reaction",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/nfl-16x9nfl-slay-1.jpg?ve=1&tl=1",
+      "published": "12/26/2026, 5:49:20 PM",
+      "desc": "Tom Brady was scared by the Seattle Seahawks' live mascot, \"Taima the Hawk,\" landing on a fan's head."
+    },
+    {
+      "title": "Fulham 0-4 Brighton: Hinshelwood double helps Brighton move second in Premier League",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/football/live/cmx22kxzd1z9t",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/58eb/live/14a661d0-014b-11f2-b31d-41f86b6a9378.jpg",
+      "published": "12/26/2026, 5:07:22 PM",
+      "desc": "Jack Hinshelwood scores twice to help Brighton climb to second in the Premier League at the expense of a lacklustre Fulham."
+    },
+    {
+      "title": "James Maddison seals Tottenham win to extend Bournemouth's barren streak",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/football/live/cm3vvkx4l22xt",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6a1a/live/d7438200-014a-11f2-857b-116d6e26972c.jpg",
+      "published": "12/26/2026, 5:07:18 PM",
+      "desc": "James Maddison's early goal was enough to give Spurs victory and extend Bournemouth's winless run to seven games."
+    }
+  ],
+  "tech": [
+    {
+      "title": "Moore Threads Teases New Gaming GPU with 50x Ray Tracing Performance and 64 GB VRAM - TechPowerUp",
+      "source": "Techpowerup.com",
+      "url": "https://www.techpowerup.com/356135/moore-threads-teases-new-gaming-gpu-with-50x-ray-tracing-performance-and-64-gb-vram",
+      "image": "https://www.techpowerup.com/img/5BF6hOz1AZnxCm1B.jpg",
+      "published": "12/26/2026, 6:03:50 PM",
+      "desc": "Chinese GPU maker Moore Threads is set to unveil a new gaming graphics card at the MUSA Developer Conference (MDC 2026) in Beijing, scheduled for December 29-30. The new GPU is promised to deliver significant performance improvements in ray tracing, game rend…"
+    },
+    {
+      "title": "You should 100% change these Android settings right now [Video] - 9to5Google",
+      "source": "9to5google.com",
+      "url": "http://9to5google.com/2026/12/26/you-should-100-change-these-android-settings-right-now-video/",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Pixel-9a-with-App-bubbles.jpg?quality=82&strip=all&resize=1200,628",
+      "published": "12/26/2026, 5:00:00 PM",
+      "desc": "For whatever reason, Android, as customizable as it is, has a ton of settings disabled by default. You should enable these now."
+    },
+    {
+      "title": "007 First Light Underwent A Major Late-Development Overhaul After Disappointing Feedback - Polygon.com",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/007-first-light-development-overhaul/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/007-first-light-cast-cameos-patrick-gibson.jpg?w=1600&h=900&fit=crop",
+      "published": "12/26/2026, 4:36:33 PM",
+      "desc": "The social-focused gameplay sections of 007 First Light gave IO Interactive some trouble before launch, the studio told Polygon in an interview."
+    },
+    {
+      "title": "One UI 9.5 is Samsung's next big update: Here are 3 of its best features - SamMobile",
+      "source": "SamMobile",
+      "url": "https://www.sammobile.com/news/one-ui-9-5-samsung-next-big-update-3-best-features/",
+      "image": "https://www.sammobile.com/wp-content/uploads/2026/11/Samsung-One-UI-9.5-8.jpg",
+      "published": "12/26/2026, 4:08:00 PM",
+      "desc": "From a proper app lock to wallpapers that move as you tilt your phone, here are three of Samsung One UI 9.5's best features."
+    },
+    {
+      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield - TechCrunch",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+      "published": "12/26/2026, 4:00:00 PM",
+      "desc": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special."
+    },
+    {
+      "title": "Best modifiers to choose in Escape from Tarkov's UNTAR Control guide. Analysis of most efficient upside and downside options in second season wipe of EFT - escorenews.com",
+      "source": "Escorenews.com",
+      "url": "https://escorenews.com/en/article/82734-best-modifiers-to-choose-in-escape-from-tarkov-s-untar-control-guide-analysis-of-most-efficient-upside-and-downside-options-in-second-season-wipe-of-eft",
+      "image": "",
+      "published": "12/26/2026, 3:20:00 PM",
+      "desc": ""
+    },
+    {
+      "title": "Final Fantasy 7 Rebirth's New Path Tracing Mod Is Incredible - Digital Foundry",
+      "source": "Digitalfoundry.net",
+      "url": "https://www.digitalfoundry.net/features/final-fantasy-7-rebirths-new-path-tracing-mod-is-incredible",
+      "image": "https://images.digitalfoundry.net/37f0dc0200066/1280x720.jpg",
+      "published": "12/26/2026, 3:00:00 PM",
+      "desc": "A wakeup call for Square Enix?"
+    },
+    {
+      "title": "Xbox Game Pass: All Games Coming Soon In January 2027 - Pure Xbox",
+      "source": "Pure Xbox",
+      "url": "https://www.purexbox.com/guides/xbox-game-pass-all-games-coming-soon-in-january-2027",
+      "image": "https://images.purexbox.com/09fa2af3d41cd/1280x720.jpg",
+      "published": "12/26/2026, 2:30:00 PM",
+      "desc": "All the confirmed reveals so far"
+    }
+  ],
+  "education": [
+    {
+      "title": "UK school's Christmas lunch sparks wider debate over Britain's cultural identity",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/world/uk-schools-christmas-lunch-sparks-wider-debate-over-britains-cultural-identity",
+      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/halal-food-advertisement.jpg",
+      "published": "12/24/2026, 6:28:26 PM",
+      "desc": "Prominent educator Katharine Birbalsingh discusses Britain's changing culture after parents learned only halal turkey was served at a school Christmas lunch."
+    },
+    {
+      "title": "From classroom to cleanroom: a new perspective on manufacturing careers",
+      "source": "TechRadar",
+      "url": "https://www.techradar.com/pro/from-classroom-to-cleanroom-a-new-perspective-on-manufacturing-careers",
+      "image": "https://cdn.mos.cms.futurecdn.net/mR2722QpcTxgKEAa8Ne5sL-2560-80.jpg",
+      "published": "12/24/2026, 10:41:13 AM",
+      "desc": "What comes to mind when you picture a career in manufacturing? This article explores why early exposure can make a difference – and what happens when young people get to see modern manufacturing for themselves."
+    },
+    {
+      "title": "Iran: How war and poverty are militarizing classrooms",
+      "source": "DW (English)",
+      "url": "https://www.dw.com/en/iran-how-war-and-poverty-are-militarizing-classrooms/a-80239713",
+      "image": "https://static.dw.com/image/80227588_804.jpg",
+      "published": "12/16/2026, 2:31:00 PM",
+      "desc": "As Iranian state TV airs weapons tutorials and firearms booths appear at pro-government rallies, parents and teachers warn that authorities are using schools and poverty to draw minors into paramilitary networks."
+    },
+    {
+      "title": "Meghan Markle Latest: Surprise School Visit With Harry, Radio Debut And Reported Plan To Buy UK Home In 2027",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/prince-harry-meghan-shropshire-school-visit-uk-home-1880448",
+      "image": "https://d.ibtimes.com.au/en/full/207912/meghan-markle.jpg?w=1600&h=900&q=88&f=c4672001a0aaee628b8561d3bbd6a31a",
+      "published": "12/14/2026, 9:05:01 AM",
+      "desc": "Prince Harry and Meghan visited Muxton Primary School in Shropshire to see the Invictus Games INSPIRE programme, as reports discussed their plans to seek a permanent UK home."
+    },
+    {
+      "title": "Skiving pupils, bullies in the classrooms and schools in decline. Yet the brass-necked SNP hail this as a success...",
+      "source": "Dailymail.com",
+      "url": "https://www.dailymail.com/news/article-16357939/Skiving-pupils-bullies-classrooms-schools-decline-brass-necked-SNP-hail-success.html",
+      "image": "https://i.dailymail.com/1s/2026/12/09/20/112995919-0-image-a-58_1796846524506.jpg",
+      "published": "12/9/2026, 8:13:56 PM",
+      "desc": "It would have seemed almost impossible 40 years ago, when Scottish education was not just the envy of the UK but of the world"
+    },
+    {
+      "title": "Ex-teacher at world-famous BRIT School that made Adele and Amy Winehouse into stars is arrested for alleged historic grooming of pupils",
+      "source": "Dailymail.com",
+      "url": "https://www.dailymail.com/news/article-16354799/Ex-teacher-world-famous-BRIT-School-arrested-alleged-historic-grooming-pupils.html",
+      "image": "https://i.dailymail.com/1s/2026/12/08/19/112974299-0-image-a-14_1796756544687.jpg",
+      "published": "12/9/2026, 12:01:55 AM",
+      "desc": "Met Police has confirmed an 'ongoing investigation into allegations of grooming' at the performing arts school and said that multiple victims are being supported by specialist officers."
+    },
+    {
+      "title": "Scotland's schools are in the grip of a 'truancy epidemic'",
+      "source": "Dailymail.com",
+      "url": "https://www.dailymail.com/news/article-16354841/Scotlands-schools-grip-truancy-epidemic.html",
+      "image": "https://i.dailymail.com/1s/2026/12/08/19/112974643-0-image-m-40_1796757668836.jpg",
+      "published": "12/8/2026, 7:29:08 PM",
+      "desc": "Scotland's schools are in the grip of a 'truancy epidemic' with nearly four out of ten secondary pupils missing for at least a tenth of the school year, shocking new figures reveal."
+    },
+    {
+      "title": "State primary schools are demanding Muslim girls as young as five wear hijabs in classroom despite education secretary saying it is not acceptable",
+      "source": "Dailymail.com",
+      "url": "https://www.dailymail.com/news/article-16348935/State-primary-schools-demanding-Muslim-girls-young-five-wear-hijabs-classroom-despite-education-secretary-saying-not-acceptable.html",
+      "image": "https://i.dailymail.com/1s/2026/12/06/13/112931525-0-image-a-11_1796565252275.jpg",
+      "published": "12/6/2026, 1:57:53 PM",
+      "desc": "Schools are listing hijabs among compulsory uniform for Muslim girls as young as five - in apparent defiance of Education Secretary Lucy Powell."
+    }
+  ],
   "music": [
     {
       "rank": 1,
@@ -52,24 +360,6 @@
     },
     {
       "rank": 6,
-      "title": "Snowman",
-      "artist": "Sia",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/85/c3/21/85c32113-1c4c-571c-7602-88f568d8081c/075679861016.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/4c/43/2e4c43fb-efc6-4ea4-ffd2-141511e9a69e/mzaf_11409859438872626218.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/snowman/1440098012?i=1440098017&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Sia%20Snowman"
-    },
-    {
-      "rank": 7,
-      "title": "The Sun Will Never Settle",
-      "artist": "Kingfishr",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/71/a7/0b71a77c-c647-8c58-ed0a-21beadc44a4d/075679579034.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/fe/d0/5efed024-dde2-d546-3296-2fbc6805de80/mzaf_1822292230437382423.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/the-sun-will-never-settle/6768830561?i=6768830564&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Kingfishr%20The%20Sun%20Will%20Never%20Settle"
-    },
-    {
-      "rank": 8,
       "title": "Boston",
       "artist": "STELLA LEFTY",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/de/5e/7cde5e7a-612d-9714-d34c-1eb234c85ebb/810129961546.jpg/300x300bb.jpg",
@@ -78,22 +368,40 @@
       "searchUrl": "https://www.youtube.com/results?search_query=STELLA%20LEFTY%20Boston"
     },
     {
+      "rank": 7,
+      "title": "Snowman",
+      "artist": "Sia",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/85/c3/21/85c32113-1c4c-571c-7602-88f568d8081c/075679861016.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/4c/43/2e4c43fb-efc6-4ea4-ffd2-141511e9a69e/mzaf_11409859438872626218.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/snowman/1440098012?i=1440098017&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Sia%20Snowman"
+    },
+    {
+      "rank": 8,
+      "title": "Choosin' Texas",
+      "artist": "Ella Langley",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/49/4c/38494cb4-f9e0-1db4-0b84-8c478cb55390/mzaf_4251933786704889664.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/choosin-texas/1844932149?i=1844932150&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Ella%20Langley%20Choosin'%20Texas"
+    },
+    {
       "rank": 9,
+      "title": "The Sun Will Never Settle",
+      "artist": "Kingfishr",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/71/a7/0b71a77c-c647-8c58-ed0a-21beadc44a4d/075679579034.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/fe/d0/5efed024-dde2-d546-3296-2fbc6805de80/mzaf_1822292230437382423.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/the-sun-will-never-settle/6768830561?i=6768830564&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Kingfishr%20The%20Sun%20Will%20Never%20Settle"
+    },
+    {
+      "rank": 10,
       "title": "Merry Guffmas (feat. Majestic)",
       "artist": "Jamie O'Hara & Jason Cundy",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/21/24/d5/2124d5d2-efa2-3df7-0924-4dee6a665716/711641556077.jpg/300x300bb.jpg",
       "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/99/81/7d99818f-5320-e9da-0c18-e06277a83fc1/mzaf_8391870110873543520.plus.aac.p.m4a",
       "appleUrl": "https://music.apple.com/gb/album/merry-guffmas-feat-majestic/6845050811?i=6845050815&uo=4",
       "searchUrl": "https://www.youtube.com/results?search_query=Jamie%20O'Hara%20%26%20Jason%20Cundy%20Merry%20Guffmas%20(feat.%20Majestic)"
-    },
-    {
-      "rank": 10,
-      "title": "Let's Raise a Glass",
-      "artist": "The Hawkstone Farmers Choir",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/03/f3/fd/03f3fdcc-c963-f07b-3fd0-f104f50e5f0a/711641279419.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/3c/22/a33c22e3-e591-0f2d-a3cf-10278a90db4e/mzaf_6295786402044165394.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/lets-raise-a-glass/6835438444?i=6835438575&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=The%20Hawkstone%20Farmers%20Choir%20Let's%20Raise%20a%20Glass"
     },
     {
       "rank": 11,
@@ -106,15 +414,6 @@
     },
     {
       "rank": 12,
-      "title": "Choosin' Texas",
-      "artist": "Ella Langley",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/49/4c/38494cb4-f9e0-1db4-0b84-8c478cb55390/mzaf_4251933786704889664.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/choosin-texas/1844932149?i=1844932150&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Ella%20Langley%20Choosin'%20Texas"
-    },
-    {
-      "rank": 13,
       "title": "Great Expectation",
       "artist": "SIENNA SPIRO",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/1e/1b/c61e1b6d-e9dd-40ca-916a-223e1dc5a269/26UMGIM51349.rgb.jpg/300x300bb.jpg",
@@ -123,22 +422,31 @@
       "searchUrl": "https://www.youtube.com/results?search_query=SIENNA%20SPIRO%20Great%20Expectation"
     },
     {
+      "rank": 13,
+      "title": "Let's Raise a Glass",
+      "artist": "The Hawkstone Farmers Choir",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/03/f3/fd/03f3fdcc-c963-f07b-3fd0-f104f50e5f0a/711641279419.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/3c/22/a33c22e3-e591-0f2d-a3cf-10278a90db4e/mzaf_6295786402044165394.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/lets-raise-a-glass/6835438444?i=6835438575&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=The%20Hawkstone%20Farmers%20Choir%20Let's%20Raise%20a%20Glass"
+    },
+    {
       "rank": 14,
-      "title": "Last Christmas (Single Version)",
-      "artist": "Wham!",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/59/f2/0a59f205-382d-f0a0-32ac-e7a61ad840d0/mzaf_7929677222644259686.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/last-christmas-single-version/202117886?i=202117984&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Wham!%20Last%20Christmas%20(Single%20Version)"
+      "title": "Man I Need",
+      "artist": "Olivia Dean",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/bb/5b/42bb5b21-2550-6205-bf3c-334b0e7d6199/mzaf_17462928687872215879.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/man-i-need/1817609404?i=1817609509&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Olivia%20Dean%20Man%20I%20Need"
     },
     {
       "rank": 15,
-      "title": "My Body Isn't Ready",
-      "artist": "sombr",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2f/1d/f6/2f1df6d3-09e2-e0a2-2e2b-fd5bb05be1ab/054391214515.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/fc/02/8dfc0240-e88d-aad3-6250-be1a0647a626/mzaf_8060606026433109264.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/my-body-isnt-ready/6781074078?i=6781074080&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=sombr%20My%20Body%20Isn't%20Ready"
+      "title": "Rise Slow",
+      "artist": "Kimo Sounds",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/27/8a/23278a46-aa21-30f3-9e68-213772c53ea7/825181567094.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/8e/48/578e4876-2078-c1fd-d059-545e35825e95/mzaf_12624640908717768465.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/rise-slow/6789752111?i=6789752112&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Kimo%20Sounds%20Rise%20Slow"
     }
   ],
   "movies": [
@@ -213,6 +521,15 @@
       "poster": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
       "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "url": "https://www.themoviedb.org/movie/791523"
+    },
+    {
+      "rank": 9,
+      "title": "I Play Rocky",
+      "year": "2026",
+      "cert": "12A",
+      "poster": "https://image.tmdb.org/t/p/w342/dvIH9e3WyiyRwFaZF6D8k3FBJgp.jpg",
+      "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+      "url": "https://www.themoviedb.org/movie/1286656"
     }
   ],
   "tv": [
