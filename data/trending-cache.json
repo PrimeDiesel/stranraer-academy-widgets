@@ -1,329 +1,12 @@
 {
-  "updated": "2026-12-27T11:38:39.395Z",
-  "news": [
-    {
-      "title": "UK weather: Met Office issues Boxing Day yellow warning as rain and wind forecast",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_weather/1200/cpsprodpb/76c5/live/a1ede160-0111-11f2-b81a-f362390df9b6.jpg",
-      "published": "12/26/2026, 10:09:42 AM",
-      "desc": "After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains"
-    },
-    {
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
-      "published": "12/26/2026, 8:34:20 AM",
-      "desc": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations."
-    },
-    {
-      "title": "BBC News Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5aff/live/4965d350-fd5a-11f1-b462-6bbda1ac84cb.jpg",
-      "published": "12/26/2026, 12:00:29 AM",
-      "desc": "How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year."
-    },
-    {
-      "title": "Harry Potter fans and critics give their verdicts on new TV show",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e978/live/150ff190-0065-11f2-b462-6bbda1ac84cb.jpg",
-      "published": "12/25/2026, 1:00:11 PM",
-      "desc": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here."
-    }
-  ],
-  "sports": [
-    {
-      "title": "Premier League LIVE: Build-up, team news, match stats, live text updates & radio commentary from across the Premier League",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/football/live/cw33gzx0yv51t",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/dd53/live/96cdef50-011b-11f2-a460-354617f065bd.jpg",
-      "published": "12/26/2026, 11:22:14 AM",
-      "desc": "Follow live text commentary as Aston Villa host Leeds in the fist of seven Premier League games on Boxing Day."
-    },
-    {
-      "title": "NFL: Chicago Bears secure play-off spot as Buffalo Bills close in on AFC top seed",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/2aea/live/0b10bc10-010f-11f2-854d-b36a61839c45.jpg",
-      "published": "12/26/2026, 10:22:12 AM",
-      "desc": "The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC top seed after victory on Christmas Day."
-    },
-    {
-      "title": "NBA: LeBron James and son Bronny make history as Philadelphia 76ers beat LA Lakers",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/fa63/live/a4b5dc00-0106-11f2-83aa-1be806eb3ef7.jpg",
-      "published": "12/26/2026, 9:07:13 AM",
-      "desc": "LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game."
-    },
-    {
-      "title": "Tony Pulis column: Manchester City's Donnarumma problem",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/9131/live/c410aea0-ff20-11f1-884f-bfae41121104.jpg",
-      "published": "12/26/2026, 8:52:15 AM",
-      "desc": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season."
-    },
-    {
-      "title": "F1 Academy: Alisha Palmowski's journey from Glossop to title",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/b46d/live/98565230-fde8-11f1-aeca-836e7cd560a6.jpg",
-      "published": "12/26/2026, 8:07:08 AM",
-      "desc": "After winning the F1 Academy title, Alisha Palmowski is preparing to compete at the Race of Champions, an event she once watched as a young fan."
-    },
-    {
-      "title": "South Africa vs England LIVE: Second Test, day one, Centurion - cricket score & updates",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/cricket/live/c992817ynjlt",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5309/live/6ad67490-ffbc-11f1-a578-fdf7a44aa0ac.jpg",
-      "published": "12/26/2026, 7:52:13 AM",
-      "desc": "Follow live text updates from the opening day of the second Test as England face South Africa in Centurion."
-    },
-    {
-      "title": "JSN torches All-Pro McDuffie, keeps pace for all-time record - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record",
-      "image": "https://a.espncdn.com/photo/2026/1226/r1764262_1024x576_16-9.jpg",
-      "published": "12/26/2026, 7:23:52 AM",
-      "desc": "Seahawks star WR Jaxon Smith-Njigba made more history after torching All-Pro CB Trent McDuffie for 121 yards and the go-ahead TD."
-    },
-    {
-      "title": "BBC Sport's daily football quizzes: Who Am I?, Five in Five and Brainteaser",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/football/articles/cm7448219y40o",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
-      "published": "12/26/2026, 6:52:07 AM",
-      "desc": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
-    },
-    {
-      "title": "Liverpool tactics: Are Andoni Iraola's side working smarter - not harder?",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/1e9c/live/0f557cb0-ff85-11f1-9fa0-6d7365de9e4a.jpg",
-      "published": "12/26/2026, 6:52:06 AM",
-      "desc": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?"
-    },
-    {
-      "title": "Rams' Sean McVay takes blame for ill-fated QB sneak in loss - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/50882495/rams-sean-mcvay-takes-blame-ill-fated-qb-sneak-loss",
-      "image": "https://a.espncdn.com/photo/2026/1226/r1764257_1024x576_16-9.jpg",
-      "published": "12/26/2026, 6:14:07 AM",
-      "desc": "Rams coach Sean McVay took the blame for a fourth-down playcall that tilted momentum in Friday's loss to the Seahawks."
-    },
-    {
-      "title": "Sean McVay Takes Blame for Costly Fourth-Down Call in Loss to Seahawks",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/nfl/sean-mcvay-takes-blame-costly-fourth-down-call-loss-seahawks",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/sean-mcvay-16x9-3.jpg?ve=1&tl=1",
-      "published": "12/26/2026, 6:05:41 AM",
-      "desc": "Sean McVay did not hide from the decision that saw the Rams playoff chances dwindle to 1% on Christmas night."
-    },
-    {
-      "title": "Jaxon Smith-Njigba Says He 'Cannot Be Stopped' After Seahawks Beat Rams",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/nfl/jaxon-smith-njigba-says-he-cannot-stopped-after-seahawks-beat-rams",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/jsnlfg.jpg?ve=1&tl=1",
-      "published": "12/26/2026, 5:50:12 AM",
-      "desc": "Jaxon Smith-Njigba is the LFG Player of the Game after a Christmas night performance that helped push the Seattle Seahawks closer to the playoffs."
-    },
-    {
-      "title": "JSN Buries The Rams: 3 Takeaways From The Seahawks' Win Over Los Angeles",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/nfl/los-angeles-rams-vs-seattle-seahawks-nfl-takeaways-december-25-2026",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/2033dc9b-nfl-16x9-1.jpg?ve=1&tl=1",
-      "published": "12/26/2026, 4:32:58 AM",
-      "desc": "The Rams couldn't contain Jaxon Smith-Njigba on Friday night, when Matthew Stafford struggled mightily. Here are Eric Williams' takeaways."
-    },
-    {
-      "title": "LeBron gets mixed reception but reflects fondly on L.A. - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50881903/lebron-gets-mixed-reception-reflects-fondly-la",
-      "image": "https://a.espncdn.com/photo/2026/1226/r1764241_1023x682_3-2.jpg",
-      "published": "12/26/2026, 3:48:42 AM",
-      "desc": "LeBron James reflected on his time in L.A. fondly after his first game against the Lakers since departing to Philadelphia in free agency."
-    },
-    {
-      "title": "Bronny guards LeBron, bests dad in NBA's 1st father-son duel - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50881751/bronny-guards-lebron-bests-dad-nba-1st-father-son-duel",
-      "image": "https://a.espncdn.com/photo/2026/1226/r1764238_1024x576_16-9.jpg",
-      "published": "12/26/2026, 3:17:11 AM",
-      "desc": "Bronny James got the best of LeBron in the NBA's first ever father-son duo to play against one another after successfully defending the elder James' fadeaway jumper."
-    },
-    {
-      "title": "Bills WR DJ Moore returns from injury scare to catch key TD - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/50881668/bills-wr-dj-moore-returns-injury-scare-catch-key-td",
-      "image": "https://a.espncdn.com/photo/2026/1226/r1764231_1024x576_16-9.jpg",
-      "published": "12/26/2026, 2:48:53 AM",
-      "desc": "DJ Moore bounced back from what looked like could be a season-ending injury to catch the game-deciding TD off a 46-yard heave from Josh Allen."
-    },
-    {
-      "title": "Broncos' Bryant owns late fumble, Nix expresses faith in WR - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/50881598/broncos-bryant-owns-late-fumble-nix-expresses-faith-wr",
-      "image": "https://a.espncdn.com/photo/2026/1226/r1764227_1024x576_16-9.jpg",
-      "published": "12/26/2026, 2:28:00 AM",
-      "desc": "Pat Bryant took responsibility after his fumble ended a late Broncos rally in a loss to the Bills and QB Bo Nix said he'll have no hesitation going back to Bryant in a big moment."
-    },
-    {
-      "title": "Bears Keep Finding New Ways To Win, And It's What Makes Them Dangerous",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/nfl/bears-keep-finding-ways-win-nfc-north-within-reach",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/winning-ways.jpg?ve=1&tl=1",
-      "published": "12/26/2026, 1:32:24 AM",
-      "desc": "The Chicago Bears held off the Green Bay Packers, 21-19, on Friday at Soldier Field to improve to 12-3 and clinch a playoff berth for the second straight season."
-    }
-  ],
-  "tech": [
-    {
-      "title": "Pick up Windows 11 Pro for $9.97 while you can - Mashable",
-      "source": "Mashable",
-      "url": "https://mashable.com/tech/dec-25-microsoft-windows-11-pro-deal",
-      "image": "https://helios-i.mashable.com/imagery/articles/043GQhuGcSTgKofA946GR8m/hero-image.fill.size_1200x675.v1797424220.png",
-      "published": "12/26/2026, 10:08:18 AM",
-      "desc": "Includes Copilot AI assistant."
-    },
-    {
-      "title": "Man pays cash for 5 items at a Walmart self checkout, then says a worker allegedly ran up and snatched his bag: ‘You didn’t pay for that’ - Yahoo",
-      "source": "The Mary Sue",
-      "url": "https://www.themarysue.com/man-pays-cash-for-5-items-at-a-walmart-self-checkout-then-says-a-worker-allegedly-ran-up-and-snatched-his-bag-you-didnt-pay-for-that/",
-      "image": "https://s.yimg.com/lo/mysterio/api/cd821c5aee071663ba7e047d7a8366c91dd2b3ea8413b9294aae4e872deb1da1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_mary_sue_427%2F986e747325209d9b2813b4ac6baa690f.jpg",
-      "published": "12/26/2026, 4:15:00 AM",
-      "desc": "A man says a Walmart worker snatched his bag and accused him of not paying after he bought five items with cash at a self-checkout, according to The Nerd Sta..."
-    },
-    {
-      "title": "WeAreAllScrewed Is The Fallout Simulator You Wish We Didn’t Need - Hackaday",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcl9FTG0yeDFGWnJnQTdaUVl6WHdRUzl1TG8xT2ZpbDBWV0w4aHdDXzJNRmlneVJRQzI4M2swc3BHVVlDNC1SZ1NfNGRGbE1CS3VacnhZOC0yRmdFUVlHUWVGUm9nQ3hncWZjRHpwdXdybGRFc3I1bkhNVk5aWDdoNEpFbnZvcklZUV93Y2xUcUpDMlJYM1cwb0JFUlk?oc=5",
-      "image": "",
-      "published": "12/26/2026, 3:00:00 AM",
-      "desc": ""
-    },
-    {
-      "title": "Japanese game creators discuss 2027 ambitions - Gematsu",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions",
-      "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Famitsu-Creator-Interviews-2027_12-25-26.jpg",
-      "published": "12/26/2026, 1:27:49 AM",
-      "desc": "Famitsu has published the 2027 edition of its annual end-of-year interviews with Japanese game creators. The website interviewed 182 creators this year, several of which tease new titles and announ…"
-    },
-    {
-      "title": "The 25 Best Switch 2 Games - Polygon.com",
-      "source": "Polygon",
-      "url": "https://www.polygon.com/best-switch-2-games-december-2026/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/zelda-ocarina-of-time-great-deku-tree-and-link.jpg?w=1600&h=900&fit=crop",
-      "published": "12/26/2026, 12:24:00 AM",
-      "desc": "The best Nintendo Switch 2 games include Zelda: Ocarina of Time, Fire Emblem: Fortune's Weave, and plenty more."
-    },
-    {
-      "title": "Which Windows Laptop Is The Equivalent To The M6 MacBook Pro? - BGR",
-      "source": "BGR",
-      "url": "https://www.bgr.com/2353573/windows-laptop-equivalent-to-m6-macbook-pro/",
-      "image": "https://www.bgr.com/img/gallery/which-windows-laptop-is-the-equivalent-to-the-m6-macbook-pro/l-intro-1797900142.jpg",
-      "published": "12/25/2026, 11:47:00 PM",
-      "desc": "If you like the look of Apple's latest MacBook Pro but don't want to jump into Apple's ecosystem just yet, there are Windows equivalents you can look at."
-    },
-    {
-      "title": "Android Circuit: Galaxy S27 Ultra Pricing, Google’s MiniPC, LineageOS For Gaming - Forbes",
-      "source": "Forbes",
-      "url": "https://www.forbes.com/sites/ewanspence/2026/12/25/android-news-headlines-galaxy-s27-ultra-galaxy-ai-lineageos-lawnchair-googlebook-os/",
-      "image": "",
-      "published": "12/25/2026, 11:45:33 PM",
-      "desc": ""
-    },
-    {
-      "title": "Bethesda First-Person Shooter Free for 24 Hours - ComicBook.com",
-      "source": "ComicBook.com",
-      "url": "http://comicbook.com/gaming/news/bethesda-free-game-first-person-shooter-december-25/",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2025/02/b-e-t-h-e-s-d-a.png?resize=2000,1125",
-      "published": "12/25/2026, 11:02:40 PM",
-      "desc": "A Bethesda first-person shooter game is free to download and keep, but only for roughly the next 24 hours."
-    }
-  ],
-  "education": [
-    {
-      "title": "UK school's Christmas lunch sparks wider debate over Britain's cultural identity",
-      "source": "Fox News",
-      "url": "https://www.foxnews.com/world/uk-schools-christmas-lunch-sparks-wider-debate-over-britains-cultural-identity",
-      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/halal-food-advertisement.jpg",
-      "published": "12/24/2026, 6:28:26 PM",
-      "desc": "Prominent educator Katharine Birbalsingh discusses Britain's changing culture after parents learned only halal turkey was served at a school Christmas lunch."
-    },
-    {
-      "title": "From classroom to cleanroom: a new perspective on manufacturing careers",
-      "source": "TechRadar",
-      "url": "https://www.techradar.com/pro/from-classroom-to-cleanroom-a-new-perspective-on-manufacturing-careers",
-      "image": "https://cdn.mos.cms.futurecdn.net/mR2722QpcTxgKEAa8Ne5sL-2560-80.jpg",
-      "published": "12/24/2026, 10:41:13 AM",
-      "desc": "What comes to mind when you picture a career in manufacturing? This article explores why early exposure can make a difference – and what happens when young people get to see modern manufacturing for themselves."
-    },
-    {
-      "title": "Iran: How war and poverty are militarizing classrooms",
-      "source": "DW (English)",
-      "url": "https://www.dw.com/en/iran-how-war-and-poverty-are-militarizing-classrooms/a-80239713",
-      "image": "https://static.dw.com/image/80227588_804.jpg",
-      "published": "12/16/2026, 2:31:00 PM",
-      "desc": "As Iranian state TV airs weapons tutorials and firearms booths appear at pro-government rallies, parents and teachers warn that authorities are using schools and poverty to draw minors into paramilitary networks."
-    },
-    {
-      "title": "Meghan Markle Latest: Surprise School Visit With Harry, Radio Debut And Reported Plan To Buy UK Home In 2027",
-      "source": "Ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/prince-harry-meghan-shropshire-school-visit-uk-home-1880448",
-      "image": "https://d.ibtimes.com.au/en/full/207912/meghan-markle.jpg?w=1600&h=900&q=88&f=c4672001a0aaee628b8561d3bbd6a31a",
-      "published": "12/14/2026, 9:05:01 AM",
-      "desc": "Prince Harry and Meghan visited Muxton Primary School in Shropshire to see the Invictus Games INSPIRE programme, as reports discussed their plans to seek a permanent UK home."
-    },
-    {
-      "title": "Skiving pupils, bullies in the classrooms and schools in decline. Yet the brass-necked SNP hail this as a success...",
-      "source": "Dailymail.com",
-      "url": "https://www.dailymail.com/news/article-16357939/Skiving-pupils-bullies-classrooms-schools-decline-brass-necked-SNP-hail-success.html",
-      "image": "https://i.dailymail.com/1s/2026/12/09/20/112995919-0-image-a-58_1796846524506.jpg",
-      "published": "12/9/2026, 8:13:56 PM",
-      "desc": "It would have seemed almost impossible 40 years ago, when Scottish education was not just the envy of the UK but of the world"
-    },
-    {
-      "title": "Ex-teacher at world-famous BRIT School that made Adele and Amy Winehouse into stars is arrested for alleged historic grooming of pupils",
-      "source": "Dailymail.com",
-      "url": "https://www.dailymail.com/news/article-16354799/Ex-teacher-world-famous-BRIT-School-arrested-alleged-historic-grooming-pupils.html",
-      "image": "https://i.dailymail.com/1s/2026/12/08/19/112974299-0-image-a-14_1796756544687.jpg",
-      "published": "12/9/2026, 12:01:55 AM",
-      "desc": "Met Police has confirmed an 'ongoing investigation into allegations of grooming' at the performing arts school and said that multiple victims are being supported by specialist officers."
-    },
-    {
-      "title": "Scotland's schools are in the grip of a 'truancy epidemic'",
-      "source": "Dailymail.com",
-      "url": "https://www.dailymail.com/news/article-16354841/Scotlands-schools-grip-truancy-epidemic.html",
-      "image": "https://i.dailymail.com/1s/2026/12/08/19/112974643-0-image-m-40_1796757668836.jpg",
-      "published": "12/8/2026, 7:29:08 PM",
-      "desc": "Scotland's schools are in the grip of a 'truancy epidemic' with nearly four out of ten secondary pupils missing for at least a tenth of the school year, shocking new figures reveal."
-    },
-    {
-      "title": "State primary schools are demanding Muslim girls as young as five wear hijabs in classroom despite education secretary saying it is not acceptable",
-      "source": "Dailymail.com",
-      "url": "https://www.dailymail.com/news/article-16348935/State-primary-schools-demanding-Muslim-girls-young-five-wear-hijabs-classroom-despite-education-secretary-saying-not-acceptable.html",
-      "image": "https://i.dailymail.com/1s/2026/12/06/13/112931525-0-image-a-11_1796565252275.jpg",
-      "published": "12/6/2026, 1:57:53 PM",
-      "desc": "Schools are listing hijabs among compulsory uniform for Muslim girls as young as five - in apparent defiance of Education Secretary Lucy Powell."
-    }
-  ],
+  "updated": "2026-12-27T17:50:49.201Z",
+  "news": [],
+  "sports": [],
+  "tech": [],
+  "education": [],
   "music": [
     {
       "rank": 1,
-      "title": "Christmassy",
-      "artist": "Staying Relevant & Florrie Bark",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/70/6b/36/706b36bb-a998-893e-d4a4-e2a16590fe9e/131257.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/2a/3d/d02a3d61-9a0b-ee69-e01f-95e538adf4cc/mzaf_3357850501842964570.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/christmassy/6840085178?i=6840085181&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Staying%20Relevant%20%26%20Florrie%20Bark%20Christmassy"
-    },
-    {
-      "rank": 2,
       "title": "Babydoll",
       "artist": "Jamie Miller",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/15/d2/e615d28f-70b5-e43a-b3c8-460dca39c9e5/26UMGIM97516.rgb.jpg/300x300bb.jpg",
@@ -332,22 +15,31 @@
       "searchUrl": "https://www.youtube.com/results?search_query=Jamie%20Miller%20Babydoll"
     },
     {
-      "rank": 3,
-      "title": "Touched by the BBC",
-      "artist": "Crewkerne Gazette",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/77/00/397700c9-7feb-60e0-79fd-03e169251e3d/artwork.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/bd/1f/2fbd1f60-23e4-61c7-8c41-fa5387ec3bbd/mzaf_530513835571479.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/touched-by-the-bbc/6842685661?i=6842685662&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Crewkerne%20Gazette%20Touched%20by%20the%20BBC"
+      "rank": 2,
+      "title": "Christmassy",
+      "artist": "Staying Relevant & Florrie Bark",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/70/6b/36/706b36bb-a998-893e-d4a4-e2a16590fe9e/131257.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/2a/3d/d02a3d61-9a0b-ee69-e01f-95e538adf4cc/mzaf_3357850501842964570.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/christmassy/6840085178?i=6840085181&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Staying%20Relevant%20%26%20Florrie%20Bark%20Christmassy"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "Stop The Wedding!",
       "artist": "Ashe",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/300x300bb.jpg",
       "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/5b/f7/f25bf72b-3eaa-4f4e-76bd-00d5fd9ea2b9/mzaf_15368875546218592546.plus.aac.p.m4a",
       "appleUrl": "https://music.apple.com/gb/album/stop-the-wedding/6795697684?i=6795697687&uo=4",
       "searchUrl": "https://www.youtube.com/results?search_query=Ashe%20Stop%20The%20Wedding!"
+    },
+    {
+      "rank": 4,
+      "title": "Touched by the BBC",
+      "artist": "Crewkerne Gazette",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/77/00/397700c9-7feb-60e0-79fd-03e169251e3d/artwork.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/bd/1f/2fbd1f60-23e4-61c7-8c41-fa5387ec3bbd/mzaf_530513835571479.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/touched-by-the-bbc/6842685661?i=6842685662&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Crewkerne%20Gazette%20Touched%20by%20the%20BBC"
     },
     {
       "rank": 5,
@@ -360,24 +52,6 @@
     },
     {
       "rank": 6,
-      "title": "Let's Raise a Glass",
-      "artist": "The Hawkstone Farmers Choir",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/03/f3/fd/03f3fdcc-c963-f07b-3fd0-f104f50e5f0a/711641279419.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/3c/22/a33c22e3-e591-0f2d-a3cf-10278a90db4e/mzaf_6295786402044165394.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/lets-raise-a-glass/6835438444?i=6835438575&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=The%20Hawkstone%20Farmers%20Choir%20Let's%20Raise%20a%20Glass"
-    },
-    {
-      "rank": 7,
-      "title": "Merry Guffmas (feat. Majestic)",
-      "artist": "Jamie O'Hara & Jason Cundy",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/21/24/d5/2124d5d2-efa2-3df7-0924-4dee6a665716/711641556077.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/99/81/7d99818f-5320-e9da-0c18-e06277a83fc1/mzaf_8391870110873543520.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/merry-guffmas-feat-majestic/6845050811?i=6845050815&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Jamie%20O'Hara%20%26%20Jason%20Cundy%20Merry%20Guffmas%20(feat.%20Majestic)"
-    },
-    {
-      "rank": 8,
       "title": "Snowman",
       "artist": "Sia",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/85/c3/21/85c32113-1c4c-571c-7602-88f568d8081c/075679861016.jpg/300x300bb.jpg",
@@ -386,25 +60,7 @@
       "searchUrl": "https://www.youtube.com/results?search_query=Sia%20Snowman"
     },
     {
-      "rank": 9,
-      "title": "This is England",
-      "artist": "Danny Bones",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/71/ba/c5/71bac540-21ea-a1f6-5bde-cfc294133dac/838.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/d2/02/0fd20281-e9c8-8783-5693-99b2a9e7da7c/mzaf_769906205805582578.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/this-is-england/1854449184?i=1854449185&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Danny%20Bones%20This%20is%20England"
-    },
-    {
-      "rank": 10,
-      "title": "Last Christmas (Single Version)",
-      "artist": "Wham!",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/59/f2/0a59f205-382d-f0a0-32ac-e7a61ad840d0/mzaf_7929677222644259686.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/last-christmas-single-version/202117886?i=202117984&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Wham!%20Last%20Christmas%20(Single%20Version)"
-    },
-    {
-      "rank": 11,
+      "rank": 7,
       "title": "The Sun Will Never Settle",
       "artist": "Kingfishr",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/71/a7/0b71a77c-c647-8c58-ed0a-21beadc44a4d/075679579034.jpg/300x300bb.jpg",
@@ -413,13 +69,49 @@
       "searchUrl": "https://www.youtube.com/results?search_query=Kingfishr%20The%20Sun%20Will%20Never%20Settle"
     },
     {
+      "rank": 8,
+      "title": "Boston",
+      "artist": "STELLA LEFTY",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/de/5e/7cde5e7a-612d-9714-d34c-1eb234c85ebb/810129961546.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/0f/c5/440fc55c-cd76-7620-e6f8-b261df255ac0/mzaf_16427196732428704455.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/boston/1884403092?i=1884403093&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=STELLA%20LEFTY%20Boston"
+    },
+    {
+      "rank": 9,
+      "title": "Merry Guffmas (feat. Majestic)",
+      "artist": "Jamie O'Hara & Jason Cundy",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/21/24/d5/2124d5d2-efa2-3df7-0924-4dee6a665716/711641556077.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/99/81/7d99818f-5320-e9da-0c18-e06277a83fc1/mzaf_8391870110873543520.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/merry-guffmas-feat-majestic/6845050811?i=6845050815&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Jamie%20O'Hara%20%26%20Jason%20Cundy%20Merry%20Guffmas%20(feat.%20Majestic)"
+    },
+    {
+      "rank": 10,
+      "title": "Let's Raise a Glass",
+      "artist": "The Hawkstone Farmers Choir",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/03/f3/fd/03f3fdcc-c963-f07b-3fd0-f104f50e5f0a/711641279419.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/3c/22/a33c22e3-e591-0f2d-a3cf-10278a90db4e/mzaf_6295786402044165394.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/lets-raise-a-glass/6835438444?i=6835438575&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=The%20Hawkstone%20Farmers%20Choir%20Let's%20Raise%20a%20Glass"
+    },
+    {
+      "rank": 11,
+      "title": "This is England",
+      "artist": "Danny Bones",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/71/ba/c5/71bac540-21ea-a1f6-5bde-cfc294133dac/838.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/d2/02/0fd20281-e9c8-8783-5693-99b2a9e7da7c/mzaf_769906205805582578.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/this-is-england/1854449184?i=1854449185&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Danny%20Bones%20This%20is%20England"
+    },
+    {
       "rank": 12,
-      "title": "Fairytale of New York (feat. Kirsty MacColl)",
-      "artist": "The Pogues",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/8d/a1/148da1d9-e819-325e-f3ff-598e8c6448ac/s06.hbzohdue.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/f7/43/43f7439e-31e0-2272-c9ab-826bdcde4a86/mzaf_2610414247738613500.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/fairytale-of-new-york-feat-kirsty-maccoll/52576005?i=52576042&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=The%20Pogues%20Fairytale%20of%20New%20York%20(feat.%20Kirsty%20MacColl)"
+      "title": "Choosin' Texas",
+      "artist": "Ella Langley",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/49/4c/38494cb4-f9e0-1db4-0b84-8c478cb55390/mzaf_4251933786704889664.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/choosin-texas/1844932149?i=1844932150&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Ella%20Langley%20Choosin'%20Texas"
     },
     {
       "rank": 13,
@@ -432,21 +124,21 @@
     },
     {
       "rank": 14,
-      "title": "Man I Need",
-      "artist": "Olivia Dean",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/bb/5b/42bb5b21-2550-6205-bf3c-334b0e7d6199/mzaf_17462928687872215879.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/man-i-need/1817609404?i=1817609509&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Olivia%20Dean%20Man%20I%20Need"
+      "title": "Last Christmas (Single Version)",
+      "artist": "Wham!",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/59/f2/0a59f205-382d-f0a0-32ac-e7a61ad840d0/mzaf_7929677222644259686.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/last-christmas-single-version/202117886?i=202117984&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Wham!%20Last%20Christmas%20(Single%20Version)"
     },
     {
       "rank": 15,
-      "title": "Boston",
-      "artist": "STELLA LEFTY",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/de/5e/7cde5e7a-612d-9714-d34c-1eb234c85ebb/810129961546.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/0f/c5/440fc55c-cd76-7620-e6f8-b261df255ac0/mzaf_16427196732428704455.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/boston/1884403092?i=1884403093&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=STELLA%20LEFTY%20Boston"
+      "title": "My Body Isn't Ready",
+      "artist": "sombr",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2f/1d/f6/2f1df6d3-09e2-e0a2-2e2b-fd5bb05be1ab/054391214515.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/fc/02/8dfc0240-e88d-aad3-6250-be1a0647a626/mzaf_8060606026433109264.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/my-body-isnt-ready/6781074078?i=6781074080&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=sombr%20My%20Body%20Isn't%20Ready"
     }
   ],
   "movies": [
@@ -470,12 +162,12 @@
     },
     {
       "rank": 3,
-      "title": "Ray Gunn",
+      "title": "Ebenezer",
       "year": "2026",
-      "cert": "PG",
-      "poster": "https://image.tmdb.org/t/p/w342/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-      "url": "https://www.themoviedb.org/movie/940009"
+      "cert": "12A",
+      "poster": "https://image.tmdb.org/t/p/w342/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+      "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
+      "url": "https://www.themoviedb.org/movie/1567605"
     },
     {
       "rank": 4,
@@ -488,12 +180,12 @@
     },
     {
       "rank": 5,
-      "title": "The Cat in the Hat",
+      "title": "Ray Gunn",
       "year": "2026",
       "cert": "PG",
-      "poster": "https://image.tmdb.org/t/p/w342/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
-      "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
-      "url": "https://www.themoviedb.org/movie/1117898"
+      "poster": "https://image.tmdb.org/t/p/w342/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+      "url": "https://www.themoviedb.org/movie/940009"
     },
     {
       "rank": 6,
@@ -506,30 +198,21 @@
     },
     {
       "rank": 7,
+      "title": "The Cat in the Hat",
+      "year": "2026",
+      "cert": "PG",
+      "poster": "https://image.tmdb.org/t/p/w342/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
+      "url": "https://www.themoviedb.org/movie/1117898"
+    },
+    {
+      "rank": 8,
       "title": "Wildwood",
       "year": "2026",
       "cert": "12A",
       "poster": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
       "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "url": "https://www.themoviedb.org/movie/791523"
-    },
-    {
-      "rank": 8,
-      "title": "I Play Rocky",
-      "year": "2026",
-      "cert": "12A",
-      "poster": "https://image.tmdb.org/t/p/w342/dvIH9e3WyiyRwFaZF6D8k3FBJgp.jpg",
-      "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
-      "url": "https://www.themoviedb.org/movie/1286656"
-    },
-    {
-      "rank": 9,
-      "title": "Project Hail Mary",
-      "year": "2026",
-      "cert": "12A",
-      "poster": "https://image.tmdb.org/t/p/w342/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
-      "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
-      "url": "https://www.themoviedb.org/movie/687163"
     }
   ],
   "tv": [
@@ -544,21 +227,21 @@
     },
     {
       "rank": 2,
+      "title": "Blue Box",
+      "year": "2024",
+      "cert": "PG",
+      "poster": "https://image.tmdb.org/t/p/w342/mVAWCCNBxPX3EUf9XhcFff4wW5V.jpg",
+      "overview": "Taiki Inomata loves badminton, but he has a long way to go before he can reach nationals. When Taiki sees upperclassman Chinatsu Kano practicing her heart out on the girls’ basketball team, he falls for her hard. After an unexpected turn of events brings the two closer together, sports might not be the first thing on their minds anymore!",
+      "url": "https://www.themoviedb.org/tv/207347"
+    },
+    {
+      "rank": 3,
       "title": "Ludwig",
       "year": "2024",
       "cert": "12",
       "poster": "https://image.tmdb.org/t/p/w342/6xpAG4tJKhRT6y2Uxw2nAJareoQ.jpg",
       "overview": "John Taylor lives in quiet solitude, designing puzzles for a living, under the nom-de-plume of 'Ludwig'. When his identical twin, James, disappears off the face of the earth, John takes over his brother's identity in a quest to discover his whereabouts.",
       "url": "https://www.themoviedb.org/tv/243360"
-    },
-    {
-      "rank": 3,
-      "title": "VisionQuest",
-      "year": "2026",
-      "cert": "12",
-      "poster": "https://image.tmdb.org/t/p/w342/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
-      "overview": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
-      "url": "https://www.themoviedb.org/tv/213375"
     }
   ]
 }
