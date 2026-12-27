@@ -1,37 +1,29 @@
 {
-  "updated": "2026-12-27T04:42:58.635Z",
+  "updated": "2026-12-27T11:38:39.395Z",
   "news": [
     {
-      "title": "EuroMillions: UK player wins £44.8m Christmas Day jackpot",
+      "title": "UK weather: Met Office issues Boxing Day yellow warning as rain and wind forecast",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqvggmdy33ryo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5ef4/live/89e1fd00-00bb-11f2-b755-e53e6ec8069f.jpg",
-      "published": "12/26/2026, 12:07:34 AM",
-      "desc": "The lucky player becomes the fourth British winner of the EuroMillions jackpot this year."
+      "url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_weather/1200/cpsprodpb/76c5/live/a1ede160-0111-11f2-b81a-f362390df9b6.jpg",
+      "published": "12/26/2026, 10:09:42 AM",
+      "desc": "After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains"
     },
     {
-      "title": "Newspaper headlines: 'The King and AI' and 'Cancer waiting time target missed'",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqe88n01xpn5o",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/00cf/live/776f9310-00b8-11f2-83aa-1be806eb3ef7.jpg",
-      "published": "12/25/2026, 11:50:51 PM",
-      "desc": "Many of the papers on Boxing Day lead with the King's Christmas message and his warning over rapid advancements in technology."
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+      "published": "12/26/2026, 8:34:20 AM",
+      "desc": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations."
     },
     {
-      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "title": "BBC News Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
-      "published": "12/25/2026, 9:14:34 PM",
-      "desc": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter."
-    },
-    {
-      "title": "Bruce Willis' wife Emma Heming Willis calls for US national dementia registry",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a83c/live/a7b6c5c0-009f-11f2-b1cc-e7b97d2bcccc.jpg",
-      "published": "12/25/2026, 9:01:04 PM",
-      "desc": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line."
+      "url": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5aff/live/4965d350-fd5a-11f1-b462-6bbda1ac84cb.jpg",
+      "published": "12/26/2026, 12:00:29 AM",
+      "desc": "How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year."
     },
     {
       "title": "Harry Potter fans and critics give their verdicts on new TV show",
@@ -43,6 +35,110 @@
     }
   ],
   "sports": [
+    {
+      "title": "Premier League LIVE: Build-up, team news, match stats, live text updates & radio commentary from across the Premier League",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/football/live/cw33gzx0yv51t",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/dd53/live/96cdef50-011b-11f2-a460-354617f065bd.jpg",
+      "published": "12/26/2026, 11:22:14 AM",
+      "desc": "Follow live text commentary as Aston Villa host Leeds in the fist of seven Premier League games on Boxing Day."
+    },
+    {
+      "title": "NFL: Chicago Bears secure play-off spot as Buffalo Bills close in on AFC top seed",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/2aea/live/0b10bc10-010f-11f2-854d-b36a61839c45.jpg",
+      "published": "12/26/2026, 10:22:12 AM",
+      "desc": "The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC top seed after victory on Christmas Day."
+    },
+    {
+      "title": "NBA: LeBron James and son Bronny make history as Philadelphia 76ers beat LA Lakers",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/fa63/live/a4b5dc00-0106-11f2-83aa-1be806eb3ef7.jpg",
+      "published": "12/26/2026, 9:07:13 AM",
+      "desc": "LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game."
+    },
+    {
+      "title": "Tony Pulis column: Manchester City's Donnarumma problem",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/9131/live/c410aea0-ff20-11f1-884f-bfae41121104.jpg",
+      "published": "12/26/2026, 8:52:15 AM",
+      "desc": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season."
+    },
+    {
+      "title": "F1 Academy: Alisha Palmowski's journey from Glossop to title",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/b46d/live/98565230-fde8-11f1-aeca-836e7cd560a6.jpg",
+      "published": "12/26/2026, 8:07:08 AM",
+      "desc": "After winning the F1 Academy title, Alisha Palmowski is preparing to compete at the Race of Champions, an event she once watched as a young fan."
+    },
+    {
+      "title": "South Africa vs England LIVE: Second Test, day one, Centurion - cricket score & updates",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/cricket/live/c992817ynjlt",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5309/live/6ad67490-ffbc-11f1-a578-fdf7a44aa0ac.jpg",
+      "published": "12/26/2026, 7:52:13 AM",
+      "desc": "Follow live text updates from the opening day of the second Test as England face South Africa in Centurion."
+    },
+    {
+      "title": "JSN torches All-Pro McDuffie, keeps pace for all-time record - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record",
+      "image": "https://a.espncdn.com/photo/2026/1226/r1764262_1024x576_16-9.jpg",
+      "published": "12/26/2026, 7:23:52 AM",
+      "desc": "Seahawks star WR Jaxon Smith-Njigba made more history after torching All-Pro CB Trent McDuffie for 121 yards and the go-ahead TD."
+    },
+    {
+      "title": "BBC Sport's daily football quizzes: Who Am I?, Five in Five and Brainteaser",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/football/articles/cm7448219y40o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+      "published": "12/26/2026, 6:52:07 AM",
+      "desc": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
+    },
+    {
+      "title": "Liverpool tactics: Are Andoni Iraola's side working smarter - not harder?",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/1e9c/live/0f557cb0-ff85-11f1-9fa0-6d7365de9e4a.jpg",
+      "published": "12/26/2026, 6:52:06 AM",
+      "desc": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?"
+    },
+    {
+      "title": "Rams' Sean McVay takes blame for ill-fated QB sneak in loss - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50882495/rams-sean-mcvay-takes-blame-ill-fated-qb-sneak-loss",
+      "image": "https://a.espncdn.com/photo/2026/1226/r1764257_1024x576_16-9.jpg",
+      "published": "12/26/2026, 6:14:07 AM",
+      "desc": "Rams coach Sean McVay took the blame for a fourth-down playcall that tilted momentum in Friday's loss to the Seahawks."
+    },
+    {
+      "title": "Sean McVay Takes Blame for Costly Fourth-Down Call in Loss to Seahawks",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/sean-mcvay-takes-blame-costly-fourth-down-call-loss-seahawks",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/sean-mcvay-16x9-3.jpg?ve=1&tl=1",
+      "published": "12/26/2026, 6:05:41 AM",
+      "desc": "Sean McVay did not hide from the decision that saw the Rams playoff chances dwindle to 1% on Christmas night."
+    },
+    {
+      "title": "Jaxon Smith-Njigba Says He 'Cannot Be Stopped' After Seahawks Beat Rams",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/jaxon-smith-njigba-says-he-cannot-stopped-after-seahawks-beat-rams",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/jsnlfg.jpg?ve=1&tl=1",
+      "published": "12/26/2026, 5:50:12 AM",
+      "desc": "Jaxon Smith-Njigba is the LFG Player of the Game after a Christmas night performance that helped push the Seattle Seahawks closer to the playoffs."
+    },
+    {
+      "title": "JSN Buries The Rams: 3 Takeaways From The Seahawks' Win Over Los Angeles",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/los-angeles-rams-vs-seattle-seahawks-nfl-takeaways-december-25-2026",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/2033dc9b-nfl-16x9-1.jpg?ve=1&tl=1",
+      "published": "12/26/2026, 4:32:58 AM",
+      "desc": "The Rams couldn't contain Jaxon Smith-Njigba on Friday night, when Matthew Stafford struggled mightily. Here are Eric Williams' takeaways."
+    },
     {
       "title": "LeBron gets mixed reception but reflects fondly on L.A. - ESPN",
       "source": "ESPN",
@@ -82,113 +178,33 @@
       "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/winning-ways.jpg?ve=1&tl=1",
       "published": "12/26/2026, 1:32:24 AM",
       "desc": "The Chicago Bears held off the Green Bay Packers, 21-19, on Friday at Soldier Field to improve to 12-3 and clinch a playoff berth for the second straight season."
-    },
-    {
-      "title": "Rams vs. Seahawks Live Updates, Score: NFC West Showdown On Christmas Night",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/live-blog/nfl/rams-vs-seahawks-live-updates-score",
-      "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/47dc4409-liveblog-16x9sun-1.jpg",
-      "published": "12/26/2026, 12:08:54 AM",
-      "desc": "Live updates, score and highlights as the Rams and Seahawks meet in a Christmas night NFC West showdown at Lumen Field."
-    },
-    {
-      "title": "Packers' Franklin adamant he did not try to injure Monangai - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/50880467/packers-franklin-adamant-did-not-try-injure-monangai",
-      "image": "https://a.espncdn.com/photo/2026/1225/r1764190_1023x682_3-2.jpg",
-      "published": "12/25/2026, 11:37:16 PM",
-      "desc": "Packers LB Zaire Franklin was adamant he did not twist injured RB Kyle Monangai's leg in a play many Bears players called dirty."
-    },
-    {
-      "title": "Australia v New Zealand - Cricket",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/cricket/scorecard/e-237191",
-      "image": "https://static.files.bbci.co.uk/core/website/assets/static/sport/bbc-sport-logo.ebbfcde41a.webp",
-      "published": "12/25/2026, 11:22:12 PM",
-      "desc": "Find out the in depth batting and bowling figures for Australia v New Zealand in the Men's International Test Match Series on BBC Sport."
-    },
-    {
-      "title": "Schottenheimer -- Cowboys' scout team cards found, not game plan - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/50880331/schottenheimer-cowboys-scout-team-cards-found-not-game-plan",
-      "image": "https://a.espncdn.com/photo/2016/0210/r53349_1296x729_16-9.jpg",
-      "published": "12/25/2026, 11:06:21 PM",
-      "desc": "Cowboys coach Brian Schottenheimer said the team left a packet of scout team cards inside Ford Field, not their game plan, as had been previously reported."
-    },
-    {
-      "title": "Receivers Evans, Samuel among four 49ers ruled out Sunday - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/50879937/receivers-evans-samuel-four-49ers-ruled-sunday",
-      "image": "https://a.espncdn.com/photo/2026/1218/r1761725_1296x729_16-9.jpg",
-      "published": "12/25/2026, 9:50:42 PM",
-      "desc": "The 49ers will be without four key starters for Sunday afternoon's game against the Chiefs, including receivers Mike Evans and Deebo Samuel."
-    },
-    {
-      "title": "Chicago Leaves Green Bay Coal For Christmas: 3 Takeaways From Bears' Win vs. Packers",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/nfl/packers-bears-nfl-christmas-takeaways",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/bears-packers-takeaways.jpg?ve=1&tl=1",
-      "published": "12/25/2026, 9:47:30 PM",
-      "desc": "Here's what we learned from the Bears' win over the Packers."
-    },
-    {
-      "title": "NFL Playoff Picture, Bracket: AFC & NFC Seeds Amid Week 16 Battles",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/nfl/nfl-playoff-picture-bracket-afc-nfc-seeds-week-16",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/11/1294/728/playoff-picture-16x9-nfl.jpg?ve=1&tl=1",
-      "published": "12/25/2026, 9:26:19 PM",
-      "desc": "Here's what the NFL playoff picture looks like amid the Week 16 action."
-    },
-    {
-      "title": "Bears RB Kyle Monangai Carted Off With Knee Injury",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/nfl/chicago-bears-green-bay-packers-kyle-monangai-injury",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/monangaih1.jpg?ve=1&tl=1",
-      "published": "12/25/2026, 9:15:40 PM",
-      "desc": "The Bears lost running back Kyle Monangai to a knee injury against the Packers."
-    },
-    {
-      "title": "Seahawks Adding RB Joe Mixon To Active Roster To Start Against Rams",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/nfl/seattle-seahawks-joe-mixon-los-angeles-rams-christmas-game",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/mixonh1.jpg?ve=1&tl=1",
-      "published": "12/25/2026, 8:37:24 PM",
-      "desc": "With multiple injuries in the backfield, the Seahawks are elevating Joe Mixon to the active roster to play the Rams on Friday night."
-    },
-    {
-      "title": "Bills vs. Broncos Live Updates, Score: AFC's No. 1 Seed On The Line In Denver",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/live-blog/nfl/bills-vs-broncos-live-updates-score",
-      "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/liveblog-16x92-19.jpg",
-      "published": "12/25/2026, 8:34:15 PM",
-      "desc": "Here are all the top moments and highlights from Friday's Bills-Broncos game."
-    },
-    {
-      "title": "Packers' Micah Parsons goes Grinch, reaffirms he's anti-Santa - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/50878816/packers-micah-parsons-goes-grinch-reaffirms-anti-santa",
-      "image": "https://a.espncdn.com/photo/2026/1028/r1737483_1296x729_16-9.jpg",
-      "published": "12/25/2026, 5:05:07 PM",
-      "desc": "The Packers' Micah Parsons seemed to reaffirm his anti-Santa stance when he arrived for the Christmas Day game against the Chicago Bears wearing a Grinch mask."
-    },
-    {
-      "title": "How To Bet Today's Best Games: Christmas Day In The NFL, NBA — Dec. 25",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/nfl/how-bet-todays-best-games-christmas-day-nfl-nba-dec-25",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/bears-1224.jpg?ve=1&tl=1",
-      "published": "12/25/2026, 4:07:24 PM",
-      "desc": "Christmas Day is here, and the NFL and NBA come bearing gifts. See how to bet the eight-game holiday slate."
-    },
-    {
-      "title": "Polymarket Promo Code FOX70 Unlocks a $70 Bonus When You Trade on Bears vs. Packers on Christmas Day",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/predictions/polymarket-promo-code-fox70-unlocks-70-bonus-when-you-trade-bears-vs-packers-christmas-day",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/bears-scaled.jpg?ve=1&tl=1",
-      "published": "12/25/2026, 4:00:28 PM",
-      "desc": "Polymarket Promo Code FOX70 Unlocks a $70 Bonus When You Trade on Bears vs. Packers on Christmas Day."
     }
   ],
   "tech": [
+    {
+      "title": "Pick up Windows 11 Pro for $9.97 while you can - Mashable",
+      "source": "Mashable",
+      "url": "https://mashable.com/tech/dec-25-microsoft-windows-11-pro-deal",
+      "image": "https://helios-i.mashable.com/imagery/articles/043GQhuGcSTgKofA946GR8m/hero-image.fill.size_1200x675.v1797424220.png",
+      "published": "12/26/2026, 10:08:18 AM",
+      "desc": "Includes Copilot AI assistant."
+    },
+    {
+      "title": "Man pays cash for 5 items at a Walmart self checkout, then says a worker allegedly ran up and snatched his bag: ‘You didn’t pay for that’ - Yahoo",
+      "source": "The Mary Sue",
+      "url": "https://www.themarysue.com/man-pays-cash-for-5-items-at-a-walmart-self-checkout-then-says-a-worker-allegedly-ran-up-and-snatched-his-bag-you-didnt-pay-for-that/",
+      "image": "https://s.yimg.com/lo/mysterio/api/cd821c5aee071663ba7e047d7a8366c91dd2b3ea8413b9294aae4e872deb1da1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_mary_sue_427%2F986e747325209d9b2813b4ac6baa690f.jpg",
+      "published": "12/26/2026, 4:15:00 AM",
+      "desc": "A man says a Walmart worker snatched his bag and accused him of not paying after he bought five items with cash at a self-checkout, according to The Nerd Sta..."
+    },
+    {
+      "title": "WeAreAllScrewed Is The Fallout Simulator You Wish We Didn’t Need - Hackaday",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcl9FTG0yeDFGWnJnQTdaUVl6WHdRUzl1TG8xT2ZpbDBWV0w4aHdDXzJNRmlneVJRQzI4M2swc3BHVVlDNC1SZ1NfNGRGbE1CS3VacnhZOC0yRmdFUVlHUWVGUm9nQ3hncWZjRHpwdXdybGRFc3I1bkhNVk5aWDdoNEpFbnZvcklZUV93Y2xUcUpDMlJYM1cwb0JFUlk?oc=5",
+      "image": "",
+      "published": "12/26/2026, 3:00:00 AM",
+      "desc": ""
+    },
     {
       "title": "Japanese game creators discuss 2027 ambitions - Gematsu",
       "source": "Gematsu",
@@ -196,6 +212,14 @@
       "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Famitsu-Creator-Interviews-2027_12-25-26.jpg",
       "published": "12/26/2026, 1:27:49 AM",
       "desc": "Famitsu has published the 2027 edition of its annual end-of-year interviews with Japanese game creators. The website interviewed 182 creators this year, several of which tease new titles and announ…"
+    },
+    {
+      "title": "The 25 Best Switch 2 Games - Polygon.com",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/best-switch-2-games-december-2026/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/zelda-ocarina-of-time-great-deku-tree-and-link.jpg?w=1600&h=900&fit=crop",
+      "published": "12/26/2026, 12:24:00 AM",
+      "desc": "The best Nintendo Switch 2 games include Zelda: Ocarina of Time, Fire Emblem: Fortune's Weave, and plenty more."
     },
     {
       "title": "Which Windows Laptop Is The Equivalent To The M6 MacBook Pro? - BGR",
@@ -206,52 +230,20 @@
       "desc": "If you like the look of Apple's latest MacBook Pro but don't want to jump into Apple's ecosystem just yet, there are Windows equivalents you can look at."
     },
     {
-      "title": "I stopped using online PDF websites thanks to this free and offline open source alternative - Android Police",
-      "source": "Android Police",
-      "url": "https://www.androidpolice.com/pdf-edit-merge-paperknife-open-source-app/",
-      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/pxl_20261218_061957074-portrait.jpg?w=1600&h=900&fit=crop",
-      "published": "12/25/2026, 10:00:10 PM",
-      "desc": "Working with PDFs is no longer frustating"
-    },
-    {
-      "title": "I ditched Chrome for this 5MB browser; it launches instantly and blocks ads - Android Police",
-      "source": "Android Police",
-      "url": "https://www.androidpolice.com/via-lightweight-android-browser-chrome-comparison/",
-      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/via-browser-android-app-1.jpeg?w=1600&h=900&fit=crop",
-      "published": "12/25/2026, 8:00:10 PM",
-      "desc": "Everyone knows about Chrome's poor resource management. For those like me who just want a full-featured lightweight mobile browser, there's Via."
-    },
-    {
-      "title": "MMORPG 2026 GOTY Awards - Most Improved MMO - MMORPG.com",
-      "source": "MMORPG.com",
-      "url": "https://www.mmorpg.com/awards/mmorpg-2026-goty-awards-most-improved-mmo-2000139560",
+      "title": "Android Circuit: Galaxy S27 Ultra Pricing, Google’s MiniPC, LineageOS For Gaming - Forbes",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/ewanspence/2026/12/25/android-news-headlines-galaxy-s27-ultra-galaxy-ai-lineageos-lawnchair-googlebook-os/",
       "image": "",
-      "published": "12/25/2026, 8:00:00 PM",
+      "published": "12/25/2026, 11:45:33 PM",
       "desc": ""
     },
     {
-      "title": "SEGA Nintendo Switch 2 and Switch holiday 2026 sale live with Etrian Odyssey, Yakuza, and more at new low prices - Nintendo Everything",
-      "source": "Nintendoeverything.com",
-      "url": "https://nintendoeverything.com/sega-nintendo-switch-2-and-switch-2026-holiday-sale-live-with-etrian-odyssey-yakuza-and-more-at-new-low-prices/",
-      "image": "https://nintendoeverything.com/wp-content/uploads/SEGA-Switch-sale-holiday-2026-Yakuza.jpg",
-      "published": "12/25/2026, 7:23:08 PM",
-      "desc": "SEGA discounted a bunch of Nintendo Switch 2 and Switch games on sale as part of a 2026 holiday sale, with Etrian Odyssey, Yakuza, and other titles at new low prices. The sale has around 50 different releases to choose from. Outside of franchises we mentioned…"
-    },
-    {
-      "title": "Our 5 Favorite Gadgets Of 2026 Are Still Must-Haves For 2027 - BGR",
-      "source": "BGR",
-      "url": "https://www.bgr.com/2355277/bgr-team-favorite-gadgets-of-2026/",
-      "image": "https://www.bgr.com/img/gallery/our-5-favorite-gadgets-of-2026-are-still-must-haves-for-2027/l-intro-1798038281.jpg",
-      "published": "12/25/2026, 7:17:00 PM",
-      "desc": "Apple's iPhone Duo and MacBook Neo were big highlights, along with the Google Pixel 11 Pro, Insta360 Luna Ultra, and Steam Controller."
-    },
-    {
-      "title": "Poll: What Was Your Favourite Game of Christmas 2006? - Time Extension",
-      "source": "Timeextension.com",
-      "url": "https://www.timeextension.com/news/2026/12/poll-what-was-your-favourite-game-of-christmas-2006",
-      "image": "https://images.timeextension.com/05901f54d5e31/1280x720.jpg",
-      "published": "12/25/2026, 6:00:00 PM",
-      "desc": "Zelda? Gears? Final Fantasy? Or something else?"
+      "title": "Bethesda First-Person Shooter Free for 24 Hours - ComicBook.com",
+      "source": "ComicBook.com",
+      "url": "http://comicbook.com/gaming/news/bethesda-free-game-first-person-shooter-december-25/",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2025/02/b-e-t-h-e-s-d-a.png?resize=2000,1125",
+      "published": "12/25/2026, 11:02:40 PM",
+      "desc": "A Bethesda first-person shooter game is free to download and keep, but only for roughly the next 24 hours."
     }
   ],
   "education": [
@@ -404,15 +396,6 @@
     },
     {
       "rank": 10,
-      "title": "Fairytale of New York (feat. Kirsty MacColl)",
-      "artist": "The Pogues",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/8d/a1/148da1d9-e819-325e-f3ff-598e8c6448ac/s06.hbzohdue.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/f7/43/43f7439e-31e0-2272-c9ab-826bdcde4a86/mzaf_2610414247738613500.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/fairytale-of-new-york-feat-kirsty-maccoll/52576005?i=52576042&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=The%20Pogues%20Fairytale%20of%20New%20York%20(feat.%20Kirsty%20MacColl)"
-    },
-    {
-      "rank": 11,
       "title": "Last Christmas (Single Version)",
       "artist": "Wham!",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/300x300bb.jpg",
@@ -421,40 +404,49 @@
       "searchUrl": "https://www.youtube.com/results?search_query=Wham!%20Last%20Christmas%20(Single%20Version)"
     },
     {
+      "rank": 11,
+      "title": "The Sun Will Never Settle",
+      "artist": "Kingfishr",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/71/a7/0b71a77c-c647-8c58-ed0a-21beadc44a4d/075679579034.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/fe/d0/5efed024-dde2-d546-3296-2fbc6805de80/mzaf_1822292230437382423.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/the-sun-will-never-settle/6768830561?i=6768830564&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Kingfishr%20The%20Sun%20Will%20Never%20Settle"
+    },
+    {
       "rank": 12,
-      "title": "Feliz Navidad",
-      "artist": "José Feliciano",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/74/25/f8/7425f8f8-342b-9ea8-f351-fa04be92989a/828768491126.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/16/ce/a316ce0c-f4f7-c9f6-8624-c3f22c070f86/mzaf_5948854912126594269.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/feliz-navidad/190859546?i=190859558&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Jos%C3%A9%20Feliciano%20Feliz%20Navidad"
+      "title": "Fairytale of New York (feat. Kirsty MacColl)",
+      "artist": "The Pogues",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/8d/a1/148da1d9-e819-325e-f3ff-598e8c6448ac/s06.hbzohdue.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/f7/43/43f7439e-31e0-2272-c9ab-826bdcde4a86/mzaf_2610414247738613500.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/fairytale-of-new-york-feat-kirsty-maccoll/52576005?i=52576042&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=The%20Pogues%20Fairytale%20of%20New%20York%20(feat.%20Kirsty%20MacColl)"
     },
     {
       "rank": 13,
-      "title": "Step Into Christmas",
-      "artist": "Elton John",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/08/e8/a9/08e8a97d-1e86-6973-4f69-2093ce8523f8/06UMGIM51740.rgb.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/66/70/2c66703f-fd19-7759-29f2-8be3cdb1f6ac/mzaf_12191555021627897085.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/step-into-christmas/1440912739?i=1440912990&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Elton%20John%20Step%20Into%20Christmas"
-    },
-    {
-      "rank": 14,
-      "title": "Choosin' Texas",
-      "artist": "Ella Langley",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/49/4c/38494cb4-f9e0-1db4-0b84-8c478cb55390/mzaf_4251933786704889664.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/choosin-texas/1844932149?i=1844932150&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Ella%20Langley%20Choosin'%20Texas"
-    },
-    {
-      "rank": 15,
       "title": "Great Expectation",
       "artist": "SIENNA SPIRO",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/1e/1b/c61e1b6d-e9dd-40ca-916a-223e1dc5a269/26UMGIM51349.rgb.jpg/300x300bb.jpg",
       "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/dd/1a/b1dd1afc-e1a9-2f39-6673-bcddd99bb716/mzaf_13587280435477128711.plus.aac.p.m4a",
       "appleUrl": "https://music.apple.com/gb/album/great-expectation/6769553652?i=6769553656&uo=4",
       "searchUrl": "https://www.youtube.com/results?search_query=SIENNA%20SPIRO%20Great%20Expectation"
+    },
+    {
+      "rank": 14,
+      "title": "Man I Need",
+      "artist": "Olivia Dean",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/bb/5b/42bb5b21-2550-6205-bf3c-334b0e7d6199/mzaf_17462928687872215879.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/man-i-need/1817609404?i=1817609509&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Olivia%20Dean%20Man%20I%20Need"
+    },
+    {
+      "rank": 15,
+      "title": "Boston",
+      "artist": "STELLA LEFTY",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/de/5e/7cde5e7a-612d-9714-d34c-1eb234c85ebb/810129961546.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/0f/c5/440fc55c-cd76-7620-e6f8-b261df255ac0/mzaf_16427196732428704455.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/boston/1884403092?i=1884403093&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=STELLA%20LEFTY%20Boston"
     }
   ],
   "movies": [
@@ -505,21 +497,21 @@
     },
     {
       "rank": 6,
-      "title": "Wildwood",
-      "year": "2026",
-      "cert": "12A",
-      "poster": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
-      "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
-      "url": "https://www.themoviedb.org/movie/791523"
-    },
-    {
-      "rank": 7,
       "title": "Jumanji: Open World",
       "year": "2026",
       "cert": "12A",
       "poster": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
       "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
       "url": "https://www.themoviedb.org/movie/1260649"
+    },
+    {
+      "rank": 7,
+      "title": "Wildwood",
+      "year": "2026",
+      "cert": "12A",
+      "poster": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+      "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+      "url": "https://www.themoviedb.org/movie/791523"
     },
     {
       "rank": 8,
@@ -532,12 +524,12 @@
     },
     {
       "rank": 9,
-      "title": "The Angry Birds Movie 3",
+      "title": "Project Hail Mary",
       "year": "2026",
-      "cert": "U",
-      "poster": "https://image.tmdb.org/t/p/w342/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-      "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
-      "url": "https://www.themoviedb.org/movie/1300926"
+      "cert": "12A",
+      "poster": "https://image.tmdb.org/t/p/w342/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
+      "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
+      "url": "https://www.themoviedb.org/movie/687163"
     }
   ],
   "tv": [
@@ -552,12 +544,21 @@
     },
     {
       "rank": 2,
-      "title": "The Simpsons",
-      "year": "1989",
+      "title": "Ludwig",
+      "year": "2024",
       "cert": "12",
-      "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
-      "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
-      "url": "https://www.themoviedb.org/tv/456"
+      "poster": "https://image.tmdb.org/t/p/w342/6xpAG4tJKhRT6y2Uxw2nAJareoQ.jpg",
+      "overview": "John Taylor lives in quiet solitude, designing puzzles for a living, under the nom-de-plume of 'Ludwig'. When his identical twin, James, disappears off the face of the earth, John takes over his brother's identity in a quest to discover his whereabouts.",
+      "url": "https://www.themoviedb.org/tv/243360"
+    },
+    {
+      "rank": 3,
+      "title": "VisionQuest",
+      "year": "2026",
+      "cert": "12",
+      "poster": "https://image.tmdb.org/t/p/w342/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
+      "overview": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
+      "url": "https://www.themoviedb.org/tv/213375"
     }
   ]
 }
