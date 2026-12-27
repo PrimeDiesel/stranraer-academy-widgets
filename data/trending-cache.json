@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-26T23:27:16.280Z",
+  "updated": "2026-12-27T04:42:58.635Z",
   "news": [
+    {
+      "title": "EuroMillions: UK player wins £44.8m Christmas Day jackpot",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqvggmdy33ryo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5ef4/live/89e1fd00-00bb-11f2-b755-e53e6ec8069f.jpg",
+      "published": "12/26/2026, 12:07:34 AM",
+      "desc": "The lucky player becomes the fourth British winner of the EuroMillions jackpot this year."
+    },
+    {
+      "title": "Newspaper headlines: 'The King and AI' and 'Cancer waiting time target missed'",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqe88n01xpn5o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/00cf/live/776f9310-00b8-11f2-83aa-1be806eb3ef7.jpg",
+      "published": "12/25/2026, 11:50:51 PM",
+      "desc": "Many of the papers on Boxing Day lead with the King's Christmas message and his warning over rapid advancements in technology."
+    },
+    {
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
+      "published": "12/25/2026, 9:14:34 PM",
+      "desc": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter."
+    },
     {
       "title": "Bruce Willis' wife Emma Heming Willis calls for US national dementia registry",
       "source": "BBC News",
@@ -10,39 +34,71 @@
       "desc": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line."
     },
     {
-      "title": "Strictly Come Dancing crowns its Christmas champions",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/aaed/live/c925a140-fb09-11f1-a65e-c357c97eeb8b.jpg",
-      "published": "12/25/2026, 6:38:38 PM",
-      "desc": "The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly."
-    },
-    {
-      "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqy778zkn448o",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bc0b/live/6bd393c0-fec0-11f1-b629-6b90790b66f4.jpg",
-      "published": "12/25/2026, 3:00:03 PM",
-      "desc": "The festive classic tops the chart on the 10th anniversary of singer George Michael's death."
-    },
-    {
       "title": "Harry Potter fans and critics give their verdicts on new TV show",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo",
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e978/live/150ff190-0065-11f2-b462-6bbda1ac84cb.jpg",
       "published": "12/25/2026, 1:00:11 PM",
       "desc": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here."
-    },
-    {
-      "title": "China threatens reprisals as Trump says he'll sign chip controls law",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f4a8/live/74032840-0059-11f2-a018-bd4753dcd909.jpg",
-      "published": "12/25/2026, 12:50:42 PM",
-      "desc": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\"."
     }
   ],
   "sports": [
+    {
+      "title": "LeBron gets mixed reception but reflects fondly on L.A. - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50881903/lebron-gets-mixed-reception-reflects-fondly-la",
+      "image": "https://a.espncdn.com/photo/2026/1226/r1764241_1023x682_3-2.jpg",
+      "published": "12/26/2026, 3:48:42 AM",
+      "desc": "LeBron James reflected on his time in L.A. fondly after his first game against the Lakers since departing to Philadelphia in free agency."
+    },
+    {
+      "title": "Bronny guards LeBron, bests dad in NBA's 1st father-son duel - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50881751/bronny-guards-lebron-bests-dad-nba-1st-father-son-duel",
+      "image": "https://a.espncdn.com/photo/2026/1226/r1764238_1024x576_16-9.jpg",
+      "published": "12/26/2026, 3:17:11 AM",
+      "desc": "Bronny James got the best of LeBron in the NBA's first ever father-son duo to play against one another after successfully defending the elder James' fadeaway jumper."
+    },
+    {
+      "title": "Bills WR DJ Moore returns from injury scare to catch key TD - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50881668/bills-wr-dj-moore-returns-injury-scare-catch-key-td",
+      "image": "https://a.espncdn.com/photo/2026/1226/r1764231_1024x576_16-9.jpg",
+      "published": "12/26/2026, 2:48:53 AM",
+      "desc": "DJ Moore bounced back from what looked like could be a season-ending injury to catch the game-deciding TD off a 46-yard heave from Josh Allen."
+    },
+    {
+      "title": "Broncos' Bryant owns late fumble, Nix expresses faith in WR - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50881598/broncos-bryant-owns-late-fumble-nix-expresses-faith-wr",
+      "image": "https://a.espncdn.com/photo/2026/1226/r1764227_1024x576_16-9.jpg",
+      "published": "12/26/2026, 2:28:00 AM",
+      "desc": "Pat Bryant took responsibility after his fumble ended a late Broncos rally in a loss to the Bills and QB Bo Nix said he'll have no hesitation going back to Bryant in a big moment."
+    },
+    {
+      "title": "Bears Keep Finding New Ways To Win, And It's What Makes Them Dangerous",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/bears-keep-finding-ways-win-nfc-north-within-reach",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/winning-ways.jpg?ve=1&tl=1",
+      "published": "12/26/2026, 1:32:24 AM",
+      "desc": "The Chicago Bears held off the Green Bay Packers, 21-19, on Friday at Soldier Field to improve to 12-3 and clinch a playoff berth for the second straight season."
+    },
+    {
+      "title": "Rams vs. Seahawks Live Updates, Score: NFC West Showdown On Christmas Night",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/live-blog/nfl/rams-vs-seahawks-live-updates-score",
+      "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/47dc4409-liveblog-16x9sun-1.jpg",
+      "published": "12/26/2026, 12:08:54 AM",
+      "desc": "Live updates, score and highlights as the Rams and Seahawks meet in a Christmas night NFC West showdown at Lumen Field."
+    },
+    {
+      "title": "Packers' Franklin adamant he did not try to injure Monangai - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50880467/packers-franklin-adamant-did-not-try-injure-monangai",
+      "image": "https://a.espncdn.com/photo/2026/1225/r1764190_1023x682_3-2.jpg",
+      "published": "12/25/2026, 11:37:16 PM",
+      "desc": "Packers LB Zaire Franklin was adamant he did not twist injured RB Kyle Monangai's leg in a play many Bears players called dirty."
+    },
     {
       "title": "Australia v New Zealand - Cricket",
       "source": "BBC Sport",
@@ -52,20 +108,12 @@
       "desc": "Find out the in depth batting and bowling figures for Australia v New Zealand in the Men's International Test Match Series on BBC Sport."
     },
     {
-      "title": "Celtics run win streak to 11 with blowout win over Heat - ESPN",
+      "title": "Schottenheimer -- Cowboys' scout team cards found, not game plan - ESPN",
       "source": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat",
-      "image": "https://a.espncdn.com/photo/2026/1225/r1764146_1296x729_16-9.jpg",
-      "published": "12/25/2026, 10:39:07 PM",
-      "desc": "Jayson Tatum scored 30 points with nine assists, and the Celtics extended their regular-season winning streak to 11 games by dismantling the Heat on Friday."
-    },
-    {
-      "title": "Seahawks elevate Mixon off practice squad, to play vs. Rams - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/50880005/seahawks-elevate-mixon-practice-squad-play-vs-rams",
-      "image": "https://a.espncdn.com/photo/2025/1120/r1578281_1296x729_16-9.jpg",
-      "published": "12/25/2026, 10:06:54 PM",
-      "desc": "Seahawks elevated RB Joe Mixon off their practice squad and he is in line to start against the Rams on Friday night."
+      "url": "https://www.espn.com/nfl/story/_/id/50880331/schottenheimer-cowboys-scout-team-cards-found-not-game-plan",
+      "image": "https://a.espncdn.com/photo/2016/0210/r53349_1296x729_16-9.jpg",
+      "published": "12/25/2026, 11:06:21 PM",
+      "desc": "Cowboys coach Brian Schottenheimer said the team left a packet of scout team cards inside Ford Field, not their game plan, as had been previously reported."
     },
     {
       "title": "Receivers Evans, Samuel among four 49ers ruled out Sunday - ESPN",
@@ -84,14 +132,6 @@
       "desc": "Here's what we learned from the Bears' win over the Packers."
     },
     {
-      "title": "Sources -- Trent to sign with Blazers after release from Bucks - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50879867/sources-trent-sign-blazers-release-bucks",
-      "image": "https://a.espncdn.com/photo/2026/1218/r1761651_1296x729_16-9.jpg",
-      "published": "12/25/2026, 9:34:00 PM",
-      "desc": "Bucks and Gary Trent Jr.'s reps have agreed on his release, and Trent now intends to sign a veteran minimum deal with the Trail Blazers, sources told ESPN."
-    },
-    {
       "title": "NFL Playoff Picture, Bracket: AFC & NFC Seeds Amid Week 16 Battles",
       "source": "Fox Sports",
       "url": "https://www.foxsports.com/stories/nfl/nfl-playoff-picture-bracket-afc-nfc-seeds-week-16",
@@ -108,14 +148,6 @@
       "desc": "The Bears lost running back Kyle Monangai to a knee injury against the Packers."
     },
     {
-      "title": "Falcons without star RB Robinson, WR London vs. Buccaneers - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/50879618/falcons-star-rb-robinson-wr-london-vs-buccaneers",
-      "image": "https://a.espncdn.com/photo/2026/0804/r1697518_2_1296x729_16-9.jpg",
-      "published": "12/25/2026, 8:47:30 PM",
-      "desc": "Running back Bijan Robinson and wide receiver Drake London have both been ruled out for the  Falcons for their game Sunday against the Buccaneers."
-    },
-    {
       "title": "Seahawks Adding RB Joe Mixon To Active Roster To Start Against Rams",
       "source": "Fox Sports",
       "url": "https://www.foxsports.com/stories/nfl/seattle-seahawks-joe-mixon-los-angeles-rams-christmas-game",
@@ -130,14 +162,6 @@
       "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/liveblog-16x92-19.jpg",
       "published": "12/25/2026, 8:34:15 PM",
       "desc": "Here are all the top moments and highlights from Friday's Bills-Broncos game."
-    },
-    {
-      "title": "Bears center Jones replaces Bradbury, makes first NFL start - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/50879280/bears-center-jones-replaces-bradbury-makes-first-nfl-start",
-      "image": "https://a.espncdn.com/photo/2026/0720/r1691846_1296x729_16-9.jpg",
-      "published": "12/25/2026, 7:10:20 PM",
-      "desc": "Bears rookie center Logan Jones replaced veteran Garrett Bradbury in the lineup and started his first NFL game against the Packers on Friday."
     },
     {
       "title": "Packers' Micah Parsons goes Grinch, reaffirms he's anti-Santa - ESPN",
@@ -162,96 +186,72 @@
       "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/bears-scaled.jpg?ve=1&tl=1",
       "published": "12/25/2026, 4:00:28 PM",
       "desc": "Polymarket Promo Code FOX70 Unlocks a $70 Bonus When You Trade on Bears vs. Packers on Christmas Day."
-    },
-    {
-      "title": "Packers vs. Bears Live Updates, Scores: NFL's Longest Rivals Meet In Major Tilt",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/live-blog/nfl/packers-vs-bears-live-updates-scores",
-      "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/liveblog-16x92-17.jpg",
-      "published": "12/25/2026, 3:49:21 PM",
-      "desc": "Here are all the top moments and highlights from Friday's Packers-Bears game."
-    },
-    {
-      "title": "Jake Paul vows to return after Cedric Doumbe knockout defeat - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/boxing/story/_/id/50878595/jake-paul-cedric-doumbe-knockout",
-      "image": "https://a.espncdn.com/photo/2026/1224/r1764028_1296x729_16-9.jpg",
-      "published": "12/25/2026, 3:49:11 PM",
-      "desc": "Jake Paul has said he will come back stronger and insisted Thursday's knockout defeat to Cédric Doumbé will not define him."
-    },
-    {
-      "title": "Sport quiz: Take on BBC Sport's Christmas crossword",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/articles/c5y44l9vk09yo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/98f2/live/d707ab70-fd6e-11f1-83aa-1be806eb3ef7.jpg",
-      "published": "12/25/2026, 2:37:07 PM",
-      "desc": "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get."
     }
   ],
   "tech": [
     {
+      "title": "Japanese game creators discuss 2027 ambitions - Gematsu",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions",
+      "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Famitsu-Creator-Interviews-2027_12-25-26.jpg",
+      "published": "12/26/2026, 1:27:49 AM",
+      "desc": "Famitsu has published the 2027 edition of its annual end-of-year interviews with Japanese game creators. The website interviewed 182 creators this year, several of which tease new titles and announ…"
+    },
+    {
+      "title": "Which Windows Laptop Is The Equivalent To The M6 MacBook Pro? - BGR",
+      "source": "BGR",
+      "url": "https://www.bgr.com/2353573/windows-laptop-equivalent-to-m6-macbook-pro/",
+      "image": "https://www.bgr.com/img/gallery/which-windows-laptop-is-the-equivalent-to-the-m6-macbook-pro/l-intro-1797900142.jpg",
+      "published": "12/25/2026, 11:47:00 PM",
+      "desc": "If you like the look of Apple's latest MacBook Pro but don't want to jump into Apple's ecosystem just yet, there are Windows equivalents you can look at."
+    },
+    {
+      "title": "I stopped using online PDF websites thanks to this free and offline open source alternative - Android Police",
+      "source": "Android Police",
+      "url": "https://www.androidpolice.com/pdf-edit-merge-paperknife-open-source-app/",
+      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/pxl_20261218_061957074-portrait.jpg?w=1600&h=900&fit=crop",
+      "published": "12/25/2026, 10:00:10 PM",
+      "desc": "Working with PDFs is no longer frustating"
+    },
+    {
+      "title": "I ditched Chrome for this 5MB browser; it launches instantly and blocks ads - Android Police",
+      "source": "Android Police",
+      "url": "https://www.androidpolice.com/via-lightweight-android-browser-chrome-comparison/",
+      "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/via-browser-android-app-1.jpeg?w=1600&h=900&fit=crop",
+      "published": "12/25/2026, 8:00:10 PM",
+      "desc": "Everyone knows about Chrome's poor resource management. For those like me who just want a full-featured lightweight mobile browser, there's Via."
+    },
+    {
+      "title": "MMORPG 2026 GOTY Awards - Most Improved MMO - MMORPG.com",
+      "source": "MMORPG.com",
+      "url": "https://www.mmorpg.com/awards/mmorpg-2026-goty-awards-most-improved-mmo-2000139560",
+      "image": "",
+      "published": "12/25/2026, 8:00:00 PM",
+      "desc": ""
+    },
+    {
+      "title": "SEGA Nintendo Switch 2 and Switch holiday 2026 sale live with Etrian Odyssey, Yakuza, and more at new low prices - Nintendo Everything",
+      "source": "Nintendoeverything.com",
+      "url": "https://nintendoeverything.com/sega-nintendo-switch-2-and-switch-2026-holiday-sale-live-with-etrian-odyssey-yakuza-and-more-at-new-low-prices/",
+      "image": "https://nintendoeverything.com/wp-content/uploads/SEGA-Switch-sale-holiday-2026-Yakuza.jpg",
+      "published": "12/25/2026, 7:23:08 PM",
+      "desc": "SEGA discounted a bunch of Nintendo Switch 2 and Switch games on sale as part of a 2026 holiday sale, with Etrian Odyssey, Yakuza, and other titles at new low prices. The sale has around 50 different releases to choose from. Outside of franchises we mentioned…"
+    },
+    {
+      "title": "Our 5 Favorite Gadgets Of 2026 Are Still Must-Haves For 2027 - BGR",
+      "source": "BGR",
+      "url": "https://www.bgr.com/2355277/bgr-team-favorite-gadgets-of-2026/",
+      "image": "https://www.bgr.com/img/gallery/our-5-favorite-gadgets-of-2026-are-still-must-haves-for-2027/l-intro-1798038281.jpg",
+      "published": "12/25/2026, 7:17:00 PM",
+      "desc": "Apple's iPhone Duo and MacBook Neo were big highlights, along with the Google Pixel 11 Pro, Insta360 Luna Ultra, and Steam Controller."
+    },
+    {
       "title": "Poll: What Was Your Favourite Game of Christmas 2006? - Time Extension",
       "source": "Timeextension.com",
       "url": "https://www.timeextension.com/news/2026/12/poll-what-was-your-favourite-game-of-christmas-2006",
-      "image": "",
+      "image": "https://images.timeextension.com/05901f54d5e31/1280x720.jpg",
       "published": "12/25/2026, 6:00:00 PM",
-      "desc": ""
-    },
-    {
-      "title": "These 5 Paid iPad Apps Are Worth Every Penny - BGR",
-      "source": "BGR",
-      "url": "https://www.bgr.com/2348748/paid-ipad-apps-worth-every-penny/",
-      "image": "https://www.bgr.com/img/gallery/these-5-paid-ipad-apps-are-worth-every-penny/l-intro-1797461160.jpg",
-      "published": "12/25/2026, 5:32:00 PM",
-      "desc": "While many people understandably prefer to use free apps whenever possible, these five great paid iPad apps are fairly priced and worth the cost."
-    },
-    {
-      "title": "Zelda producer says Nintendo Switch 2 \"has a lot of untapped potential,\" thinking about leveraging its capabilities for future games - Nintendo Everything",
-      "source": "Nintendoeverything.com",
-      "url": "https://nintendoeverything.com/zelda-producer-says-nintendo-switch-2-has-a-lot-of-untapped-potential-future-games/",
-      "image": "https://nintendoeverything.com/wp-content/uploads/Zelda-Sw-2-future-1.jpg",
-      "published": "12/25/2026, 4:03:01 PM",
-      "desc": "The Legend of Zelda producer Eiji Aonuma talks about Nintendo Switch 2 and the future of the series on the new console."
-    },
-    {
-      "title": "Google shares wallpapers showing off the insides of every Pixel to date [Gallery] - 9to5Google",
-      "source": "9to5google.com",
-      "url": "http://9to5google.com/2026/12/25/google-pixel-internal-wallpapers/",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/09/pixel-11-blueprint-wallpaper.jpg?quality=82&strip=all&resize=1200,628",
-      "published": "12/25/2026, 3:40:00 PM",
-      "desc": "As a little holiday treat today, Google has shared wallpapers that show off the internals of every Google Pixel generation..."
-    },
-    {
-      "title": "25+ More Of The Best Discounted Games From Xbox's Countdown Sale 2026 - Pure Xbox",
-      "source": "Pure Xbox",
-      "url": "https://www.purexbox.com/features/25plus-more-of-the-best-discounted-games-from-xboxs-countdown-sale-2026",
-      "image": "https://images.purexbox.com/976ed8be20277/1280x720.jpg",
-      "published": "12/25/2026, 3:35:17 PM",
-      "desc": "Treat yourself to a Christmas present"
-    },
-    {
-      "title": "Microsoft is bringing its faster NVMe driver from Windows Server to Windows 11 - TechSpot",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNalhaaEtITmdjNFpGRFdKY0pnZlNPV19CV2ZYMjRUQ3JMOHZsOXRQLWlKUE51bDJNNC1LQ0EzVVpueVU3UnZqTmwxUl9ORjNsWlh2TDBzWGdhcmJUVUN1R0l1Wm5QOXpuTmpvMlVLT2pYNzFmVUtydXNCaERvY05jNkxEcmZXYjViS1ZjWmJkbVNmLWlldEVYWktVcDROVkMyaHdXSQ?oc=5",
-      "image": "",
-      "published": "12/25/2026, 3:32:29 PM",
-      "desc": ""
-    },
-    {
-      "title": "Sonic Team was told the Sonic series should be discontinued during Sonic Frontiers' development, director reveals Switch 2 porting process - GoNintendo",
-      "source": "GoNintendo",
-      "url": "https://gonintendo.com/contents/68534-sonic-team-was-told-the-sonic-series-should-be-discontinued-during-sonic-frontiers",
-      "image": "",
-      "published": "12/25/2026, 3:23:42 PM",
-      "desc": ""
-    },
-    {
-      "title": "\"I've lost interest in the entire Galaxy S27 series\" is what most of you have been saying and I see why - PhoneArena",
-      "source": "PhoneArena",
-      "url": "https://www.phonearena.com/news/galaxy-s27-family-doesnt-spark-interest_id185786",
-      "image": "https://m-cdn.phonearena.com/images/article/185786-wide-two_1200/Ive-lost-interest-in-the-entire-Galaxy-S27-series-is-what-most-of-you-have-been-saying-and-I-see-why.jpg",
-      "published": "12/25/2026, 2:59:50 PM",
-      "desc": "The price hike is all but guaranteed. The real upgrades? Yeah, well…"
+      "desc": "Zelda? Gears? Final Fantasy? Or something else?"
     }
   ],
   "education": [
@@ -386,21 +386,21 @@
     },
     {
       "rank": 8,
-      "title": "This is England",
-      "artist": "Danny Bones",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/71/ba/c5/71bac540-21ea-a1f6-5bde-cfc294133dac/838.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/d2/02/0fd20281-e9c8-8783-5693-99b2a9e7da7c/mzaf_769906205805582578.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/this-is-england/1854449184?i=1854449185&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Danny%20Bones%20This%20is%20England"
-    },
-    {
-      "rank": 9,
       "title": "Snowman",
       "artist": "Sia",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/85/c3/21/85c32113-1c4c-571c-7602-88f568d8081c/075679861016.jpg/300x300bb.jpg",
       "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/4c/43/2e4c43fb-efc6-4ea4-ffd2-141511e9a69e/mzaf_11409859438872626218.plus.aac.p.m4a",
       "appleUrl": "https://music.apple.com/gb/album/snowman/1440098012?i=1440098017&uo=4",
       "searchUrl": "https://www.youtube.com/results?search_query=Sia%20Snowman"
+    },
+    {
+      "rank": 9,
+      "title": "This is England",
+      "artist": "Danny Bones",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/71/ba/c5/71bac540-21ea-a1f6-5bde-cfc294133dac/838.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/d2/02/0fd20281-e9c8-8783-5693-99b2a9e7da7c/mzaf_769906205805582578.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/this-is-england/1854449184?i=1854449185&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Danny%20Bones%20This%20is%20England"
     },
     {
       "rank": 10,
@@ -431,30 +431,30 @@
     },
     {
       "rank": 13,
-      "title": "A Little cat, A Lot of Love",
-      "artist": "Sven T.",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/93/3f/dd933fb4-e783-1a02-a8fa-e31d9d417016/artwork.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/fe/16/e3fe1689-b3d9-48d5-1633-f12434f57d00/mzaf_3316793808777823725.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/a-little-cat-a-lot-of-love/6844340525?i=6844340526&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Sven%20T.%20A%20Little%20cat%2C%20A%20Lot%20of%20Love"
+      "title": "Step Into Christmas",
+      "artist": "Elton John",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/08/e8/a9/08e8a97d-1e86-6973-4f69-2093ce8523f8/06UMGIM51740.rgb.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/66/70/2c66703f-fd19-7759-29f2-8be3cdb1f6ac/mzaf_12191555021627897085.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/step-into-christmas/1440912739?i=1440912990&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Elton%20John%20Step%20Into%20Christmas"
     },
     {
       "rank": 14,
-      "title": "All I Want for Christmas Is You",
-      "artist": "Mariah Carey",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/93/49/df93491d-65a6-bb2d-eb03-9ad3b3d62438/mzaf_10792594730801509593.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/all-i-want-for-christmas-is-you/585972750?i=585972803&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Mariah%20Carey%20All%20I%20Want%20for%20Christmas%20Is%20You"
+      "title": "Choosin' Texas",
+      "artist": "Ella Langley",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/49/4c/38494cb4-f9e0-1db4-0b84-8c478cb55390/mzaf_4251933786704889664.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/choosin-texas/1844932149?i=1844932150&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Ella%20Langley%20Choosin'%20Texas"
     },
     {
       "rank": 15,
-      "title": "Merry Christmas",
-      "artist": "Ed Sheeran & Elton John",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f4/22/23/f42223bc-9636-239d-83ba-95313f0c3f8a/190296347870.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/6a/a3/b46aa311-549e-2a44-775f-a28690525a69/mzaf_12409963967713336352.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/merry-christmas/1597450880?i=1597450885&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Ed%20Sheeran%20%26%20Elton%20John%20Merry%20Christmas"
+      "title": "Great Expectation",
+      "artist": "SIENNA SPIRO",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/1e/1b/c61e1b6d-e9dd-40ca-916a-223e1dc5a269/26UMGIM51349.rgb.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/dd/1a/b1dd1afc-e1a9-2f39-6673-bcddd99bb716/mzaf_13587280435477128711.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/great-expectation/6769553652?i=6769553656&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=SIENNA%20SPIRO%20Great%20Expectation"
     }
   ],
   "movies": [
@@ -505,21 +505,21 @@
     },
     {
       "rank": 6,
-      "title": "Jumanji: Open World",
-      "year": "2026",
-      "cert": "12A",
-      "poster": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-      "url": "https://www.themoviedb.org/movie/1260649"
-    },
-    {
-      "rank": 7,
       "title": "Wildwood",
       "year": "2026",
       "cert": "12A",
       "poster": "https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
       "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
       "url": "https://www.themoviedb.org/movie/791523"
+    },
+    {
+      "rank": 7,
+      "title": "Jumanji: Open World",
+      "year": "2026",
+      "cert": "12A",
+      "poster": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+      "url": "https://www.themoviedb.org/movie/1260649"
     },
     {
       "rank": 8,
@@ -532,12 +532,12 @@
     },
     {
       "rank": 9,
-      "title": "The Hunger Games: Sunrise on the Reaping",
+      "title": "The Angry Birds Movie 3",
       "year": "2026",
-      "cert": "12A",
-      "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-      "url": "https://www.themoviedb.org/movie/1300968"
+      "cert": "U",
+      "poster": "https://image.tmdb.org/t/p/w342/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+      "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
+      "url": "https://www.themoviedb.org/movie/1300926"
     }
   ],
   "tv": [
@@ -558,15 +558,6 @@
       "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
       "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
       "url": "https://www.themoviedb.org/tv/456"
-    },
-    {
-      "rank": 3,
-      "title": "VisionQuest",
-      "year": "2026",
-      "cert": "12",
-      "poster": "https://image.tmdb.org/t/p/w342/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
-      "overview": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
-      "url": "https://www.themoviedb.org/tv/213375"
     }
   ]
 }
