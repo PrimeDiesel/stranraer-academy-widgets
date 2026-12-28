@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-27T21:56:22.754Z",
+  "updated": "2026-12-28T01:57:46.029Z",
   "news": [
+    {
+      "title": "Newspaper headlines: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6x22ywwq58eo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1db5/live/fc9b7a80-0186-11f2-9143-4faa76b4ecf1.jpg",
+      "published": "12/27/2026, 12:30:37 AM",
+      "desc": "A first look at what is dominating Sunday's front page headlines."
+    },
     {
       "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
       "source": "BBC News",
@@ -8,14 +16,6 @@
       "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
       "published": "12/26/2026, 9:21:45 PM",
       "desc": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
-    },
-    {
-      "title": "Fire crews called after Royal Navy warship HMS Glasgow takes on water",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm79914yllelo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f73f/live/5ea26530-014c-11f2-b31d-41f86b6a9378.jpg",
-      "published": "12/26/2026, 4:57:16 PM",
-      "desc": "The Scottish Fire and Rescue Service said it was called to BAE Systems' Scotstoun site just after 09:30 on Saturday."
     },
     {
       "title": "Harry Potter show streamed by 2.7m on first day as Christmas TV viewing falls",
@@ -26,15 +26,87 @@
       "desc": "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels."
     },
     {
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "title": "Rare 'wave clouds' captured along  Antrim coast on Christmas Day",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
-      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
-      "published": "12/26/2026, 1:21:31 PM",
-      "desc": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
+      "url": "https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a482/live/9bf43430-012f-11f2-b23c-992667df8a33.jpg",
+      "published": "12/26/2026, 1:18:48 PM",
+      "desc": "The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea."
     }
   ],
   "sports": [
+    {
+      "title": "James Madison Beats Pitt In The Fenway Bowl After Scuffle Breaks Out",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/college-football/james-madison-pitt-panthers-fenway-bowl-fight-scuffle",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/2026-12-27t000312z_1822973648_mt1usatoday30663878_rtrmadp_3_james-madison-s-seth-cromwell-is-tackled-by-pitt-s-alex-1-scaled-e1798335433227.jpg?ve=1&tl=1",
+      "published": "12/27/2026, 1:32:31 AM",
+      "desc": "James Madison defeated Pittsburgh in the Fenway Bowl."
+    },
+    {
+      "title": "Indiana's Nick Marsh leaves Hoosiers, declares for NFL draft - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50887926/indiana-nick-marsh-leaves-hoosiers-declares-nfl-draft",
+      "image": "https://a.espncdn.com/photo/2026/1227/r1764479_1296x729_16-9.jpg",
+      "published": "12/27/2026, 1:20:35 AM",
+      "desc": "Indiana wide receiver Nick Marsh, who transferred to join the Hoosiers from Michigan State last offseason, declared for the 2027 NFL draft Saturday, announcing his decision on social media after a season in which he earned second-team All-Big Ten honors."
+    },
+    {
+      "title": "Commanders vs. Vikings Live Updates, Score: Daniels, Cousins Meet In Minneapolis",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/live-blog/nfl/commanders-vs-vikings-live-updates-score",
+      "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/liveblog-16x95-1.jpg",
+      "published": "12/27/2026, 12:40:12 AM",
+      "desc": "Live updates, score and highlights as the Commanders visit the Vikings in a Week 16 matchup on Saturday night."
+    },
+    {
+      "title": "Illinois tops UNC in Duke's Bowl as Bielema, family get mayo bath - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/college-football/story/_/id/50887552/illinois-tops-unc-duke-bowl-bielema-family-get-mayo-bath",
+      "image": "https://a.espncdn.com/photo/2026/1226/r1764458_1296x729_16-9.jpg",
+      "published": "12/27/2026, 12:09:49 AM",
+      "desc": "Illinois defeated North Carolina 35-14 in the Duke's Mayo Bowl, earning head coach Bret Bielema and his family the game's traditional postgame mayonnaise bath."
+    },
+    {
+      "title": "Newcastle 1-2 Man City: Gianluigi Donnarumma's latest error looks to be final straw",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/articles/cv366e94dpn1o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/c483/live/55225190-0184-11f2-857b-116d6e26972c.jpg",
+      "published": "12/26/2026, 11:52:07 PM",
+      "desc": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle."
+    },
+    {
+      "title": "Photo shows Bryant's knee down before fumble in Broncos' loss - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50887067/photo-shows-bryant-knee-fumble-broncos-loss",
+      "image": "https://a.espncdn.com/photo/2026/1226/r1764449_1296x729_16-9.jpg",
+      "published": "12/26/2026, 11:09:50 PM",
+      "desc": "A photo published by The Denver Post appears to show Broncos veteran Pat Bryant's left knee was down, as Buffalo Bills safety Cole Bishop grabbed the receiver's left arm, leading to a fumble in his team's 24-20 loss to the Buffalo Bills on Friday."
+    },
+    {
+      "title": "Ilia Gruev: Leeds United midfielder's own goal compared to other bloopers",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/36b0/live/ed0442b0-0144-11f2-a84a-8b8cbb0ee789.jpg",
+      "published": "12/26/2026, 11:07:08 PM",
+      "desc": "Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?"
+    },
+    {
+      "title": "Giants will be without Banks, Adebo against Lions on MNF - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50886865/giants-banks-adebo-lions-mnf",
+      "image": "https://a.espncdn.com/photo/2026/1226/r1764442_1296x729_16-9.jpg",
+      "published": "12/26/2026, 10:37:13 PM",
+      "desc": "The New York Giants, who are closing in on an NFC East title, will be without their three top cornerbacks Monday night against the potent Detroit Lions after Deonte Banks and Paulson Adebo were ruled out because of injuries."
+    },
+    {
+      "title": "Newcastle 1-2 Man City: How the players rated",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/0fcd/live/699a5180-0171-11f2-b118-b398feeac5c9.jpg",
+      "published": "12/26/2026, 10:07:21 PM",
+      "desc": "How Newcastle and Man City players rated following their Premier League match."
+    },
     {
       "title": "Hull 1-1 Liverpool: Andoni Iraola angry at John Egan equaliser",
       "source": "BBC Sport",
@@ -52,14 +124,6 @@
       "desc": "Alijah Jones broke up a fourth-down pass by Beau Pribula with 1:13 remaining and Northwestern hung on for a 20-14 victory over Virginia in the Pinstripe Bowl"
     },
     {
-      "title": "Northwestern's defense stops Virginia in Pinstripe Bowl win - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/college-football/story/_/id/50886318/northwestern-stout-defense-stop-virginia-pinstripe-bowl",
-      "image": "https://a.espncdn.com/photo/2026/1226/r1764423_1296x729_16-9.jpg",
-      "published": "12/26/2026, 9:01:44 PM",
-      "desc": "Alijah Jones broke up a fourth-down pass by Beau Pribula with 1:13 remaining and Northwestern hung on for a 20-14 victory over Virginia on Saturday afternoon in the Pinstripe Bowl."
-    },
-    {
       "title": "Bengals vs. Colts Live Updates, Score: Perine's 58-Yard Run Sets Up Cincinnati TD",
       "source": "Fox Sports",
       "url": "https://www.foxsports.com/live-blog/nfl/bengals-vs-colts-live-updates-score",
@@ -74,14 +138,6 @@
       "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/05/1294/728/trevor-517.jpg?ve=1&tl=1",
       "published": "12/26/2026, 8:48:03 PM",
       "desc": "Geoff Schwartz expects a low-scoring game in Kansas City and likes Jacksonville's elite defense against a fading Cowboys team."
-    },
-    {
-      "title": "Bengals' Chase Brown out vs. Colts; Samaje Perine to be RB1 - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/50886237/bengals-chase-brown-vs-colts-samaje-perine-rb1",
-      "image": "https://a.espncdn.com/photo/2026/0812/r1700737_1296x729_16-9.jpg",
-      "published": "12/26/2026, 8:46:34 PM",
-      "desc": "Bengals running back Chase Brown is inactive for Saturday's game against the Colts, and Samaje Perine will serve as the primary option in the backfield."
     },
     {
       "title": "Football gossip: Mateta, Rashford, Balde, Haaland, Olise, Alexander-Arnold",
@@ -108,22 +164,6 @@
       "desc": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League."
     },
     {
-      "title": "Georgia Safety Rasean Dinkins Arrested On Speeding Charges Ahead Of Peach Bowl",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/college-football/georgia-safety-rasean-dinkins-arrest-details",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/dinkins.jpg?ve=1&tl=1",
-      "published": "12/26/2026, 7:51:25 PM",
-      "desc": "Georgia Bulldogs safety Rasean Dinkins has been arrested for speeding, according to online jail records."
-    },
-    {
-      "title": "Will Howard Time! Here's Every Steelers QB Since Ben Roethlisberger",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/nfl/steelers-quarterbacks-will-howard-stats-ben-roethlisberger",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/f2604187-nfl-16x9-1.jpg?ve=1&tl=1",
-      "published": "12/26/2026, 7:41:37 PM",
-      "desc": "Will Howard will be the Pittsburgh Steelers' seventh starting quarterback since Ben Roethlisberger. Here's how each of them have fared."
-    },
-    {
       "title": "David Moyes: Wayne Rooney says criticism unfair but can he survive latest slump?",
       "source": "BBC Sport",
       "url": "http://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo",
@@ -138,56 +178,32 @@
       "image": "https://a.espncdn.com/photo/2017/0802/r239027_1296x729_16-9.jpg",
       "published": "12/26/2026, 7:24:32 PM",
       "desc": "Gary Trent Jr. took the court for the Portland Trail Blazers against Washington on Saturday after being released by the Bucks."
-    },
-    {
-      "title": "Kearse rooting for Jets' Bailey to break his rookie sack record - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/50885422/kearse-rooting-jets-bailey-break-rookie-sack-record",
-      "image": "https://a.espncdn.com/photo/2022/0112/r960788_1296x729_16-9.jpg",
-      "published": "12/26/2026, 6:21:17 PM",
-      "desc": "Jevon Kearse is amazed that his single-season sack record for rookies has stood for 26 seasons, and now he's ready to hand it off. His message to Jets edge rusher David Bailey: Come get it, kid."
-    },
-    {
-      "title": "Steelers rule out TE Pat Freiermuth (knee, hamstring) - ESPN",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/50885262/steelers-rule-te-pat-freiermuth-knee-hamstring",
-      "image": "https://a.espncdn.com/photo/2026/1226/r1764361_1296x729_16-9.jpg",
-      "published": "12/26/2026, 5:57:50 PM",
-      "desc": "Steelers tight end Pat Freiermuth has been downgraded to out for Sunday's game against the Panthers with knee and hamstring injuries."
-    },
-    {
-      "title": "Tom Brady Gets Spooked By Seahawks' Live Mascot, 'Taima The Hawk'",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/nfl/seahawks-live-mascot-taima-the-hawk-tom-brady-reaction",
-      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/nfl-16x9nfl-slay-1.jpg?ve=1&tl=1",
-      "published": "12/26/2026, 5:49:20 PM",
-      "desc": "Tom Brady was scared by the Seattle Seahawks' live mascot, \"Taima the Hawk,\" landing on a fan's head."
-    },
-    {
-      "title": "Fulham 0-4 Brighton: Hinshelwood double helps Brighton move second in Premier League",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/football/live/cmx22kxzd1z9t",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/58eb/live/14a661d0-014b-11f2-b31d-41f86b6a9378.jpg",
-      "published": "12/26/2026, 5:07:22 PM",
-      "desc": "Jack Hinshelwood scores twice to help Brighton climb to second in the Premier League at the expense of a lacklustre Fulham."
-    },
-    {
-      "title": "James Maddison seals Tottenham win to extend Bournemouth's barren streak",
-      "source": "BBC Sport",
-      "url": "http://www.bbc.co.uk/sport/football/live/cm3vvkx4l22xt",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6a1a/live/d7438200-014a-11f2-857b-116d6e26972c.jpg",
-      "published": "12/26/2026, 5:07:18 PM",
-      "desc": "James Maddison's early goal was enough to give Spurs victory and extend Bournemouth's winless run to seven games."
     }
   ],
   "tech": [
     {
-      "title": "Moore Threads Teases New Gaming GPU with 50x Ray Tracing Performance and 64 GB VRAM - TechPowerUp",
+      "title": "Steam Deck Sales Down an Estimated 76% in 2026 - TechPowerUp",
       "source": "Techpowerup.com",
-      "url": "https://www.techpowerup.com/356135/moore-threads-teases-new-gaming-gpu-with-50x-ray-tracing-performance-and-64-gb-vram",
-      "image": "https://www.techpowerup.com/img/5BF6hOz1AZnxCm1B.jpg",
-      "published": "12/26/2026, 6:03:50 PM",
-      "desc": "Chinese GPU maker Moore Threads is set to unveil a new gaming graphics card at the MUSA Developer Conference (MDC 2026) in Beijing, scheduled for December 29-30. The new GPU is promised to deliver significant performance improvements in ray tracing, game rend…"
+      "url": "https://www.techpowerup.com/356139/steam-deck-sales-down-an-estimated-76-in-2026",
+      "image": "https://www.techpowerup.com/img/aovYdVbSzS9gLoB5.jpg",
+      "published": "12/26/2026, 10:01:41 PM",
+      "desc": "It looks like 2026 was a rough year for Steam Deck sales. Linux gaming site Boiling Steam estimates that Valve has moved roughly 270,000 units in 2026, compared with about 1.13 million in 2025. That works out to an estimated drop of around 76%, which is quite…"
+    },
+    {
+      "title": "\"Smooth\" unofficial Taskbar winning Windows 11 fans over at a fraction of the size - Neowin",
+      "source": "Neowin",
+      "url": "https://www.neowin.net/news/smooth-unofficial-taskbar-winning-windows-11-fans-over-at-a-fraction-of-the-size/",
+      "image": "",
+      "published": "12/26/2026, 5:47:53 PM",
+      "desc": ""
+    },
+    {
+      "title": "Moore Threads to unveil new gaming GPU next week with claimed 50x ray tracing performance - VideoCardz.com",
+      "source": "Videocardz.com",
+      "url": "https://videocardz.com/newz/moore-threads-to-unveil-new-gaming-gpu-next-week-with-claimed-50x-ray-tracing-performance",
+      "image": "https://cdn.videocardz.com/1/2026/12/MOORES-THREAD-2026-RAYTRACING-GPU.jpg",
+      "published": "12/26/2026, 5:15:31 PM",
+      "desc": "Moore Threads previously announced a fourfold increase in memory capacity for Lushan. The company has yet to confirm the final memory configuration."
     },
     {
       "title": "You should 100% change these Android settings right now [Video] - 9to5Google",
@@ -214,36 +230,20 @@
       "desc": "From a proper app lock to wallpapers that move as you tilt your phone, here are three of Samsung One UI 9.5's best features."
     },
     {
-      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield - TechCrunch",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
-      "published": "12/26/2026, 4:00:00 PM",
-      "desc": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special."
+      "title": "AMD Radeon VII owner finds protective film still on VRM thermal pads after seven years - VideoCardz.com",
+      "source": "Videocardz.com",
+      "url": "https://videocardz.com/newz/amd-radeon-vii-owner-finds-protective-film-still-on-vrm-thermal-pads-after-seven-years",
+      "image": "https://cdn.videocardz.com/1/2026/12/RADEON-7-SURPRISE-THERMAL-PADS.jpg",
+      "published": "12/26/2026, 4:07:06 PM",
+      "desc": "The eBay buyer found blue protective film on the VRM thermal pads. The card still had its warranty sticker intact."
     },
     {
-      "title": "Best modifiers to choose in Escape from Tarkov's UNTAR Control guide. Analysis of most efficient upside and downside options in second season wipe of EFT - escorenews.com",
-      "source": "Escorenews.com",
-      "url": "https://escorenews.com/en/article/82734-best-modifiers-to-choose-in-escape-from-tarkov-s-untar-control-guide-analysis-of-most-efficient-upside-and-downside-options-in-second-season-wipe-of-eft",
-      "image": "",
-      "published": "12/26/2026, 3:20:00 PM",
-      "desc": ""
-    },
-    {
-      "title": "Final Fantasy 7 Rebirth's New Path Tracing Mod Is Incredible - Digital Foundry",
-      "source": "Digitalfoundry.net",
-      "url": "https://www.digitalfoundry.net/features/final-fantasy-7-rebirths-new-path-tracing-mod-is-incredible",
-      "image": "https://images.digitalfoundry.net/37f0dc0200066/1280x720.jpg",
-      "published": "12/26/2026, 3:00:00 PM",
-      "desc": "A wakeup call for Square Enix?"
-    },
-    {
-      "title": "Xbox Game Pass: All Games Coming Soon In January 2027 - Pure Xbox",
-      "source": "Pure Xbox",
-      "url": "https://www.purexbox.com/guides/xbox-game-pass-all-games-coming-soon-in-january-2027",
-      "image": "https://images.purexbox.com/09fa2af3d41cd/1280x720.jpg",
-      "published": "12/26/2026, 2:30:00 PM",
-      "desc": "All the confirmed reveals so far"
+      "title": "Rockstar's latest trademark confirms GTA 6 Online is launching with a colossal new feature - GAMINGbible",
+      "source": "Gamingbible.com",
+      "url": "https://www.gamingbible.com/news/rockstar-trademark-gta-6-online-role-play-709250-20261226",
+      "image": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/bltbc1876152fcd9f07/blt60d5990fd5e89a6a/6b2fbc9a775855a5da465aca/GTA_6_Online_RP_Trademark.jpg",
+      "published": "12/26/2026, 4:00:02 PM",
+      "desc": "GTA 6 Online is set to launch with a feature that took 10 years for GTA 5 to add!"
     }
   ],
   "education": [
@@ -342,15 +342,6 @@
     },
     {
       "rank": 4,
-      "title": "Touched by the BBC",
-      "artist": "Crewkerne Gazette",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/77/00/397700c9-7feb-60e0-79fd-03e169251e3d/artwork.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/bd/1f/2fbd1f60-23e4-61c7-8c41-fa5387ec3bbd/mzaf_530513835571479.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/touched-by-the-bbc/6842685661?i=6842685662&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Crewkerne%20Gazette%20Touched%20by%20the%20BBC"
-    },
-    {
-      "rank": 5,
       "title": "Flower In A Hurricane [From GTAVI: Original Score]",
       "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/23/54/af235448-23b3-a3bf-0738-87f6c44a4bbc/5056556187486_cover.jpg/300x300bb.jpg",
@@ -359,22 +350,31 @@
       "searchUrl": "https://www.youtube.com/results?search_query=Justice%2C%20Tame%20Impala%2C%20SZA%20%26%20King%20Gizzard%20%26%20The%20Lizard%20Wizard%20Flower%20In%20A%20Hurricane%20%5BFrom%20GTAVI%3A%20Original%20Score%5D"
     },
     {
-      "rank": 6,
-      "title": "Boston",
-      "artist": "STELLA LEFTY",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/de/5e/7cde5e7a-612d-9714-d34c-1eb234c85ebb/810129961546.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/0f/c5/440fc55c-cd76-7620-e6f8-b261df255ac0/mzaf_16427196732428704455.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/boston/1884403092?i=1884403093&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=STELLA%20LEFTY%20Boston"
+      "rank": 5,
+      "title": "Touched by the BBC",
+      "artist": "Crewkerne Gazette",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/77/00/397700c9-7feb-60e0-79fd-03e169251e3d/artwork.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/bd/1f/2fbd1f60-23e4-61c7-8c41-fa5387ec3bbd/mzaf_530513835571479.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/touched-by-the-bbc/6842685661?i=6842685662&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Crewkerne%20Gazette%20Touched%20by%20the%20BBC"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "Snowman",
       "artist": "Sia",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/85/c3/21/85c32113-1c4c-571c-7602-88f568d8081c/075679861016.jpg/300x300bb.jpg",
       "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/4c/43/2e4c43fb-efc6-4ea4-ffd2-141511e9a69e/mzaf_11409859438872626218.plus.aac.p.m4a",
       "appleUrl": "https://music.apple.com/gb/album/snowman/1440098012?i=1440098017&uo=4",
       "searchUrl": "https://www.youtube.com/results?search_query=Sia%20Snowman"
+    },
+    {
+      "rank": 7,
+      "title": "Boston",
+      "artist": "STELLA LEFTY",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/de/5e/7cde5e7a-612d-9714-d34c-1eb234c85ebb/810129961546.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/0f/c5/440fc55c-cd76-7620-e6f8-b261df255ac0/mzaf_16427196732428704455.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/boston/1884403092?i=1884403093&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=STELLA%20LEFTY%20Boston"
     },
     {
       "rank": 8,
@@ -396,21 +396,21 @@
     },
     {
       "rank": 10,
-      "title": "Merry Guffmas (feat. Majestic)",
-      "artist": "Jamie O'Hara & Jason Cundy",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/21/24/d5/2124d5d2-efa2-3df7-0924-4dee6a665716/711641556077.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/99/81/7d99818f-5320-e9da-0c18-e06277a83fc1/mzaf_8391870110873543520.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/merry-guffmas-feat-majestic/6845050811?i=6845050815&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Jamie%20O'Hara%20%26%20Jason%20Cundy%20Merry%20Guffmas%20(feat.%20Majestic)"
-    },
-    {
-      "rank": 11,
       "title": "This is England",
       "artist": "Danny Bones",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/71/ba/c5/71bac540-21ea-a1f6-5bde-cfc294133dac/838.jpg/300x300bb.jpg",
       "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/d2/02/0fd20281-e9c8-8783-5693-99b2a9e7da7c/mzaf_769906205805582578.plus.aac.p.m4a",
       "appleUrl": "https://music.apple.com/gb/album/this-is-england/1854449184?i=1854449185&uo=4",
       "searchUrl": "https://www.youtube.com/results?search_query=Danny%20Bones%20This%20is%20England"
+    },
+    {
+      "rank": 11,
+      "title": "Rise Slow",
+      "artist": "Kimo Sounds",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/27/8a/23278a46-aa21-30f3-9e68-213772c53ea7/825181567094.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/8e/48/578e4876-2078-c1fd-d059-545e35825e95/mzaf_12624640908717768465.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/rise-slow/6789752111?i=6789752112&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Kimo%20Sounds%20Rise%20Slow"
     },
     {
       "rank": 12,
@@ -423,15 +423,6 @@
     },
     {
       "rank": 13,
-      "title": "Let's Raise a Glass",
-      "artist": "The Hawkstone Farmers Choir",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/03/f3/fd/03f3fdcc-c963-f07b-3fd0-f104f50e5f0a/711641279419.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/3c/22/a33c22e3-e591-0f2d-a3cf-10278a90db4e/mzaf_6295786402044165394.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/lets-raise-a-glass/6835438444?i=6835438575&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=The%20Hawkstone%20Farmers%20Choir%20Let's%20Raise%20a%20Glass"
-    },
-    {
-      "rank": 14,
       "title": "Man I Need",
       "artist": "Olivia Dean",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/300x300bb.jpg",
@@ -440,13 +431,22 @@
       "searchUrl": "https://www.youtube.com/results?search_query=Olivia%20Dean%20Man%20I%20Need"
     },
     {
+      "rank": 14,
+      "title": "Merry Guffmas (feat. Majestic)",
+      "artist": "Jamie O'Hara & Jason Cundy",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/21/24/d5/2124d5d2-efa2-3df7-0924-4dee6a665716/711641556077.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/99/81/7d99818f-5320-e9da-0c18-e06277a83fc1/mzaf_8391870110873543520.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/merry-guffmas-feat-majestic/6845050811?i=6845050815&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Jamie%20O'Hara%20%26%20Jason%20Cundy%20Merry%20Guffmas%20(feat.%20Majestic)"
+    },
+    {
       "rank": 15,
-      "title": "Rise Slow",
-      "artist": "Kimo Sounds",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/27/8a/23278a46-aa21-30f3-9e68-213772c53ea7/825181567094.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/8e/48/578e4876-2078-c1fd-d059-545e35825e95/mzaf_12624640908717768465.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/rise-slow/6789752111?i=6789752112&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Kimo%20Sounds%20Rise%20Slow"
+      "title": "My Body Isn't Ready",
+      "artist": "sombr",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2f/1d/f6/2f1df6d3-09e2-e0a2-2e2b-fd5bb05be1ab/054391214515.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/fc/02/8dfc0240-e88d-aad3-6250-be1a0647a626/mzaf_8060606026433109264.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/my-body-isnt-ready/6781074078?i=6781074080&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=sombr%20My%20Body%20Isn't%20Ready"
     }
   ],
   "movies": [
@@ -470,15 +470,6 @@
     },
     {
       "rank": 3,
-      "title": "Ebenezer",
-      "year": "2026",
-      "cert": "12A",
-      "poster": "https://image.tmdb.org/t/p/w342/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
-      "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
-      "url": "https://www.themoviedb.org/movie/1567605"
-    },
-    {
-      "rank": 4,
       "title": "Spider-Man: Brand New Day",
       "year": "2026",
       "cert": "12A",
@@ -487,7 +478,7 @@
       "url": "https://www.themoviedb.org/movie/969681"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "Ray Gunn",
       "year": "2026",
       "cert": "PG",
@@ -496,22 +487,31 @@
       "url": "https://www.themoviedb.org/movie/940009"
     },
     {
-      "rank": 6,
-      "title": "Jumanji: Open World",
+      "rank": 5,
+      "title": "Ebenezer",
       "year": "2026",
       "cert": "12A",
-      "poster": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-      "url": "https://www.themoviedb.org/movie/1260649"
+      "poster": "https://image.tmdb.org/t/p/w342/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+      "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
+      "url": "https://www.themoviedb.org/movie/1567605"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "title": "The Cat in the Hat",
       "year": "2026",
       "cert": "PG",
       "poster": "https://image.tmdb.org/t/p/w342/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
       "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
       "url": "https://www.themoviedb.org/movie/1117898"
+    },
+    {
+      "rank": 7,
+      "title": "Jumanji: Open World",
+      "year": "2026",
+      "cert": "12A",
+      "poster": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+      "url": "https://www.themoviedb.org/movie/1260649"
     },
     {
       "rank": 8,
@@ -524,12 +524,12 @@
     },
     {
       "rank": 9,
-      "title": "I Play Rocky",
+      "title": "The Angry Birds Movie 3",
       "year": "2026",
-      "cert": "12A",
-      "poster": "https://image.tmdb.org/t/p/w342/dvIH9e3WyiyRwFaZF6D8k3FBJgp.jpg",
-      "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
-      "url": "https://www.themoviedb.org/movie/1286656"
+      "cert": "U",
+      "poster": "https://image.tmdb.org/t/p/w342/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+      "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
+      "url": "https://www.themoviedb.org/movie/1300926"
     }
   ],
   "tv": [
@@ -553,12 +553,12 @@
     },
     {
       "rank": 3,
-      "title": "Ludwig",
-      "year": "2024",
+      "title": "The Simpsons",
+      "year": "1989",
       "cert": "12",
-      "poster": "https://image.tmdb.org/t/p/w342/6xpAG4tJKhRT6y2Uxw2nAJareoQ.jpg",
-      "overview": "John Taylor lives in quiet solitude, designing puzzles for a living, under the nom-de-plume of 'Ludwig'. When his identical twin, James, disappears off the face of the earth, John takes over his brother's identity in a quest to discover his whereabouts.",
-      "url": "https://www.themoviedb.org/tv/243360"
+      "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
+      "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
+      "url": "https://www.themoviedb.org/tv/456"
     }
   ]
 }
