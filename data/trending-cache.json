@@ -1,9 +1,309 @@
 {
-  "updated": "2026-12-30T09:01:43.349Z",
-  "news": [],
-  "sports": [],
-  "tech": [],
-  "education": [],
+  "updated": "2026-12-30T16:53:16.747Z",
+  "news": [
+    {
+      "title": "Storm Eric: Colder weather set to bring snow and ice to parts of UK",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_weather/1200/cpsprodpb/6830/live/1bec0c70-039d-11f2-95fd-433a5331e6e7.jpg",
+      "published": "12/29/2026, 4:09:29 PM",
+      "desc": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve."
+    },
+    {
+      "title": "They left the UK for a better life abroad – how did it work out?",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c3vg2d0d59pwo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c589/live/f294e7d0-f3d3-11f1-a177-cdd300155b36.png",
+      "published": "12/29/2026, 6:43:38 AM",
+      "desc": "Three young Britons explain why they are happy to have moved overseas."
+    },
+    {
+      "title": "Heart attacks spike at the end of the year, NHS warns",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4db3/live/65c41b00-fee6-11f1-b462-6bbda1ac84cb.jpg",
+      "published": "12/29/2026, 3:21:17 AM",
+      "desc": "NHS warns festive period seems to increase risk - and sets out the signs to look out for."
+    }
+  ],
+  "sports": [
+    {
+      "title": "Australia v New Zealand - Cricket",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/cricket/scorecard/e-237191",
+      "image": "https://static.files.bbci.co.uk/core/website/assets/static/sport/bbc-sport-logo.ebbfcde41a.webp",
+      "published": "12/29/2026, 4:52:19 PM",
+      "desc": "Find out the in depth batting and bowling figures for Australia v New Zealand in the Men's International Test Match Series on BBC Sport."
+    },
+    {
+      "title": "Sources - Giants QB J.J. McCarthy has fractured thumb - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50910489/sources-giants-qb-jj-mccarthy-fractured-thumb",
+      "image": "https://a.espncdn.com/photo/2026/1229/r1765185_1296x729_16-9.jpg",
+      "published": "12/29/2026, 4:35:40 PM",
+      "desc": "Giants QB J.J. McCarthy has a fractured right thumb and could require surgery, sources told ESPN and NFL Network."
+    },
+    {
+      "title": "College Football Playoff Expert Picks, Predictions For All 4 Quarterfinal Games",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/college-football/playoff-picks-predictions-cfp-miami-utah-texas-wake-forest",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/16x9-9.jpg?ve=1&tl=1",
+      "published": "12/29/2026, 3:50:50 PM",
+      "desc": "Here are FOX Sports' expert picks and predictions for the College Football Playoff quarterfinals."
+    },
+    {
+      "title": "College Basketball Catchup: Virginia Tech Keeps Rolling, Concern For Kentucky",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/womens-college-basketball/virginia-tech-hokies-jessica-dimaro-kentucky-wildcats",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/techh1v2.jpg?ve=1&tl=1",
+      "published": "12/29/2026, 3:50:41 PM",
+      "desc": "Jessica Dimaro keeps the double-double game going for Virginia Tech, a program record for Monmouth, Kentucky didn't look like it should have and more from Monday's college basketball action."
+    },
+    {
+      "title": "Harry Brook: Stephen Fleming on what he is learning from England's 'different' batter",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/cricket/articles/cvgll0125xnxo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/2b36/live/ed26b310-039a-11f2-b297-174bb711ea3b.jpg",
+      "published": "12/29/2026, 3:22:07 PM",
+      "desc": "England head coach Stephen Fleming reflects on Harry Brook's batting approach after the 191-run thrashing in the second Test at Centurion."
+    },
+    {
+      "title": "Chelsea: Wesley Fofana apologises to fans after controversial YouTuber interview",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/a113/live/5eb52350-0390-11f2-961e-b970dd85c568.jpg",
+      "published": "12/29/2026, 2:52:09 PM",
+      "desc": "Chelsea defender Wesley Fofana apologises to fans, saying it was a \"mistake to stay quiet\" following a controversial interview with a YouTuber last month."
+    },
+    {
+      "title": "Well-known English cricket figure linked to spiking and sexual assault allegations",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/edc0/live/8d1ce5a0-038d-11f2-961e-b970dd85c568.jpg",
+      "published": "12/29/2026, 2:37:13 PM",
+      "desc": "Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS."
+    },
+    {
+      "title": "Why Julian Edelman Believes Seahawks WR Jaxon Smith-Njigba Is The NFL MVP",
+      "source": "Fox Sports",
+      "url": "https://www.foxsports.com/stories/nfl/julian-edelman-seahawks-jaxon-smith-njigba-nfl-mvp-winners",
+      "image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/jsn-mvp-16x9-1.jpg?ve=1&tl=1",
+      "published": "12/29/2026, 2:27:10 PM",
+      "desc": "Jaxon Smith-Njigba plays a position that has never produced an NFL MVP. Julian Edelman thinks the Seahawks star has done enough to change that."
+    },
+    {
+      "title": "Pochettino hints Balogun ban U-turn wasn't due to Trump - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/soccer/story/_/id/50909273/mauricio-pochettino-balogun-world-cup",
+      "image": "https://a.espncdn.com/photo/2026/1229/r1765228_1296x729_16-9.jpg",
+      "published": "12/29/2026, 2:13:00 PM",
+      "desc": "Mauricio Pochettino has admitted the row over Folarin Balogun's suspended red card during the World Cup had a \"negative impact\" on the USMNT."
+    },
+    {
+      "title": "Lions' Jahmyr Gibbs suffers hip contusion late in MNF win - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50909618/lions-jahmyr-gibbs-suffer-hip-contusion-late-mnf-win",
+      "image": "https://a.espncdn.com/photo/2026/1229/r1765159_1296x729_16-9.jpg",
+      "published": "12/29/2026, 1:55:53 PM",
+      "desc": "Lions running back Jahmyr Gibbs suffered a hip contusion late in Monday night's win over the Giants."
+    },
+    {
+      "title": "Cam Skattebo downplays John Harbaugh sideline exchange - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50909579/cam-skattebo-downplays-john-harbaugh-sideline-exchange",
+      "image": "https://a.espncdn.com/photo/2026/1229/r1765238_1296x729_16-9.jpg",
+      "published": "12/29/2026, 1:49:27 PM",
+      "desc": "Giants RB Cam Skattebo dismissed his sideline interaction with John Harbaugh as \"nothing too crazy,\" saying the moment was a \"player-coach\" exchange."
+    },
+    {
+      "title": "South Africa vs England: Kagiso Rabada and Anrich Nortje destroy tourists in second Test",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/f51c/live/bae8ef10-0388-11f2-961e-b970dd85c568.jpg",
+      "published": "12/29/2026, 1:22:10 PM",
+      "desc": "England surrender to a chastening defeat in the second Test after their top-order is steamrollered by South Africa at Centurion Park."
+    },
+    {
+      "title": "World Darts Championship 2027 LIVE: Cam Crabtree vs Man Lok Leung - scores, results & updates",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/darts/live/cmlywgz4e8jvt",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/4404/live/e6527fd0-0375-11f2-bee4-d9097f1e3b0d.jpg",
+      "published": "12/29/2026, 12:37:07 PM",
+      "desc": "Luke Littler, Beau Greaves & Michael van Gerwen in action at the World Darts Championship at Alexandra Palace - follow live scores, updates and results."
+    },
+    {
+      "title": "Wolves' Gobert has 1st NBA 3-pointer wiped out by toe on line - ESPN",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50909063/wolves-gobert-1st-nba-3-pointer-wiped-toe-line",
+      "image": "https://a.espncdn.com/photo/2026/1229/r1765229_1296x729_16-9.jpg",
+      "published": "12/29/2026, 12:16:09 PM",
+      "desc": "Rudy Gobert was on the verge of his 1st career NBA 3-pointer, but his shot went in the books as a 2-pointer in the Timberwolves' 113-101 win over the Nuggets."
+    },
+    {
+      "title": "Manchester United: Paul Pogba urges club legends to stop 'killing' players in the media",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/091c/live/8708be50-0379-11f2-bee4-d9097f1e3b0d.jpg",
+      "published": "12/29/2026, 11:52:08 AM",
+      "desc": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season."
+    },
+    {
+      "title": "Ibrahima Konate on Liverpool exit and becoming best world's best centre-back",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3eb7/live/db854f30-035f-11f2-a3f2-9da47e927ae1.jpg",
+      "published": "12/29/2026, 10:37:12 AM",
+      "desc": "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid."
+    },
+    {
+      "title": "Jarman Impey: Hawthorn Hawks AFL star dies in boat accident",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/articles/c64gg0rjjzjzo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/7a57/live/f3cb76b0-0363-11f2-aad7-afc42b7c34d6.jpg",
+      "published": "12/29/2026, 10:37:08 AM",
+      "desc": "Australian Football League star Jarman Impey dies at the age of 31 after a boating accident in northern Victoria."
+    },
+    {
+      "title": "The potential striker signings that could save a club's season",
+      "source": "BBC Sport",
+      "url": "http://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/093a/live/08a23be0-02b6-11f2-8f7a-674c63c71558.jpg",
+      "published": "12/29/2026, 8:37:11 AM",
+      "desc": "BBC Sport looks at some of the strikers who could be available this January."
+    }
+  ],
+  "tech": [
+    {
+      "title": "Apple iPhone 18 Release Date: New Design Report Sheds Light On March 2027 Launch - Forbes",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/davidphelan/2026/12/29/apple-iphone-18-release-date-new-design-report-sheds-light-on-march-2027-launch/",
+      "image": "",
+      "published": "12/29/2026, 3:52:00 PM",
+      "desc": ""
+    },
+    {
+      "title": "Shawn McDowell’s Top 10 Games of 2026 - Giant Bomb",
+      "source": "Giantbomb.com",
+      "url": "https://giantbomb.com/articles/shawn-mcdowells-top-10-games-of-2026",
+      "image": "https://media.giantbomb.com/media--file--shawn-s-top-10---shawn-12-28-2026.jpg",
+      "published": "12/29/2026, 3:00:00 PM",
+      "desc": "Shawn McDowell’s Top 10 Games of 2026 - A  list for GiantBomb.com's 2026 Game of the Year extravaganza."
+    },
+    {
+      "title": "QSSR's Second Wave Tested: Sony's PS5 AI Upscaler Comes to Three New Games - Digital Foundry",
+      "source": "Digitalfoundry.net",
+      "url": "https://www.digitalfoundry.net/features/qssrs-second-wave-tested-sonys-ps5-ai-upscaler-comes-to-three-new-games",
+      "image": "https://images.digitalfoundry.net/443cbbc10c39d/1280x720.jpg",
+      "published": "12/29/2026, 3:00:00 PM",
+      "desc": "Narrowing the gap between the base machine and the Pro."
+    },
+    {
+      "title": "The Year Everything Broke - The Ringer",
+      "source": "The Ringer",
+      "url": "https://www.theringer.com/2026/12/29/tech/the-year-everything-broke-outages-ai-cybersecurity",
+      "image": "https://wp.theringer.com/wp-content/uploads/2026/12/cropped-EverythingBroke_Getty-Ringer-scaled-1.jpg",
+      "published": "12/29/2026, 2:01:13 PM",
+      "desc": "How much did you enjoy a 2026 full of unexplained outages, cascading system failures, and pervasive fear about the future of humanity? Please fill out this brief survey."
+    },
+    {
+      "title": "Video: Here Are Mai's Top 5 Switch 2 Games Of 2026 - Nintendo Life",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/video-here-are-mais-top-5-switch-2-games-of-2026",
+      "image": "https://images.nintendolife.com/2aec27a16cc23/1280x720.jpg",
+      "published": "12/29/2026, 2:00:00 PM",
+      "desc": "A Mai-vellous year"
+    },
+    {
+      "title": "Brainboyz try to remember what happened in 2026 on Warhammer TV - Warhammer Community",
+      "source": "Warhammer-community.com",
+      "url": "https://www.warhammer-community.com/articles/msgcdocx/brainboyz-try-to-remember-what-happened-in-2026-on-warhammer-tv",
+      "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-28-12/whplus-dec29-2-share-hk96h83007.jpg",
+      "published": "12/29/2026, 1:57:27 PM",
+      "desc": "Plus authors, painting, and the final cut of Astartes II."
+    },
+    {
+      "title": "PlayStation's Controversial 2026 Ended in the Biggest Win Imaginable - Polygon.com",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/playstation-sony-2026-gta-6-year-in-review/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/vice_city_13-1.jpg?w=1600&h=900&fit=crop",
+      "published": "12/29/2026, 1:01:20 PM",
+      "desc": "Sony killed physical games and fumbled Wolverine and Marathon, but with GTA 6 in its pocket, none of it mattered"
+    },
+    {
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules - The Hacker News",
+      "source": "Internet",
+      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqR9xOVgMIxkqZHcG99QOTHYQ3VQDz2B0sVRa2M6uSFTWmzGpn6X7craZC0bCwAWT142EmDEIUY09jAVJKFhD63Pepv3OP5eHZjXlZ61xqRaMwGrjSdhVoEPvlveL84KcPWnuGhxpLIRHcM1yFgkjmgORAjnuBV5XxBQmtfgDyYml0KRryXnp0mYqjyok/s1600/linux-firew.jpg",
+      "published": "12/29/2026, 12:46:00 PM",
+      "desc": "Researchers used fragmented IPv6 traffic to bypass a Linux firewall rule and reach a blocked SSH service that still required authentication."
+    }
+  ],
+  "education": [
+    {
+      "title": "UK school's Christmas lunch sparks wider debate over Britain's cultural identity",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/world/uk-schools-christmas-lunch-sparks-wider-debate-over-britains-cultural-identity",
+      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/halal-food-advertisement.jpg",
+      "published": "12/24/2026, 6:28:26 PM",
+      "desc": "Prominent educator Katharine Birbalsingh discusses Britain's changing culture after parents learned only halal turkey was served at a school Christmas lunch."
+    },
+    {
+      "title": "From classroom to cleanroom: a new perspective on manufacturing careers",
+      "source": "TechRadar",
+      "url": "https://www.techradar.com/pro/from-classroom-to-cleanroom-a-new-perspective-on-manufacturing-careers",
+      "image": "https://cdn.mos.cms.futurecdn.net/mR2722QpcTxgKEAa8Ne5sL-2560-80.jpg",
+      "published": "12/24/2026, 10:41:13 AM",
+      "desc": "What comes to mind when you picture a career in manufacturing? This article explores why early exposure can make a difference – and what happens when young people get to see modern manufacturing for themselves."
+    },
+    {
+      "title": "Iran: How war and poverty are militarizing classrooms",
+      "source": "DW (English)",
+      "url": "https://www.dw.com/en/iran-how-war-and-poverty-are-militarizing-classrooms/a-80239713",
+      "image": "https://static.dw.com/image/80227588_804.jpg",
+      "published": "12/16/2026, 2:31:00 PM",
+      "desc": "As Iranian state TV airs weapons tutorials and firearms booths appear at pro-government rallies, parents and teachers warn that authorities are using schools and poverty to draw minors into paramilitary networks."
+    },
+    {
+      "title": "Meghan Markle Latest: Surprise School Visit With Harry, Radio Debut And Reported Plan To Buy UK Home In 2027",
+      "source": "Ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/prince-harry-meghan-shropshire-school-visit-uk-home-1880448",
+      "image": "https://d.ibtimes.com.au/en/full/207912/meghan-markle.jpg?w=1600&h=900&q=88&f=c4672001a0aaee628b8561d3bbd6a31a",
+      "published": "12/14/2026, 9:05:01 AM",
+      "desc": "Prince Harry and Meghan visited Muxton Primary School in Shropshire to see the Invictus Games INSPIRE programme, as reports discussed their plans to seek a permanent UK home."
+    },
+    {
+      "title": "Skiving pupils, bullies in the classrooms and schools in decline. Yet the brass-necked SNP hail this as a success...",
+      "source": "Dailymail.com",
+      "url": "https://www.dailymail.com/news/article-16357939/Skiving-pupils-bullies-classrooms-schools-decline-brass-necked-SNP-hail-success.html",
+      "image": "https://i.dailymail.com/1s/2026/12/09/20/112995919-0-image-a-58_1796846524506.jpg",
+      "published": "12/9/2026, 8:13:56 PM",
+      "desc": "It would have seemed almost impossible 40 years ago, when Scottish education was not just the envy of the UK but of the world"
+    },
+    {
+      "title": "Ex-teacher at world-famous BRIT School that made Adele and Amy Winehouse into stars is arrested for alleged historic grooming of pupils",
+      "source": "Dailymail.com",
+      "url": "https://www.dailymail.com/news/article-16354799/Ex-teacher-world-famous-BRIT-School-arrested-alleged-historic-grooming-pupils.html",
+      "image": "https://i.dailymail.com/1s/2026/12/08/19/112974299-0-image-a-14_1796756544687.jpg",
+      "published": "12/9/2026, 12:01:55 AM",
+      "desc": "Met Police has confirmed an 'ongoing investigation into allegations of grooming' at the performing arts school and said that multiple victims are being supported by specialist officers."
+    },
+    {
+      "title": "Scotland's schools are in the grip of a 'truancy epidemic'",
+      "source": "Dailymail.com",
+      "url": "https://www.dailymail.com/news/article-16354841/Scotlands-schools-grip-truancy-epidemic.html",
+      "image": "https://i.dailymail.com/1s/2026/12/08/19/112974643-0-image-m-40_1796757668836.jpg",
+      "published": "12/8/2026, 7:29:08 PM",
+      "desc": "Scotland's schools are in the grip of a 'truancy epidemic' with nearly four out of ten secondary pupils missing for at least a tenth of the school year, shocking new figures reveal."
+    },
+    {
+      "title": "State primary schools are demanding Muslim girls as young as five wear hijabs in classroom despite education secretary saying it is not acceptable",
+      "source": "Dailymail.com",
+      "url": "https://www.dailymail.com/news/article-16348935/State-primary-schools-demanding-Muslim-girls-young-five-wear-hijabs-classroom-despite-education-secretary-saying-not-acceptable.html",
+      "image": "https://i.dailymail.com/1s/2026/12/06/13/112931525-0-image-a-11_1796565252275.jpg",
+      "published": "12/6/2026, 1:57:53 PM",
+      "desc": "Schools are listing hijabs among compulsory uniform for Muslim girls as young as five - in apparent defiance of Education Secretary Lucy Powell."
+    }
+  ],
   "music": [
     {
       "rank": 1,
@@ -34,21 +334,21 @@
     },
     {
       "rank": 4,
-      "title": "The End Of The World (From “Avengers: Doomsday”)",
-      "artist": "SIENNA SPIRO",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/72/03/d1/7203d10d-8688-fa29-2b5b-7eab7b028f47/26UM1IM47481.rgb.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/bf/58/cbbf5840-b758-398d-c29d-b1b3b7e62004/mzaf_10577828637010207610.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/the-end-of-the-world-from-avengers-doomsday/6838484083?i=6838484084&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=SIENNA%20SPIRO%20The%20End%20Of%20The%20World%20(From%20%E2%80%9CAvengers%3A%20Doomsday%E2%80%9D)"
-    },
-    {
-      "rank": 5,
       "title": "The Sun Will Never Settle",
       "artist": "Kingfishr",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/71/a7/0b71a77c-c647-8c58-ed0a-21beadc44a4d/075679579034.jpg/300x300bb.jpg",
       "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/fe/d0/5efed024-dde2-d546-3296-2fbc6805de80/mzaf_1822292230437382423.plus.aac.p.m4a",
       "appleUrl": "https://music.apple.com/gb/album/the-sun-will-never-settle/6768830561?i=6768830564&uo=4",
       "searchUrl": "https://www.youtube.com/results?search_query=Kingfishr%20The%20Sun%20Will%20Never%20Settle"
+    },
+    {
+      "rank": 5,
+      "title": "The End Of The World (From “Avengers: Doomsday”)",
+      "artist": "SIENNA SPIRO",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/72/03/d1/7203d10d-8688-fa29-2b5b-7eab7b028f47/26UM1IM47481.rgb.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/bf/58/cbbf5840-b758-398d-c29d-b1b3b7e62004/mzaf_10577828637010207610.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/the-end-of-the-world-from-avengers-doomsday/6838484083?i=6838484084&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=SIENNA%20SPIRO%20The%20End%20Of%20The%20World%20(From%20%E2%80%9CAvengers%3A%20Doomsday%E2%80%9D)"
     },
     {
       "rank": 6,
@@ -61,15 +361,6 @@
     },
     {
       "rank": 7,
-      "title": "Sign of the Times",
-      "artist": "Harry Styles",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/0c/1e/65/0c1e65b2-5c37-032a-f064-aa9c8e42af50/886446451992.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/60/9a/07609ab5-9b63-24e0-c63d-af4351769d41/mzaf_10722163856880278342.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/sign-of-the-times/1226021294?i=1226021297&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Harry%20Styles%20Sign%20of%20the%20Times"
-    },
-    {
-      "rank": 8,
       "title": "Boston",
       "artist": "STELLA LEFTY",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/de/5e/7cde5e7a-612d-9714-d34c-1eb234c85ebb/810129961546.jpg/300x300bb.jpg",
@@ -78,13 +369,22 @@
       "searchUrl": "https://www.youtube.com/results?search_query=STELLA%20LEFTY%20Boston"
     },
     {
+      "rank": 8,
+      "title": "Sign of the Times",
+      "artist": "Harry Styles",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/0c/1e/65/0c1e65b2-5c37-032a-f064-aa9c8e42af50/886446451992.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/60/9a/07609ab5-9b63-24e0-c63d-af4351769d41/mzaf_10722163856880278342.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/sign-of-the-times/1226021294?i=1226021297&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Harry%20Styles%20Sign%20of%20the%20Times"
+    },
+    {
       "rank": 9,
-      "title": "Run Away with Me",
-      "artist": "Carly Rae Jepsen",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e5/ab/59/e5ab592a-b677-d1ad-f3f2-85325b16cd38/15UMGIM32333.rgb.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/88/ad/dd88ad4e-3b29-aef6-d834-74b2a0389d8b/mzaf_18322530602363784080.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/run-away-with-me/1442396574?i=1442396577&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Carly%20Rae%20Jepsen%20Run%20Away%20with%20Me"
+      "title": "Coming Up Roses",
+      "artist": "Harry Styles",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/07/41/6a/07416a78-38b9-2d47-7ce8-8a52a44c510f/196874010112.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/f1/8a/44f18a73-1e7b-90c1-8f0d-55e9f257463e/mzaf_12931732484760057017.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/coming-up-roses/1870984032?i=1870984045&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Harry%20Styles%20Coming%20Up%20Roses"
     },
     {
       "rank": 10,
@@ -97,48 +397,48 @@
     },
     {
       "rank": 11,
-      "title": "We Got The Love",
-      "artist": "Shed Seven & Elles Bailey",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cc/d9/58/ccd95868-a7f7-127a-b340-2e106c456884/129940.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b6/b0/43/b6b04302-3878-fe30-27d7-6e489671ab81/mzaf_15012272157656039304.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/we-got-the-love/6812900436?i=6812900446&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Shed%20Seven%20%26%20Elles%20Bailey%20We%20Got%20The%20Love"
+      "title": "Great Expectation",
+      "artist": "SIENNA SPIRO",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/1e/1b/c61e1b6d-e9dd-40ca-916a-223e1dc5a269/26UMGIM51349.rgb.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/dd/1a/b1dd1afc-e1a9-2f39-6673-bcddd99bb716/mzaf_13587280435477128711.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/great-expectation/6769553652?i=6769553656&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=SIENNA%20SPIRO%20Great%20Expectation"
     },
     {
       "rank": 12,
-      "title": "Tiny Eyes",
-      "artist": "This Is the Kit",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/93/92/e8/9392e8ab-194c-8791-ef3e-679622b42ac4/1089.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/ef/2c/23ef2ceb-f1a5-805f-8095-cbe3afc3042e/mzaf_12620069926785155130.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/tiny-eyes/6809859524?i=6809859736&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=This%20Is%20the%20Kit%20Tiny%20Eyes"
+      "title": "Run Away with Me",
+      "artist": "Carly Rae Jepsen",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e5/ab/59/e5ab592a-b677-d1ad-f3f2-85325b16cd38/15UMGIM32333.rgb.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/88/ad/dd88ad4e-3b29-aef6-d834-74b2a0389d8b/mzaf_18322530602363784080.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/run-away-with-me/1442396574?i=1442396577&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Carly%20Rae%20Jepsen%20Run%20Away%20with%20Me"
     },
     {
       "rank": 13,
-      "title": "Rise Slow",
-      "artist": "Kimo Sounds",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/27/8a/23278a46-aa21-30f3-9e68-213772c53ea7/825181567094.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/8e/48/578e4876-2078-c1fd-d059-545e35825e95/mzaf_12624640908717768465.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/rise-slow/6789752111?i=6789752112&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Kimo%20Sounds%20Rise%20Slow"
-    },
-    {
-      "rank": 14,
-      "title": "Man I Need",
-      "artist": "Olivia Dean",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/bb/5b/42bb5b21-2550-6205-bf3c-334b0e7d6199/mzaf_17462928687872215879.plus.aac.p.m4a",
-      "appleUrl": "https://music.apple.com/gb/album/man-i-need/1817609404?i=1817609509&uo=4",
-      "searchUrl": "https://www.youtube.com/results?search_query=Olivia%20Dean%20Man%20I%20Need"
-    },
-    {
-      "rank": 15,
       "title": "Go Easy",
       "artist": "Dua Lipa",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/300x300bb.jpg",
       "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/e6/65/b2e6650d-f69b-4516-b001-971260f588a1/mzaf_5174736518170331568.plus.aac.p.m4a",
       "appleUrl": "https://music.apple.com/gb/album/go-easy/6812476961?i=6812477282&uo=4",
       "searchUrl": "https://www.youtube.com/results?search_query=Dua%20Lipa%20Go%20Easy"
+    },
+    {
+      "rank": 14,
+      "title": "Dai Dai",
+      "artist": "Shakira & Burna Boy",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/61/49/8d/61498ded-f0dc-227d-cd1d-2051b5d9f195/196874328590.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/7a/bc/567abc01-853d-946a-a47d-e75cb69b5b13/mzaf_345300859410957179.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/dai-dai/6768469975?i=6768469976&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Shakira%20%26%20Burna%20Boy%20Dai%20Dai"
+    },
+    {
+      "rank": 15,
+      "title": "Rise Slow",
+      "artist": "Kimo Sounds",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/27/8a/23278a46-aa21-30f3-9e68-213772c53ea7/825181567094.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/8e/48/578e4876-2078-c1fd-d059-545e35825e95/mzaf_12624640908717768465.plus.aac.p.m4a",
+      "appleUrl": "https://music.apple.com/gb/album/rise-slow/6789752111?i=6789752112&uo=4",
+      "searchUrl": "https://www.youtube.com/results?search_query=Kimo%20Sounds%20Rise%20Slow"
     }
   ],
   "movies": [
@@ -171,15 +471,6 @@
     },
     {
       "rank": 4,
-      "title": "Ebenezer",
-      "year": "2026",
-      "cert": "12A",
-      "poster": "https://image.tmdb.org/t/p/w342/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
-      "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
-      "url": "https://www.themoviedb.org/movie/1567605"
-    },
-    {
-      "rank": 5,
       "title": "Spider-Man: Brand New Day",
       "year": "2026",
       "cert": "12A",
@@ -188,7 +479,25 @@
       "url": "https://www.themoviedb.org/movie/969681"
     },
     {
+      "rank": 5,
+      "title": "Ebenezer",
+      "year": "2026",
+      "cert": "12A",
+      "poster": "https://image.tmdb.org/t/p/w342/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+      "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
+      "url": "https://www.themoviedb.org/movie/1567605"
+    },
+    {
       "rank": 6,
+      "title": "Focker In-Law",
+      "year": "2026",
+      "cert": "12A",
+      "poster": "https://image.tmdb.org/t/p/w342/3WwPnzMEOKgNQA8rd5MFLSbUZZx.jpg",
+      "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
+      "url": "https://www.themoviedb.org/movie/1400336"
+    },
+    {
+      "rank": 7,
       "title": "Ray Gunn",
       "year": "2026",
       "cert": "PG",
@@ -197,25 +506,7 @@
       "url": "https://www.themoviedb.org/movie/940009"
     },
     {
-      "rank": 7,
-      "title": "Focker In-Law",
-      "year": "2026",
-      "cert": "12A",
-      "poster": "https://image.tmdb.org/t/p/w342/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
-      "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
-      "url": "https://www.themoviedb.org/movie/1400336"
-    },
-    {
       "rank": 8,
-      "title": "Jumanji: Open World",
-      "year": "2026",
-      "cert": "12A",
-      "poster": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-      "url": "https://www.themoviedb.org/movie/1260649"
-    },
-    {
-      "rank": 9,
       "title": "Wildwood",
       "year": "2026",
       "cert": "12A",
@@ -224,13 +515,13 @@
       "url": "https://www.themoviedb.org/movie/791523"
     },
     {
-      "rank": 10,
-      "title": "The Cat in the Hat",
+      "rank": 9,
+      "title": "Jumanji: Open World",
       "year": "2026",
-      "cert": "PG",
-      "poster": "https://image.tmdb.org/t/p/w342/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
-      "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
-      "url": "https://www.themoviedb.org/movie/1117898"
+      "cert": "12A",
+      "poster": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+      "url": "https://www.themoviedb.org/movie/1260649"
     }
   ],
   "tv": [
@@ -245,12 +536,12 @@
     },
     {
       "rank": 2,
-      "title": "The Simpsons",
-      "year": "1989",
+      "title": "VisionQuest",
+      "year": "2026",
       "cert": "12",
-      "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
-      "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
-      "url": "https://www.themoviedb.org/tv/456"
+      "poster": "https://image.tmdb.org/t/p/w342/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
+      "overview": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
+      "url": "https://www.themoviedb.org/tv/213375"
     }
   ]
 }
