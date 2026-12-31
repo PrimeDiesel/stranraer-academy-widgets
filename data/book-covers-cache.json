@@ -1,14 +1,14 @@
 {
-  "lastUpdated": "2026-12-30T14:48:22.591Z",
+  "lastUpdated": "2026-12-31T14:59:03.351Z",
   "stats": {
     "total": 365,
-    "withCovers": 359,
-    "withoutCovers": 6,
-    "percentage": 98,
-    "newlyFetched": 0,
+    "withCovers": 360,
+    "withoutCovers": 5,
+    "percentage": 99,
+    "newlyFetched": 1,
     "alreadyCached": 364,
-    "failed": 1,
-    "openLibrary": 0,
+    "failed": 0,
+    "openLibrary": 1,
     "googleBooks": 0
   },
   "books": {
@@ -2522,7 +2522,8 @@
       "day": 363,
       "title": "Kes (A Kestrel for a Knave)",
       "author": "Barry Hines",
-      "coverUrl": null
+      "coverUrl": "https://covers.openlibrary.org/b/id/274877-L.jpg",
+      "source": "openlibrary"
     },
     "charlotte-sometimes-penelope-farmer": {
       "day": 364,
